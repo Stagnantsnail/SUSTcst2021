@@ -1,0 +1,36 @@
+D:\教学文档\计算机网络\网络原理实验_DotNet\数据链路层实验\DataLink_Exp\obj\Debug\ResolveAssemblyReference.cache
+D:\教学文档\计算机网络\网络原理实验_DotNet\数据链路层实验\DataLink_Exp\obj\Debug\DataLink_Exp.Properties.Resources.resources
+D:\教学文档\计算机网络\网络原理实验_DotNet\数据链路层实验\DataLink_Exp\obj\Debug\DataLink_Exp.csproj.GenerateResource.Cache
+D:\教学文档\计算机网络\网络原理实验_DotNet\数据链路层实验\DataLink_Exp\obj\Debug\DataLink_Exp.ChildForm.resources
+D:\教学文档\计算机网络\网络原理实验_DotNet\数据链路层实验\DataLink_Exp\obj\Debug\DataLink_Exp.MainForm.resources
+D:\教学文档\计算机网络\网络原理实验_DotNet\数据链路层实验\DataLink_Exp\bin\Debug\DataLink_Exp.exe
+D:\教学文档\计算机网络\网络原理实验_DotNet\数据链路层实验\DataLink_Exp\bin\Debug\DataLink_Exp.pdb
+D:\教学文档\计算机网络\网络原理实验_DotNet\数据链路层实验\DataLink_Exp\obj\Debug\DataLink_Exp.exe
+D:\教学文档\计算机网络\网络原理实验_DotNet\数据链路层实验\DataLink_Exp\obj\Debug\DataLink_Exp.pdb
+D:\User_Prog\Dot Net\C#\网络原理实验\数据链路层实验\DataLink_Exp\obj\Debug\DataLink_Exp.exe
+D:\User_Prog\Dot Net\C#\网络原理实验\数据链路层实验\DataLink_Exp\obj\Debug\DataLink_Exp.pdb
+D:\User_Prog\Dot Net\C#\网络原理实验\数据链路层实验\DataLink_Exp\bin\Debug\DataLink_Exp.exe
+D:\User_Prog\Dot Net\C#\网络原理实验\数据链路层实验\DataLink_Exp\bin\Debug\DataLink_Exp.pdb
+D:\User_Prog\Dot Net\C#\网络原理实验\数据链路层实验\DataLink_Exp\obj\Debug\ResolveAssemblyReference.cache
+D:\User_Prog\Dot Net\C#\网络原理实验\数据链路层实验\DataLink_Exp\obj\Debug\DataLink_Exp.ChildForm.resources
+D:\User_Prog\Dot Net\C#\网络原理实验\数据链路层实验\DataLink_Exp\obj\Debug\DataLink_Exp.MainForm.resources
+D:\User_Prog\Dot Net\C#\网络原理实验\数据链路层实验\DataLink_Exp\obj\Debug\DataLink_Exp.Properties.Resources.resources
+D:\User_Prog\Dot Net\C#\网络原理实验\数据链路层实验\DataLink_Exp\obj\Debug\DataLink_Exp.csproj.GenerateResource.Cache
+D:\教学文档\计算机网络\网络原理实验_DotNet\OK\数据链路层实验\DataLink_Exp\obj\Debug\DataLink_Exp.exe
+D:\教学文档\计算机网络\网络原理实验_DotNet\OK\数据链路层实验\DataLink_Exp\obj\Debug\DataLink_Exp.pdb
+D:\教学文档\计算机网络\网络原理实验_DotNet\OK\数据链路层实验\DataLink_Exp\obj\Debug\ResolveAssemblyReference.cache
+D:\教学文档\计算机网络\网络原理实验_DotNet\OK\数据链路层实验\DataLink_Exp\obj\Debug\DataLink_Exp.ChildForm.resources
+D:\教学文档\计算机网络\网络原理实验_DotNet\OK\数据链路层实验\DataLink_Exp\obj\Debug\DataLink_Exp.MainForm.resources
+D:\教学文档\计算机网络\网络原理实验_DotNet\OK\数据链路层实验\DataLink_Exp\obj\Debug\DataLink_Exp.Properties.Resources.resources
+D:\教学文档\计算机网络\网络原理实验_DotNet\OK\数据链路层实验\DataLink_Exp\obj\Debug\DataLink_Exp.csproj.GenerateResource.Cache
+D:\教学文档\计算机网络\网络原理实验_DotNet\OK\数据链路层实验\DataLink_Exp\bin\Debug\DataLink_Exp.exe
+D:\教学文档\计算机网络\网络原理实验_DotNet\OK\数据链路层实验\DataLink_Exp\bin\Debug\DataLink_Exp.pdb
+R:\Course\NetWork\网络原理实验\数据链路层实验\DataLink_Exp\obj\Debug\DataLink_Exp.exe
+R:\Course\NetWork\网络原理实验\数据链路层实验\DataLink_Exp\obj\Debug\DataLink_Exp.pdb
+R:\Course\NetWork\网络原理实验\数据链路层实验\DataLink_Exp\bin\Debug\DataLink_Exp.exe
+R:\Course\NetWork\网络原理实验\数据链路层实验\DataLink_Exp\bin\Debug\DataLink_Exp.pdb
+R:\Course\NetWork\网络原理实验\数据链路层实验\DataLink_Exp\obj\Debug\ResolveAssemblyReference.cache
+R:\Course\NetWork\网络原理实验\数据链路层实验\DataLink_Exp\obj\Debug\DataLink_Exp.ChildForm.resources
+R:\Course\NetWork\网络原理实验\数据链路层实验\DataLink_Exp\obj\Debug\DataLink_Exp.MainForm.resources
+R:\Course\NetWork\网络原理实验\数据链路层实验\DataLink_Exp\obj\Debug\DataLink_Exp.Properties.Resources.resources
+R:\Course\NetWork\网络原理实验\数据链路层实验\DataLink_Exp\obj\Debug\DataLink_Exp.csproj.GenerateResource.Cache

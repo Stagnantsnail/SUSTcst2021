@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"getinput","h":"","u":""}]

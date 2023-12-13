@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="UTF-8">
+        <title>小型计算器</title>
+    <style type="text/css">
+    .56 {
+}
+    </style>
+    </head>
+    <body>
+		原始数据输入：<input type="text" class="5.6" size="8px"/>
+		<table>
+			<tr>
+				<td><input type="button" value="四舍五入" onclick="start2(ru)"/></td>
+				<td><input type="button" value="向上取整" onclick="start2(shang)"/></td>
+				<td><input type="button" value="向下取整" onclick="start2(xia)"/></td>
+				<td><input type="button" value="绝对值"  onclick="start2(ab)"/></td>
+			</tr>
+			<tr>
+				<td><input type="button" value="算术平方根" onclick="start2(ping)"/></td>
+				<td><input type="button" value="自然对数" onclick="start2(In)"/></td>
+				<td><input type="button" value="正弦值" onclick="start2(zheng)"/></td>
+				<td><input type="button" value="余弦值" onclick="start2(yu)"/></td>
+			</tr>
+		</table>
+		运算结果：<input type="text" size="8px" readonly="readonly" id="result2"/>
+		<hr>
+		原始数据输入：<input type="text" size="6px" id="num1"/>  <input type="text" size="6px" id="num2"/>
+		<br>
+		<input type="button" value="取最大值" onclick="start(da)"/><input type="button" value="取最小值" onclick="start(xiao)"/>
+		<br>
+		运算结果：<input type="text" size="8px" readonly="readonly" id="result1"/>
+		<script type="text/javascript">
+			function start(f){
+				var number1=document.getElementById('num1').value;
+				var number2=document.getElementById('num2').value;
+				var result1=document.getElementById('result1');
+				var N1=parseFloat(number1);
+				var N2=parseFloat(number2);
+				if(isNaN(N1)||isNaN(N2)){
+					alert("请输入数字");
+					return false;
+				}
+				result1.value=f(N1,N2);
+			}
+			function start2(f) {
+				var number=document.getElementById('num').value;
+				
+				var result2=document.getElementById('result2');
+				var N=parseFloat(number);
+				
+				if(isNaN(N)){
+					alert("请输入数字");
+					return false;
+				}
+				result2.value=f(N);
+				}
+				
+				function ru (n) {
+					return Math.round(n);
+				}
+				function shang (n) {
+					return Math.ceil(n);
+				}
+				function xia (n) {
+					return Math.floor(n);
+				}
+				function ab (n) {
+					return Math.abs(n);
+				}
+				function ping (n) {
+					return Math.sqrt(n);
+				}
+				function In (n) {
+					return Math.log(n);
+				}
+				function zheng (n) {
+					return Math.sin(n);
+				}
+				function yu (n) {
+					return Math.cos(n);
+				}
+				function da (x,y) {
+					return Math.max(x,y);
+				}
+				function xiao (x,y) {
+					return Math.min(x,y);
+				}
+			</script>
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="UTF-8">
+        <title>两数相加</title>
+    </head>
+    <body>
+        <script type="text/javascript">
+            var op1=prompt("请输入第一个数：")
+            var op2=prompt("请输入第二个数：")
+            var si=prompt("请输入运算符")
+            var p1=parseInt(op1);
+            var p1=parseInt(op2);
+            var result;
+            switch(si){
+                case "+":
+                    result = op1+op2;
+                    alert("两数运算结果为："+result)
+                    break;
+                case "-":
+                    result = op1-op2;
+                    alert("两数运算结果为："+result)
+                    break;
+                case "*":
+                    result = op1*op2;
+                    alert("两数运算结果为："+result)
+                    break;
+                case "/":
+                    result = op1/op2;
+                    alert("两数运算结果为："+result)
+                    break;
+            }
+        </script>
+    </body>
+</html>

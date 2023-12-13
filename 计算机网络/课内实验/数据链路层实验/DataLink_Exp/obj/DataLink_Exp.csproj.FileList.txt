@@ -1,0 +1,9 @@
+obj\Debug\DataLink_Exp.exe
+obj\Debug\DataLink_Exp.pdb
+obj\Debug\ResolveAssemblyReference.cache
+obj\Debug\DataLink_Exp.ChildForm.resources
+obj\Debug\DataLink_Exp.MainForm.resources
+obj\Debug\DataLink_Exp.Properties.Resources.resources
+obj\Debug\DataLink_Exp.csproj.GenerateResource.Cache
+bin\Debug\DataLink_Exp.exe
+bin\Debug\DataLink_Exp.pdb

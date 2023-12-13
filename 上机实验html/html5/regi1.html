@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<title>注册界面</title>
+</head>
+	<script>
+		 function validate() {
+        var pw = document.getElementById("pw1").value;
+        var pw = document.getElementById("pw2").value;
+
+        if (pw1 == pw2) {
+            document.getElementById("tishi").innerHTML = "<font color='green'>两次密码相同</font>";
+        } else {
+            document.getElementById("tishi").innerHTML = "<font color='red'>两次密码不相同</font>";
+        }
+    }
+	</script>
+<style>
+	body {
+		padding: 1;
+		border: rgba(54, 108, 239, 1.00);
+		margin: 0;
+	}
+
+	#register {
+		background: url("1.jpg");;
+		height: 400px;
+		width: 600px;
+		margin-left: 500px;
+		margin-top: 200px;
+		position: absolute;
+		text-align: center;
+	}
+
+	#header {
+		font-family: Tahoma, Geneva, sans-serif;
+		font-size: 25px;
+		color: #3083EF;
+	}
+
+	hr {
+		height: 2px;
+		width: 300px;
+		background-color: #75B6F6;
+
+	}
+
+	#xinxi {
+		font-family: Tahoma, Geneva, sans-serif;
+		font-size: 15px;
+		color: #A3CCFB;
+		line-height: 10px;
+	}
+
+	#btn {
+		background-color: #0068D0;
+		border: 0px;
+		color: seashell;
+		text-align: center;
+		height: 30px;
+		width: 100px;
+	}
+	a:link {
+  color: red;
+}
+
+a:visited {
+  color: green;
+}
+
+a:hover {
+  color: hotpink;
+}
+
+a:active {
+  color: blue;
+}
+</style>
+
+<body background="2.png">
+		<div id="register">
+			<p id="header" style="margin-bottom:2px;">用户注册页面</p>
+			<hr />
+			<div id="xinxi">
+				<div style="margin-top:15px;">用户名:&nbsp;&nbsp;&nbsp;&nbsp;<input type="text" /></div>
+				<div style="margin-top:5px;">密&nbsp;&nbsp;&nbsp;码:&nbsp;&nbsp;&nbsp;&nbsp;<input type="password" name="pw1" id="pw1"/>
+				</div>
+				<div style="margin-top:5px;">确&nbsp;&nbsp;&nbsp;认:&nbsp;&nbsp;&nbsp;&nbsp;<input type="password" name="pw2" id="pw2" onkeyup="validate()"/>
+					<span id="tishi"></span></div>
+				<div style="margin-top:5px;">姓&nbsp;&nbsp;&nbsp;名:&nbsp;&nbsp;&nbsp;&nbsp;<input type="text" /></div>
+				<div style="margin-top:5px;">邮&nbsp;&nbsp;&nbsp;箱:&nbsp;&nbsp;&nbsp;&nbsp;<input type="text" /></div>
+			</div>
+			<div style="margin-top:25px;">
+				<a href='tema.html'>
+					<input type='button' value='确认'>
+				</a>
+			</div>
+		</div>
+
+
+</body>
+
+</html>

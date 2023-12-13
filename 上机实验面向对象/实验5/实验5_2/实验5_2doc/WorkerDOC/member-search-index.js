@@ -1,0 +1,1 @@
+memberSearchIndex = [{"l":"ComputeSalary()","h":"","u":""},{"l":"Worker()","h":"","u":""}]

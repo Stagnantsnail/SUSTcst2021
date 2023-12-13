@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type='text/xsl' href='_UpgradeReport_Files/UpgradeReport.xslt'?><UpgradeLog>
+<Properties><Property Name="Solution" Value="PhysicalLayer_Exp">
+</Property><Property Name="解决方案文件" Value="C:\Documents and Settings\ni\My Documents\教学资料\2008-2009第二学期\计算机网络原理\网络原理实验\物理层实验\PhysicalLayer_Exp.sln">
+</Property><Property Name="Date" Value="2009年3月4日">
+</Property><Property Name="Time" Value="20:02">
+</Property></Properties><Event ErrorLevel="0" Project="PhysicalLayer_Exp" Source="PhysicalLayer_Exp\PhysicalLayer_Exp.csproj" Description="项目已成功转换">
+</Event><Event ErrorLevel="3" Project="PhysicalLayer_Exp" Source="PhysicalLayer_Exp\PhysicalLayer_Exp.csproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="" Source="PhysicalLayer_Exp.sln" Description="成功转换解决方案">
+</Event><Event ErrorLevel="3" Project="" Source="PhysicalLayer_Exp.sln" Description="Converted">
+</Event><Event ErrorLevel="0" Project="PhysicalLayer_Exp" Source="PhysicalLayer_Exp\PhysicalLayer_Exp.csproj" Description="扫描完成: 项目文件不需要升级。">
+</Event></UpgradeLog>

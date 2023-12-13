@@ -1,0 +1,116 @@
+=~=~=~=~=~=~=~=~=~=~=~= MobaXterm log 2023.10.05 22:00:38 =~=~=~=~=~=~=~=~=~=~=~=
+    
+                      MobaXterm Personal Edition v23.2                  
+                   (SSH client, X server and network tools)               
+                                                                          
+      SSH session to sun@192.168.124.128                                 
+        Direct SSH      :                                               
+        SSH compression :                                               
+        SSH-browser     :                                               
+        X11-forwarding  :    (remote display is forwarded through SSH)  
+                                                                          
+      For more info, ctrl+click on help or visit our website.            
+    
+
+Welcome to Ubuntu 20.04.3 LTS (GNU/Linux 5.15.0-83-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+163 updates can be applied immediately.
+To see these additional updates run: apt list --upgradable
+
+
+The list of available updates is more than a week old.
+To check for new updates run: sudo apt update
+Your Hardware Enablement Stack (HWE) is supported until April 2025.
+Last login: Wed Oct  4 16:25:52 2023 from 192.168.124.1
+sun@sun-virtual-machine:~$ ls
+1      3                                 sunhang.txt
+1  .tar      robocode-1.9.4.5-setup.jar  sunhang.zip
+2          snap                        sunsum.sh
+sun@sun-virtual-machine:~$ mount -t auto /dev/sdb1 /mnt/mydisk
+mount:  root --types
+sun@sun-virtual-machine:~$ root
+
+Command 'root' not found, but can be installed with:
+
+sudo snap install root-framework
+
+sun@sun-virtual-machine:~$ sudo -i
+[sudo] sun  
+root@sun-virtual-machine:~# mount -t auto /dev/sdb1 /mnt/mydisk
+mount: /mnt/mydisk: mount point does not exist.
+root@sun-virtual-machine:~# mount /dev/hda1 /mnt
+mount: /mnt:  /dev/hda1 .
+root@sun-virtual-machine:~# mkdir /mnt/sunhang
+root@sun-virtual-machine:~# fsck -t auto /dev/sdun
+fsck util-linux 2.34
+root@sun-virtual-machine:~# mount -t ato /dev/sun /mnt/sunhang
+mount: /mnt/sunhang: ato.
+root@sun-virtual-machine:~# df -h
+             % 
+udev            1.9G     0  1.9G    0% /dev
+tmpfs           388M  1.6M  387M    1% /run
+/dev/sda5        20G   12G  6.7G   63% /
+tmpfs           1.9G     0  1.9G    0% /dev/shm
+tmpfs           5.0M  4.0K  5.0M    1% /run/lock
+tmpfs           1.9G     0  1.9G    0% /sys/fs/cgroup
+/dev/loop0       56M   56M     0  100% /snap/core18/2721
+/dev/loop1      128K  128K     0  100% /snap/bare/5
+/dev/loop3       64M   64M     0  100% /snap/core20/1852
+/dev/loop4       64M   64M     0  100% /snap/core20/2015
+/dev/loop2       56M   56M     0  100% /snap/core18/2790
+/dev/loop6       74M   74M     0  100% /snap/core22/864
+/dev/loop5       74M   74M     0  100% /snap/core22/858
+/dev/loop9      347M  347M     0  100% /snap/gnome-3-38-2004/119
+/dev/loop10     350M  350M     0  100% /snap/gnome-3-38-2004/143
+/dev/loop7      219M  219M     0  100% /snap/gnome-3-34-1804/77
+/dev/loop8      219M  219M     0  100% /snap/gnome-3-34-1804/93
+/dev/loop11     497M  497M     0  100% /snap/gnome-42-2204/132
+/dev/loop13      66M   66M     0  100% /snap/gtk-common-themes/1519
+/dev/loop16      13M   13M     0  100% /snap/snap-store/959
+/dev/loop15      46M   46M     0  100% /snap/snap-store/638
+/dev/loop17      54M   54M     0  100% /snap/snapd/19457
+/dev/loop12     497M  497M     0  100% /snap/gnome-42-2204/141
+/dev/loop18      41M   41M     0  100% /snap/snapd/20092
+/dev/loop14      92M   92M     0  100% /snap/gtk-common-themes/1535
+/dev/sda1       511M  4.0K  511M    1% /boot/efi
+tmpfs           388M   20K  388M    1% /run/user/1000
+root@sun-virtual-machine:~# root@sun-virtual-machine:~# ato.^C
+root@sun-virtual-machine:~# file -s /dev/sdb1un
+/dev/sun: cannot open `/dev/sun' (No such file or directory)
+root@sun-virtual-machine:~# ^C
+root@sun-virtual-machine:~# file -s /dev/sundf -hmount -t ato /dev/sun /mnt/sunhangfsck -t auto /dev/sundb1
+fsck util-linux 2.34
+root@sun-virtual-machine:~# fsck -t auto /dev/sdb1ile -s /dev/sundf -hmount -t ato /dev/sun /mnt/sunhang /mnt/sunhang /mnt/sunhang /mnt/sunhangd /mnt/sunhang /mnt/sunhangs /mnt/sunhangd /mnt/sunhangb /mnt/sunhang1 /mnt/sunhang
+mount: /mnt/sunhang: ato.
+root@sun-virtual-machine:~# mount -t ato /dev/sdb1 /mnt/sunhangmydisk
+mount: /mnt/mydisk: mount point does not exist.
+root@sun-virtual-machine:~# mount -t ato /dev/sdb1 /mnt/mydisksunhangfsck -t auto /dev/sdb1ile -s /dev/sundf -hmount -t ato /dev/sun /mnt/sunhangfsck -t auto /dev/sunmkdir /mnt/sunhangydisk
+root@sun-virtual-machine:~# mkdir /mydiskount -t ato /dev/sdb1 /mnt/mydisksunhangmydiskkdir /mydiskmkdir /mydiskount -t ato /dev/sdb1 /mnt/mydisksunhangfsck -t auto /dev/sdb1ile -s /dev/sundf -hmount -t ato /dev/sun /mnt/sunhangfsck -t auto /dev/sunmkdir /mnt/sunhangount /dev/hda1 /mnt-t auto /dev/sdb1 /mnt/mydisk/dev/hda1 /mntkdir /mnt/sunhangfsck -t auto /dev/sunmount -t ato /dev/sun /mnt/sunhangfsck -t auto /dev/sundb1
+fsck util-linux 2.34
+root@sun-virtual-machine:~# mount -t auto /dev/sdb1 /mnt /mysdikskdisk
+mount: /mnt/mydisk: mount point does not exist.
+root@sun-virtual-machine:~# mount: /mnt/mydisk: mount point does not exist.
+
+Command 'mount:' not found, did you mean:
+
+  command 'mounty' from snap mounty (0.1.0)
+  command 'mount' from deb mount (2.34-0.1ubuntu9.4)
+
+See 'snap info <snapname>' for additional versions.
+
+root@sun-virtual-machine:~# ^C
+root@sun-virtual-machine:~# sudo mkdir /mnt/mydisk
+root@sun-virtual-machine:~# ls -l /mnt/mydisk
+ 0
+root@sun-virtual-machine:~# sudo mount -t auto /dev/sdb1 /mnt/mydisk
+mount: /mnt/mydisk:  /dev/sdb1 .
+root@sun-virtual-machine:~# sudo mount -t auto /dev/sdb1 /mnt/mydiskls -lsudo mkdirmount: /mnt/mydisk: mount point does not exist. -t auto /dev/sdb1 /mnt/mydiskfsck -t auto /dev/sdb1
+fsck util-linux 2.34
+root@sun-virtual-machine:~# fsck -t auto /dev/sdb1fsck -t auto /dev/sdb1sudo mount -t auto /dev/sdb1 /mnt/mydisk
+mount: /mnt/mydisk:  /dev/sdb1 .
+root@sun-virtual-machine:~# ^C
+root@sun-virtual-machine:~# 

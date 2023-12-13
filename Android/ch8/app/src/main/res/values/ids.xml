@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="crime_title" type="id" />
+    <item name="crime_solved" type="id" />
+    <item name="crime_date" type="id" />
+    <item name="fragment_container" type="id" />
+</resources>

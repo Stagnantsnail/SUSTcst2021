@@ -1,0 +1,119 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<style type="text/css">
+	@charset "utf-8";
+	*{
+		margin:0;
+		padding:0;
+	}
+	/*global css*/
+	body,h1,h2,h3,h4,h5,h6,hr,
+	p,blockquote,dl,dt,dd,ul,ol,li,pre,form,
+	fieldset,legend,button,input,textarea,th,td {
+		margin:0;padding:0;
+	}
+	
+	body,button,input,select,textarea {
+		font:12px/1.5 tahoma,arial,\5b8b\4f53;
+		line-height:15px;
+	}
+	
+	h1,h2,h3,h4,h5,h6{
+		font-size:100%;
+	}
+	address,cite,dfn,em,var{
+		font-style:normal;
+	}
+	code,kbd,pre,samp{
+		font-family:courier new,courier,monospace;
+	}
+	small{
+		font-size:12px;
+	}
+	ul,ol{
+		list-style:none;
+	}
+	a{
+		color:blue;
+		text-decoration:none;
+	}
+	a:hover{
+		color:blue;
+		text-decoration:underline;
+	}
+	a:active{
+		color:blue;
+		text-decoration:underline;
+	}
+	a:visited{
+		color:blue;
+		text-decoration:none;
+	}
+	a:link{
+		color:blue;
+		text-decoration:none;
+	}
+	sup{
+		vertical-align:text-top;
+	}
+	sub{
+		vertical-align:text-bottom;
+	}
+	legend{
+		color:#000;
+	}
+	fieldset,img{
+		border:0;
+	}
+	button,input,select,textarea{
+		font-size:100%;
+	}
+	table{
+		border-collapse:collapse;border-spacing:0;
+	}
+   #main {
+   position:relative;
+   	text-align:center;
+	width:auto;
+	height:800px;
+	padding:10px;
+	background-color:#E1E0DE
+   }
+   
+   ul #split {
+        margin:25px 0px 25px 0px;
+   }
+</style>
+</head>
+<body>
+ <div id="main">
+ 	<ul>
+		<li><img src="img/pyq.png" /></li>
+		<li><img src="img/tjhy.png" /></li>
+		<li id="split"></li>
+		<li><img src="img/fjdr.png" /></li>
+		<li><img src="img/yyy.png" /></li>
+		<li><img src="img/plp.png" /></li>
+		<span id="content"></span>
+	</ul>
+ </div>
+	<script type="text/javascript">
+		function showContent() {
+			var spanContent = window.document.getElementById('content');
+			//01 修改html
+			//var name = window.PersonService.getName();
+			//spanContent.innerHTML = "Hello Android Web!!!";
+
+			//02 通过json转化对象
+			var strPerson = window.PersonService.toString();
+			var person = eval("("+strPerson+")");
+			var str = "主人: " + person.name + "," + person.sex + "," + person.age;
+			spanContent.innerHTML = str;
+			//03 调用java代码
+			//window.PersonService.toActivityB();
+		}
+	</script>
+</body>
+</html>

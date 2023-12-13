@@ -1,0 +1,15 @@
+D:\Csharp\CSOAC1\CSOAC1_1\bin\Debug\net6.0\CSOAC1_1.exe
+D:\Csharp\CSOAC1\CSOAC1_1\bin\Debug\net6.0\CSOAC1_1.deps.json
+D:\Csharp\CSOAC1\CSOAC1_1\bin\Debug\net6.0\CSOAC1_1.runtimeconfig.json
+D:\Csharp\CSOAC1\CSOAC1_1\bin\Debug\net6.0\CSOAC1_1.dll
+D:\Csharp\CSOAC1\CSOAC1_1\bin\Debug\net6.0\CSOAC1_1.pdb
+D:\Csharp\CSOAC1\CSOAC1_1\obj\Debug\net6.0\CSOAC1_1.csproj.AssemblyReference.cache
+D:\Csharp\CSOAC1\CSOAC1_1\obj\Debug\net6.0\CSOAC1_1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Csharp\CSOAC1\CSOAC1_1\obj\Debug\net6.0\CSOAC1_1.AssemblyInfoInputs.cache
+D:\Csharp\CSOAC1\CSOAC1_1\obj\Debug\net6.0\CSOAC1_1.AssemblyInfo.cs
+D:\Csharp\CSOAC1\CSOAC1_1\obj\Debug\net6.0\CSOAC1_1.csproj.CoreCompileInputs.cache
+D:\Csharp\CSOAC1\CSOAC1_1\obj\Debug\net6.0\CSOAC1_1.dll
+D:\Csharp\CSOAC1\CSOAC1_1\obj\Debug\net6.0\refint\CSOAC1_1.dll
+D:\Csharp\CSOAC1\CSOAC1_1\obj\Debug\net6.0\CSOAC1_1.pdb
+D:\Csharp\CSOAC1\CSOAC1_1\obj\Debug\net6.0\CSOAC1_1.genruntimeconfig.cache
+D:\Csharp\CSOAC1\CSOAC1_1\obj\Debug\net6.0\ref\CSOAC1_1.dll

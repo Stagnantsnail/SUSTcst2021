@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>树形菜单</title>
+	</head>
+	<body>
+		<div class="box">
+			<div>
+				<a href="javascript:onClick=show('1')">帮助&认证<br>买家帮助</a>
+			</div>
+			<div id="1">
+				1、宝贝搜索浏览<br>
+				2、了解买家<br>
+				3、出价以及付款<br>
+			</div>
+		</div>
+		<script>
+			function show(d1){
+				if (document.getElementById(d1).style.display == 'none') {
+					document.getElementById(d1).style.display = 'block';
+				} else {
+					document.getElementById(d1).style.display = 'none'; 
+				}
+			}
+		</script>
+	</body>
+</html>

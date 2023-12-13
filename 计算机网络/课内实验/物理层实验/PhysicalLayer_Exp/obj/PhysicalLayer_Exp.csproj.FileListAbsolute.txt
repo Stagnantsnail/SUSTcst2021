@@ -1,0 +1,9 @@
+D:\User_Prog\Dot Net\C#\网络原理实验\物理层实验\PhysicalLayer_Exp\obj\Debug\PHL_Experiment.exe
+D:\User_Prog\Dot Net\C#\网络原理实验\物理层实验\PhysicalLayer_Exp\obj\Debug\PHL_Experiment.pdb
+D:\User_Prog\Dot Net\C#\网络原理实验\物理层实验\PhysicalLayer_Exp\bin\Debug\PHL_Experiment.exe
+D:\User_Prog\Dot Net\C#\网络原理实验\物理层实验\PhysicalLayer_Exp\bin\Debug\PHL_Experiment.pdb
+D:\User_Prog\Dot Net\C#\网络原理实验\物理层实验\PhysicalLayer_Exp\obj\Debug\ResolveAssemblyReference.cache
+D:\User_Prog\Dot Net\C#\网络原理实验\物理层实验\PhysicalLayer_Exp\obj\Debug\PHL_Experiment.ChildForm.resources
+D:\User_Prog\Dot Net\C#\网络原理实验\物理层实验\PhysicalLayer_Exp\obj\Debug\PHL_Experiment.MainForm.resources
+D:\User_Prog\Dot Net\C#\网络原理实验\物理层实验\PhysicalLayer_Exp\obj\Debug\PHL_Experiment.Properties.Resources.resources
+D:\User_Prog\Dot Net\C#\网络原理实验\物理层实验\PhysicalLayer_Exp\obj\Debug\PhysicalLayer_Exp.csproj.GenerateResource.Cache

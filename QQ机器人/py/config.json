@@ -1,0 +1,40 @@
+{
+    "openai": {
+         "api_key": ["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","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"],
+         "img_size": "1024x1024"
+    },
+    "chatgpt": {
+        "model": "gpt-3.5-turbo-16k-0613",
+        "temperature": 0.9,
+        "max_tokens": 13000,
+        "top_p": 1,
+        "echo": false,
+        "presence_penalty": 0,
+        "frequency_penalty": 0,
+        "preset": "你是我的人工智能助手，名字叫小猪"
+    },
+    "new_bing": {
+        "cookie_path": "cookies.json",
+        "conversation_style": "galileo"
+    },
+    "qq_bot": {
+        "qq_no": "2753622819",
+        "cqhttp_url": "http://localhost:8600",
+        "max_length": 9999,
+        "image_path": "../QBot/data/images",
+        "voice_path": "存放生成的音频文件的路径，填绝对路径",
+        "voice": "zh-CN-XiaoyiNeural",
+        "auto_confirm": false,
+        "admin_qq": "1554764731"
+    },
+    "text_to_image": {
+        "font_size": 30,
+        "width": 700,
+        "font_path": "fonts/sarasa-mono-sc-regular.ttf",
+        "offset_x": 50,
+        "offset_y": 50
+    },
+    "replicate": {
+        "api_token": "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"
+    }
+}

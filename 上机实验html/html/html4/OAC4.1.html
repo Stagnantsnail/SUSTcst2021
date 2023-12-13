@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="UTF-8">
+        <title>成绩的判断</title>
+    </head>
+    <body>
+        <script langusge="javascript">
+            var oper1=prompt("请输入你的成绩")
+            var sclass;
+            var string;
+            if(0<=oper1<60){
+                document.write("不及格")
+            }
+            else if(60<=oper1<70){
+                document.write("及格")
+            }
+            else if(70<=oper1<80){
+                document.write("中等")
+            }
+            else if(80<=oper1<90){
+                document.write("良好")
+            }
+            else if(90<=oper1<100){
+                document.write("优秀")
+            }
+            else{
+                document.write("非法输入")
+            }
+        </script>
+    </body>
+</html>

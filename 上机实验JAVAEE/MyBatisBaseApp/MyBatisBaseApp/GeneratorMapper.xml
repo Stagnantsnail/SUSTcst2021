@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE generatorConfiguration PUBLIC "-//mybatis.org//DTD MyBatis Generator Configuration 1.0//EN"
+        "http://mybatis.org/dtd/mybatis-generator-config_1_0.dtd">
+
+<generatorConfiguration>
+
+    <!--此处需要修改-->
+    <!--指定连接数据库的JDBC驱动包所在的位置-->
+    <classPathEntry location="D:/JAVA_DEV/lib(jars)/ConnectorJ/mysql-connector-java-8.0.15.jar"></classPathEntry>
+
+    <context id="MySQLTables" targetRuntime="MyBatis3">
+<!--        <plugin type="cn.edu.usts.cs.utils.ServiceAndControllerGeneratorPlugin" >-->
+<!--            <property name="targetProject" value="./src/main/java"/>-->
+<!--            <property name="servicePackage" value="cn.edu.usts.cs.service"/>-->
+<!--            <property name="serviceImplPackage" value="cn.edu.usts.cs.service"/>-->
+<!--            <property name="controllerPackage" value="cn.edu.usts.cs.controller"/>-->
+<!--            &lt;!&ndash;UserService,该值则为Service&ndash;&gt;-->
+<!--            <property name="serviceSuffix" value="Service"/>-->
+<!--            &lt;!&ndash;Service接口的父接口&ndash;&gt;-->
+<!--            <property name="superServiceInterface" value="org.aurochsframework.boot.commons.service.GeneralService"/>-->
+<!--            &lt;!&ndash;ServiceImpl的父类&ndash;&gt;-->
+<!--            <property name="superServiceImpl" value="org.aurochsframework.boot.commons.service.AbstractGeneralService"/>-->
+<!--            &lt;!&ndash;controller的父类接口&ndash;&gt;-->
+<!--            <property name="superController" value="org.aurochsframework.boot.commons.controller.GeneralCrudController"/>-->
+<!--        </plugin>-->
+
+        <commentGenerator>
+            <property name="suppressAllComments" value="true" /><!-- 是否取消注释 -->
+            <property name="suppressDate" value="true" /> <!-- 是否生成注释代时间戳 -->
+        </commentGenerator>
+
+        <!--此处需要修改-->
+        <!--数据库连接的信息的连接地址最后面加上&amp;nullCatalogMeansCurrent=true -->
+        <jdbcConnection driverClass="com.mysql.cj.jdbc.Driver"
+                        connectionURL="jdbc:mysql://localhost:3306/springdemo?useUnicode=true&amp;characterEncoding=UTF-8&amp;zeroDateTimeBehavior=CONVERT_TO_NULL&amp;serverTimezone=Asia/Shanghai&amp;useSSL=false&amp;nullCatalogMeansCurrent=true"
+                        userId="root"
+                        password="12345678">
+            <!--开启读取数据库注释：为了把注释写到相对应的注解里面-->
+            <property name="remarksReporting" value="true"></property>
+        </jdbcConnection>
+
+        <!--此处需要修改-->
+        <!--生成model类 targetPaceage指定model类的包名 targetProject指定生成的model放在哪个工程下-->
+        <javaModelGenerator targetPackage="cn.edu.usts.cs.model" targetProject="src/main/java" >
+
+            <property name="enableSubPackages" value="false"></property>
+            <property name="trimStrings" value="false"></property>
+        </javaModelGenerator>
+
+        <!--此处需要修改-->
+        <!--生成MyBaits的Mapper.xml文件 targetPackage指定mapper文件的包名 targetProject指定生成的mapper.xml放在哪个工程下-->
+        <sqlMapGenerator targetPackage="cn.edu.usts.cs.model" targetProject="src/main/java" >
+            <property name="enableSubPackages" value="false"></property>
+        </sqlMapGenerator>
+
+        <!--此处需要修改-->
+        <!--生成MyBatis的Mapper接口类文件 targetPackage指定mapper接口类的包名 targetProject指定生成的mapper接口放在哪个工程下 -->
+        <javaClientGenerator targetPackage="cn.edu.usts.cs.model" targetProject="src/main/java" type="XMLMAPPER">
+            <property name="enableSubPackages" value="false"></property>
+        </javaClientGenerator>
+
+        <!--生成service,serviceImpl-->
+<!--
+        <javaServiceGenerator targetPackage="cn.edu.usts.cs.service" targetProject="src/main/java"
+                              implementationPackage="cn.edu.usts.cs.service">
+        </javaServiceGenerator>
+-->
+        <!--生成controller-->
+        <!--javaControllerGenerator targetPackage=cn.edu.usts.cs.controller" targetProject="src/main/java">
+            <property name="superClass" value="cn.edu.usts.cs.controller.BaseController"></property>
+        </javaControllerGenerator>
+-->
+        <!--此处需要修改-->
+        <!--蓝色为需要自动生成的bean-->
+        <table tableName="user"
+               domainObjectName="User"
+               enableCountByExample="false"
+               enableUpdateByExample="false"
+               enableDeleteByExample="false"
+               enableSelectByExample="false"
+               selectByExampleQueryId="false"/>
+
+    </context>
+</generatorConfiguration>

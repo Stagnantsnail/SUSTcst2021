@@ -1,0 +1,252 @@
+=~=~=~=~=~=~=~=~=~=~=~= MobaXterm log 2023.10.23 10:56:06 =~=~=~=~=~=~=~=~=~=~=~=
+    
+                      MobaXterm Personal Edition v23.2                  
+                   (SSH client, X server and network tools)               
+                                                                          
+      SSH session to sun@192.168.124.128                                 
+        Direct SSH      :                                               
+        SSH compression :                                               
+        SSH-browser     :                                               
+        X11-forwarding  :    (remote display is forwarded through SSH)  
+                                                                          
+      For more info, ctrl+click on help or visit our website.            
+    
+
+Welcome to Ubuntu 20.04.3 LTS (GNU/Linux 5.15.0-83-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+159 updates can be applied immediately.
+To see these additional updates run: apt list --upgradable
+
+Your Hardware Enablement Stack (HWE) is supported until April 2025.
+*** System restart required ***
+Last login: Mon Oct 16 15:33:17 2023 from 192.168.124.1
+sun@sun-virtual-machine:~$ sudo
+usage: sudo -h | -K | -k | -V
+usage: sudo -v [-AknS] [-g group] [-h host] [-p prompt] [-u user]
+usage: sudo -l [-AknS] [-g group] [-h host] [-p prompt] [-U user] [-u user] [command]
+usage: sudo [-AbEHknPS] [-r role] [-t type] [-C num] [-g group] [-h host] [-p prompt] [-T
+            timeout] [-u user] [VAR=value] [-i|-s] [<command>]
+usage: sudo -e [-AknS] [-r role] [-t type] [-C num] [-g group] [-h host] [-p prompt] [-T timeout]
+            [-u user] file ...
+sun@sun-virtual-machine:~$ sudo su
+[sudo] sun  
+root@sun-virtual-machine:/home/sun# fdisk -l
+Disk /dev/loop04 KiB4096 8 
+ / 1 * 512 = 512 
+(/)512  / 512 
+I/O (/)512  / 512 
+
+
+Disk /dev/loop173.9 MiB77463552 151296 
+ / 1 * 512 = 512 
+(/)512  / 512 
+I/O (/)512  / 512 
+
+
+Disk /dev/loop263.48 MiB66547712 129976 
+ / 1 * 512 = 512 
+(/)512  / 512 
+I/O (/)512  / 512 
+
+
+Disk /dev/loop363.32 MiB66392064 129672 
+ / 1 * 512 = 512 
+(/)512  / 512 
+I/O (/)512  / 512 
+
+
+Disk /dev/loop455.63 MiB58314752 113896 
+ / 1 * 512 = 512 
+(/)512  / 512 
+I/O (/)512  / 512 
+
+
+Disk /dev/loop573.92 MiB77492224 151352 
+ / 1 * 512 = 512 
+(/)512  / 512 
+I/O (/)512  / 512 
+
+
+Disk /dev/loop6219 MiB229638144 448512 
+ / 1 * 512 = 512 
+(/)512  / 512 
+I/O (/)512  / 512 
+
+
+Disk /dev/loop755.68 MiB58363904 113992 
+ / 1 * 512 = 512 
+(/)512  / 512 
+I/O (/)512  / 512 
+
+
+Disk /dev/sda40 GiB42949672960 83886080 
+Disk model: VMware Virtual S
+ / 1 * 512 = 512 
+(/)512  / 512 
+I/O (/)512  / 512 
+dos
+0xc5df3102
+
+                        Id 
+/dev/sda1  *       2048  1050623  1048576  512M  b W95 FAT32
+/dev/sda2       1052670 83886079 82833410 39.5G  5 
+/dev/sda5       1052672 83884031 82831360 39.5G 83 Linux
+
+
+
+
+Disk /dev/loop8218.4 MiB228999168 447264 
+ / 1 * 512 = 512 
+(/)512  / 512 
+I/O (/)512  / 512 
+
+
+Disk /dev/loop9346.34 MiB363151360 709280 
+ / 1 * 512 = 512 
+(/)512  / 512 
+I/O (/)512  / 512 
+
+
+Disk /dev/loop10349.71 MiB366682112 716176 
+ / 1 * 512 = 512 
+(/)512  / 512 
+I/O (/)512  / 512 
+
+
+Disk /dev/loop11496.9 MiB521015296 1017608 
+ / 1 * 512 = 512 
+(/)512  / 512 
+I/O (/)512  / 512 
+
+
+Disk /dev/loop12496.10 MiB521121792 1017816 
+ / 1 * 512 = 512 
+(/)512  / 512 
+I/O (/)512  / 512 
+
+
+Disk /dev/loop1365.22 MiB68378624 133552 
+ / 1 * 512 = 512 
+(/)512  / 512 
+I/O (/)512  / 512 
+
+
+Disk /dev/loop1491.7 MiB96141312 187776 
+ / 1 * 512 = 512 
+(/)512  / 512 
+I/O (/)512  / 512 
+
+
+Disk /dev/loop1545.95 MiB48160768 94064 
+ / 1 * 512 = 512 
+(/)512  / 512 
+I/O (/)512  / 512 
+
+
+Disk /dev/loop1612.33 MiB12922880 25240 
+ / 1 * 512 = 512 
+(/)512  / 512 
+I/O (/)512  / 512 
+
+
+Disk /dev/loop1740.86 MiB42827776 83648 
+ / 1 * 512 = 512 
+(/)512  / 512 
+I/O (/)512  / 512 
+
+
+Disk /dev/loop1840.88 MiB42840064 83672 
+ / 1 * 512 = 512 
+(/)512  / 512 
+I/O (/)512  / 512 
+root@sun-virtual-machine:/home/sun# fdisk /dev/sda
+
+ fdisk (util-linux 2.34)
+
+
+
+
+( m ) m
+
+
+
+  DOS (MBR)
+   a     
+   b    BSD 
+   c    dos 
+
+  
+   d   
+   F   
+   l   
+   n   
+   p   
+   t   
+   v   
+   i   
+
+  
+   m   
+   u    / 
+   x   ()
+
+  
+   I    sfdisk 
+   O    sfdisk 
+
+  
+   w   
+   q   
+
+  
+   g    GPT 
+   G    GPT (IRIX) 
+   o    DOS 
+   s    Sun 
+
+
+( m ) p
+Disk /dev/sda40 GiB42949672960 83886080 
+Disk model: VMware Virtual S
+ / 1 * 512 = 512 
+(/)512  / 512 
+I/O (/)512  / 512 
+dos
+0xc5df3102
+
+                        Id 
+/dev/sda1  *       2048  1050623  1048576  512M  b W95 FAT32
+/dev/sda2       1052670 83886079 82833410 39.5G  5 
+/dev/sda5       1052672 83884031 82831360 39.5G 83 Linux
+
+( m ) n
+
+ 6
+
+
+( m ) ^C
+ 
+
+root@sun-virtual-machine:/home/sun# useradd -d /home/su
+root@sun-virtual-machine:/home/sun# sudo
+usage: sudo -h | -K | -k | -V
+usage: sudo -v [-AknS] [-g group] [-h host] [-p prompt] [-u user]
+usage: sudo -l [-AknS] [-g group] [-h host] [-p prompt] [-U user] [-u user] [command]
+usage: sudo [-AbEHknPS] [-r role] [-t type] [-C num] [-g group] [-h host] [-p prompt] [-T
+            timeout] [-u user] [VAR=value] [-i|-s] [<command>]
+usage: sudo -e [-AknS] [-r role] [-t type] [-C num] [-g group] [-h host] [-p prompt] [-T timeout]
+            [-u user] file ...
+root@sun-virtual-machine:/home/sun# su sun
+sun@sun-virtual-machine:~$ sudo service apache2 start
+[sudo] sun  
+sun@sun-virtual-machine:~$ sudo systemctl get-default
+graphical.target
+sun@sun-virtual-machine:~$ graphical.target
+graphical.target
+sun@sun-virtual-machine:~$ ^C
+sun@sun-virtual-machine:~$ graphical.target^C
+sun@sun-virtual-machine:~$ 

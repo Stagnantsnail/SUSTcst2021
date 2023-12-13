@@ -1,0 +1,5 @@
+C:\Documents and Settings\ni\My Documents\教学资料\2008-2009第二学期\计算机网络原理\TCP_IP编程\ChatClient\ChatClient\bin\Debug\ChatClient.exe
+C:\Documents and Settings\ni\My Documents\教学资料\2008-2009第二学期\计算机网络原理\TCP_IP编程\ChatClient\ChatClient\bin\Debug\ChatClient.pdb
+C:\Documents and Settings\ni\My Documents\教学资料\2008-2009第二学期\计算机网络原理\TCP_IP编程\ChatClient\ChatClient\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\ni\My Documents\教学资料\2008-2009第二学期\计算机网络原理\TCP_IP编程\ChatClient\ChatClient\obj\Debug\ChatClient.exe
+C:\Documents and Settings\ni\My Documents\教学资料\2008-2009第二学期\计算机网络原理\TCP_IP编程\ChatClient\ChatClient\obj\Debug\ChatClient.pdb

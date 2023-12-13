@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>AJAX Post使用示例</title>
+	
+	<script type="text/javascript" src="../js/easyui/jquery.min.js" >
+	</script>
+
+	<script>
+		$(document).ready(function(){
+			$("button").click(function(){
+				$.post("demo_test_post.jsp",{
+					webSite:"苏州科技大学",
+					url:"http://www.usts.edu.cn"
+				},
+				function(data,status){
+					alert("数据: \n" + data + "\n状态: " + status);
+					//JSON数据解析
+					
+				});
+			});
+		});
+		
+		$(function () {
+			$("#submitLogin").click(function () {
+				$.ajax({
+					url: "./register.jsp",
+					type: "POST",
+					datatype:"JSON",
+					data: {name:$("#username").val(),passwd:$("#password").val()},
+					success: function (data,status) {
+						// alert("提交成功!\n" + data);
+						console.log(data);								            
+						var json = eval("(" + data + ")");  //JSON字符串转为JSON对象方法一
+						msg = "提交成功!\n" + json.name + ", " + json.password;
+						$("#divResult").html(msg);;
+					},
+					error: function () {
+						console.log(status);
+						alert("提交失败！");
+					}
+				});
+			});
+			
+			
+			$("#getAjaxMessage").click(function () {
+				$.post("./register.jsp", { 
+					name:"Tom",
+					passwd:"jacktom"
+					}, 
+					function (data ,status) {
+						var json = $.parseJSON(data);		//JSON字符串转为JSON对象方法二
+						var html = "<ul class='newslist'>";
+						console.log(json);				
+						
+						html += "<li class='inaline'><a  href='detail.html?id="
+									+ json.name + "' target='_blank'>" + json.name + 
+									"</a></li>";
+									
+						html += "<li class='inaline'><a  href='detail.html?id="
+									+ json.password + "' target='_blank'>" + json.password + 
+									"</a></li>";			
+						// 数组的处理
+						// for (var i = 0; i < json.length; i++) {
+						// 		html += "<li class='inaline'><a  href='detail.html?id=" 
+						// 			+ json[i].name + "' target='_blank'>" + json[i].name + 
+						// 			"</a>    " + FormatDate('20180102', 'date') + "</li>";
+						// }
+						html += "</ul>";
+						console.log(html);
+					   $("#divResult").html(html);
+				
+				});
+			});
+		});
+
+	// jsonObject = {"name":"hey","age":18}   # json对象
+// jsonArray=[{"name":"hey","age":18},{"name":"hai","age":19}]   # json数组
+	// json字符串与json对象间的转换	
+	// 转 json （字符串）
+	// var json=JSON.stringify(obj);
+	// 转 obj （对象或数组）
+	// var obj=JSON.parse(jsonStr);	//仅可转换标准json数据
+	// var obj=eval("("+jsonStr+")");	//万能转换
+	// var json = $.parseJSON(jsonStr);
+	</script>
+</head>
+<body>
+
+	<button>发送一个 HTTP POST 请求页面并获取返回内容</button>
+	<hr>
+	用户名:<input type="text" id="username" value="" /><br /><br />
+	口  令:<input type="text" id="password" value="" /><br />
+　　<input type="button" value="提交" id="submitLogin">
+	<div id="divResult" ></div>
+
+	<hr>
+	<input type="button" value="提交" id="getAjaxMessage">
+	
+
+</body>
+</html>

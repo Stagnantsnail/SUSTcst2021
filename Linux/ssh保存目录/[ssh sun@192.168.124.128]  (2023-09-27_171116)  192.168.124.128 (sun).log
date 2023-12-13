@@ -1,0 +1,33 @@
+=~=~=~=~=~=~=~=~=~=~=~= MobaXterm log 2023.09.27 17:11:16 =~=~=~=~=~=~=~=~=~=~=~=
+    
+                      MobaXterm Personal Edition v23.2                  
+                   (SSH client, X server and network tools)               
+                                                                          
+      SSH session to sun@192.168.124.128                                 
+        Direct SSH      :                                               
+        SSH compression :                                               
+        SSH-browser     :                                               
+        X11-forwarding  :    (remote display is forwarded through SSH)  
+                                                                          
+      For more info, ctrl+click on help or visit our website.            
+    
+
+Welcome to Ubuntu 20.04.3 LTS (GNU/Linux 5.15.0-83-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+163 updates can be applied immediately.
+To see these additional updates run: apt list --upgradable
+
+New release '22.04.3 LTS' available.
+Run 'do-release-upgrade' to upgrade to it.
+
+Your Hardware Enablement Stack (HWE) is supported until April 2025.
+Last login: Wed Sep 27 16:46:33 2023 from 192.168.124.1
+sun@sun-virtual-machine:~$ sudo service apache2 statussudo tail -f /var/log/apache2/access.log
+[sudo] sun  
+192.168.124.128 - - [27/Sep/2023:17:07:43 +0800] "GET / HTTP/1.1" 200 3477 "-" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/117.0"
+192.168.124.128 - - [27/Sep/2023:17:07:43 +0800] "GET /icons/ubuntu-logo.png HTTP/1.1" 200 3623 "http://192.168.124.128/" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/117.0"
+192.168.124.128 - - [27/Sep/2023:17:07:43 +0800] "GET /favicon.ico HTTP/1.1" 404 493 "http://192.168.124.128/" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/117.0"

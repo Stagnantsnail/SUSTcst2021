@@ -1,0 +1,80 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal" >
+        <Button
+            android:id="@+id/btn_sendNtf"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="发送通知" />
+        <Button
+            android:id="@+id/btn_cancelNtf"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="取消通知" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="3dp"
+        android:background="#00ffcc"
+        />
+    <Button
+        android:id="@+id/btn_startSrv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:onClick="ctrlService"
+        android:text="Start MyService" />
+    <Button
+        android:id="@+id/btn_stopSrv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:onClick="ctrlService"
+        android:text="Stop MyService" />
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="3dp"
+        android:background="#00ffcc"
+        />
+    <Button
+        android:id="@+id/btn_bindSrv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:onClick="ctrlService2"
+        android:text="Bind MyService" />
+    <Button
+        android:id="@+id/btn_unbindSrv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:onClick="ctrlService2"
+        android:text="Unbind MyService" />
+    <Button
+        android:id="@+id/btn_getNumber"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:onClick="ctrlService2"
+        android:text="get Number" />
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="3dp"
+        android:background="#00ffcc"
+        />
+    <Button
+        android:id="@+id/btn_bindAliPay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:onClick="bindAliPayService"
+        android:text="绑定支付宝" />
+    <Button
+        android:id="@+id/btn_callAliPay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:onClick="callAliPayService"
+        android:text="调用支付宝" />
+</LinearLayout>

@@ -1,0 +1,253 @@
+=~=~=~=~=~=~=~=~=~=~=~= MobaXterm log 2023.09.27 16:46:33 =~=~=~=~=~=~=~=~=~=~=~=
+    
+                      MobaXterm Personal Edition v23.2                  
+                   (SSH client, X server and network tools)               
+                                                                          
+      SSH session to sun@192.168.124.128                                 
+        Direct SSH      :                                               
+        SSH compression :                                               
+        SSH-browser     :                                               
+        X11-forwarding  :    (remote display is forwarded through SSH)  
+                                                                          
+      For more info, ctrl+click on help or visit our website.            
+    
+
+Welcome to Ubuntu 20.04.3 LTS (GNU/Linux 5.15.0-83-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+163 updates can be applied immediately.
+To see these additional updates run: apt list --upgradable
+
+New release '22.04.3 LTS' available.
+Run 'do-release-upgrade' to upgrade to it.
+
+Your Hardware Enablement Stack (HWE) is supported until April 2025.
+Last login: Wed Sep 27 16:40:42 2023 from 192.168.124.1
+sun@sun-virtual-machine:~$ vi sunsujmm.sh
+"sunsum.sh" [New File]~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                #!/bin/bash
+  echo ""  read num1    echo ""  read num2    sum=$(($num1 + $num2))    echo "$sum":qwwq"sunsum.sh" [New File] 11 lines, 176 characters written
+sun@sun-virtual-machine:~$ bash sunhasum.sh
+
+5
+
+6
+11
+sun@sun-virtual-machine:~$ sudo apt-get install apache2
+[sudo] sun  
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+
+  apache2-bin apache2-data apache2-utils libapr1 libaprutil1
+  libaprutil1-dbd-sqlite3 libaprutil1-ldap liblua5.2-0
+
+  apache2-doc apache2-suexec-pristine | apache2-suexec-custom
+
+  apache2 apache2-bin apache2-data apache2-utils libapr1 libaprutil1
+  libaprutil1-dbd-sqlite3 libaprutil1-ldap liblua5.2-0
+ 0  9  0  160 
+ 1,822 kB 
+ 7,952 kB 
+ [Y/n] y
+0% []0% []0% [ mirrors.tuna.tsinghua.edu.cn] []                                                                   0% [ mirrors.tuna.tsinghua.edu.cn (101.6.15.130)]                                                             :1 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal/main amd64 libapr1 amd64 1.6.5-1ubuntu1 [91.4 kB]
+                                                             0% [1 libapr1 2,427 B/91.4 kB 3%]2% [1 libapr1 50.7 kB/91.4 kB 56%]                                  6% []              :2 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 libaprutil1 amd64 1.6.1-4ubuntu2.2 [85.1 kB]
+6% [2 libaprutil1 3,787 B/85.1 kB 4%]10% [2 libaprutil1 76.9 kB/85.1 kB 90%]                                       12% []                        :3 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 libaprutil1-dbd-sqlite3 amd64 1.6.1-4ubuntu2.2 [10.5 kB]
+                        :4 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 libaprutil1-ldap amd64 1.6.1-4ubuntu2.2 [8,752 B]
+15% [4 libaprutil1-ldap 2,684 B/8,752 B 31%]                                            17% []                        :5 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal/main amd64 liblua5.2-0 amd64 5.2.4-1.1build3 [106 kB]
+20% [5 liblua5.2-0 67.5 kB/106 kB 64%]                                      24% []                        :6 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 apache2-bin amd64 2.4.41-4ubuntu3.14 [1,182 kB]
+26% [6 apache2-bin 29.0 kB/1,182 kB 2%]32% [6 apache2-bin 176 kB/1,182 kB 15%]41% [6 apache2-bin 368 kB/1,182 kB 31%]48% [6 apache2-bin 536 kB/1,182 kB 45%]57% [6 apache2-bin 752 kB/1,182 kB 64%]70% [6 apache2-bin 1,046 kB/1,182 kB 88%]                                         78% []                        :7 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 apache2-data all 2.4.41-4ubuntu3.14 [158 kB]
+79% [7 apache2-data 19.1 kB/158 kB 12%]85% [7 apache2-data 152 kB/158 kB 96%]                             266 kB/s 088% []                                           266 kB/s 0                                                                                :8 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 apache2-utils amd64 2.4.41-4ubuntu3.14 [84.4 kB]
+88% [8 apache2-utils 3,903 B/84.4 kB 5%]                           266 kB/s 094% []                                                    266 kB/s 0                                                                                :9 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 apache2 amd64 2.4.41-4ubuntu3.14 [95.6 kB]
+96% [9 apache2 50.8 kB/95.6 kB 53%]                                266 kB/s 0100% []                                                   266 kB/s 0                                                                                 1,822 kB 7 (276 kB/s)
+ libapr1:amd64
+( ... ( ... 5%( ... 10%( ... 15%( ... 20%( ... 25%( ... 30%( ... 35%( ... 40%( ... 45%( ... 50%( ... 55%( ... 60%( ... 65%( ... 70%( ... 75%( ... 80%( ... 85%( ... 90%( ... 95%( ... 100%( ...  185493 )
+ .../0-libapr1_1.6.5-1ubuntu1_amd64.deb  ...
+ libapr1:amd64 (1.6.5-1ubuntu1) ...
+ libaprutil1:amd64
+ .../1-libaprutil1_1.6.1-4ubuntu2.2_amd64.deb  ...
+ libaprutil1:amd64 (1.6.1-4ubuntu2.2) ...
+ libaprutil1-dbd-sqlite3:amd64
+ .../2-libaprutil1-dbd-sqlite3_1.6.1-4ubuntu2.2_amd64.deb  ...
+ libaprutil1-dbd-sqlite3:amd64 (1.6.1-4ubuntu2.2) ...
+ libaprutil1-ldap:amd64
+ .../3-libaprutil1-ldap_1.6.1-4ubuntu2.2_amd64.deb  ...
+ libaprutil1-ldap:amd64 (1.6.1-4ubuntu2.2) ...
+ liblua5.2-0:amd64
+ .../4-liblua5.2-0_5.2.4-1.1build3_amd64.deb  ...
+ liblua5.2-0:amd64 (5.2.4-1.1build3) ...
+ apache2-bin
+ .../5-apache2-bin_2.4.41-4ubuntu3.14_amd64.deb  ...
+ apache2-bin (2.4.41-4ubuntu3.14) ...
+ apache2-data
+ .../6-apache2-data_2.4.41-4ubuntu3.14_all.deb  ...
+ apache2-data (2.4.41-4ubuntu3.14) ...
+ apache2-utils
+ .../7-apache2-utils_2.4.41-4ubuntu3.14_amd64.deb  ...
+ apache2-utils (2.4.41-4ubuntu3.14) ...
+ apache2
+ .../8-apache2_2.4.41-4ubuntu3.14_amd64.deb  ...
+ apache2 (2.4.41-4ubuntu3.14) ...
+ libapr1:amd64 (1.6.5-1ubuntu1) ...
+ liblua5.2-0:amd64 (5.2.4-1.1build3) ...
+ apache2-data (2.4.41-4ubuntu3.14) ...
+ libaprutil1:amd64 (1.6.1-4ubuntu2.2) ...
+ libaprutil1-ldap:amd64 (1.6.1-4ubuntu2.2) ...
+ libaprutil1-dbd-sqlite3:amd64 (1.6.1-4ubuntu2.2) ...
+ apache2-utils (2.4.41-4ubuntu3.14) ...
+ apache2-bin (2.4.41-4ubuntu3.14) ...
+ apache2 (2.4.41-4ubuntu3.14) ...
+Enabling module mpm_event.
+Enabling module authz_core.
+Enabling module authz_host.
+Enabling module authn_core.
+Enabling module auth_basic.
+Enabling module access_compat.
+Enabling module authn_file.
+Enabling module authz_user.
+Enabling module alias.
+Enabling module dir.
+Enabling module autoindex.
+Enabling module env.
+Enabling module mime.
+Enabling module negotiation.
+Enabling module setenvif.
+Enabling module filter.
+Enabling module deflate.
+Enabling module status.
+Enabling module reqtimeout.
+Enabling conf charset.
+Enabling conf localized-error-pages.
+Enabling conf other-vhosts-access-log.
+Enabling conf security.
+Enabling conf serve-cgi-bin.
+Enabling site 000-default.
+Created symlink /etc/systemd/system/multi-user.target.wants/apache2.service  /lib/systemd/system/apache2.service.
+Created symlink /etc/systemd/system/multi-user.target.wants/apache-htcacheclean.service  /lib/systemd/system/apache-htcacheclean.service.
+ ufw (0.36-6)  ...
+ systemd (245.4-4ubuntu3.20)  ...
+ man-db (2.9.1-1)  ...
+ libc-bin (2.31-0ubuntu9.7)  ...
+sun@sun-virtual-machine:~$ sudo nano /var/www/html/index.html
+[ ... ][  375  ]  GNU nano 4.8                 /var/www/html/index.html                          ^G ^O ^W ^K   ^J ^C ^X ^R ^\ ^U   ^T   ^_ <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.or><html xmlns="http://www.w3.org/1999/xhtml"><!--    Modified from the Debian original for Ubuntu    Last updated: 2016-11-16    See: https://launchpad.net/bugs/1288690  --><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><title>Apache2 Ubuntu Default Page: It works</title><style type="text/css" media="screen">* {margin: 0px 0px 0px 0px;padding: 0px 0px 0px 0px;}body, html {padding: 3px 3px 3px 3px;background-color: #D8DBE2;font-family: Verdana, sans-serif;font-size: 11pt;text-align: center;}div.main_page {position: relative;display: table;width: 800px;
+margin-bottom: 3px;margin-left: auto;margin-right: auto;padding: 0px 0px 0px 0px;border-width: 2px;border-color: #212738;border-style: solid;background-color: #FFFFFF;text-align: center;}div.page_header {height: 99px;width: 100%;background-color: #F5F6F7;}div.page_header span {margin: 15px 0px 0px 50px;font-size: 180%;font-weight: bold;}div.page_header img {margin: 3px 0px 0px 40px;border: 0px 0px 0px;}div.table_of_contents {clear: left;min-width: 200px;margin: 3px 3px 3px 3px;background-color: #FFFFFF;text-align: left;}div.table_of_contents_item {clear: left;width: 100%;margin: 4px 0px 0px 0px;background-color: #FFFFFF;color: #000000;text-align: left;}div.table_of_contents_item a {margin: 6px 0px 0px 6px;}div.content_section {margin: 3px 3px 3px 3px;background-color: #FFFFFF;text-align: left;}div.content_section_text {padding: 4px 8px 4px 8px;color: #000000;font-size: 100%;}div.content_section_text pre {margin: 8px 0px 8px 0px;padding: 8px 8px 8px 8px;border-width: 1px;border-style: dotted;border-color: #000000;background-color: #F5F6F7;font-style: italic;}div.content_section_text p {margin-bottom: 6px;}div.content_section_text ul, div.content_section_text li {padding: 4px 8px 4px 16px;}div.section_header {padding: 3px 6px 3px 6px;background-color: #8E9CB2;color: #FFFFFF;font-weight: bold;font-size: 112%;text-align: center;}div.section_header_red {background-color: #CD214F;}div.section_header_grey {background-color: #9F9386;}.floating_element {position: relative;float: left;}div.table_of_contents_item a,div.content_section_text a {text-decoration: none;font-weight: bold;}div.table_of_contents_item a:link,div.table_of_contents_item a:visited,div.table_of_contents_item a:active {color: #000000;}div.table_of_contents_item a:hover {background-color: #000000;color: #FFFFFF;}div.content_section_text a:link,div.content_section_text a:visited,div.content_section_text a:active {background-color: #DCDFE6;color: #000000;}div.content_section_text a:hover {background-color: #000000;color: #DCDFE6;}div.validator {}</style></head><body><div class="main_page"><div class="page_header floating_element"><img src="/icons/ubuntu-logo.png" alt="Ubuntu Logo" class="floating_elem><span class="floating_element">Apache2 Ubuntu Default Page</span></div><!--      <div class="table_of_contents floating_element"> <div class="section_header section_header_grey"> TABLE OF CONTENTS </div> <div class="table_of_contents_item floating_element"> <a href="#about">About</a> </div> <div class="table_of_contents_item floating_element"> <a href="#changes">Changes</a> </div> <div class="table_of_contents_item floating_element"> <a href="#scope">Scope</a> </div> <div class="table_of_contents_item floating_element"> <a href="#files">Config files</a> </div> </div>--><div class="content_section floating_element"><div class="section_header section_header_red"><div id="about"></div>It works!</div><div class="content_section_text"><p>This is the default welcome page used to test the correctoperation of the Apache2 server after installation on Ubuntu sys>It is based on the equivalent page on Debian, from which the Ubu>packaging is derived.If you can read this page, it means that the Apache HTTP server >this site is working properly. You should <b>replace this file</><tt>/var/www/html/index.html</tt>) before continuing to operate ></p><p>If you are a normal user of this web site and don't know what th>about, this probably means that the site is currently unavailabl>maintenance.If the problem persists, please contact the site's administrator.</p> <div class="table_of_contents_item floating_element"> <div class="table_of_contents_item floating_element"> <a href="#changes">Changes</a> </div> <div class="table_of_contents_item floating_element"> <a href="#about">About</a> </div> <div class="section_header section_header_grey"> TABLE OF CONTENTS </div></span></div><!--      <div class="table_of_contents floating_element"><img src="/icons/ubuntu-logo.png" alt="Ubuntu Logo" class="floating_elem><span class="floating_element">Apache2 Ubuntu Default Page<body><div class="main_page"><div class="page_header floating_element">} </style></head>}div.validator {background-color: #000000;color: #DCDFE6;}div.content_section_text a:hover {background-color: #DCDFE6;color: #000000;div.content_section_text a:link,div.content_section_text a:visited,div.content_section_text a:active {color: #FFFFFF;}div.table_of_contents_item a:hover {background-color: #000000;color: #000000;}div.table_of_contents_item a:link,div.table_of_contents_item a:visited,div.table_of_contents_item a:active {font-weight: bold;}div.table_of_contents_item a,div.content_section_text a {text-decoration: none;float: left;}.floating_element {position: relative;div.section_header_grey {background-color: #9F9386;}background-color: #CD214F;}}div.section_header_red {font-weight: bold;font-size: 112%;text-align: center;background-color: #8E9CB2;color: #FFFFFF;div.section_header {padding: 3px 6px 3px 6px;padding: 4px 8px 4px 16px;}}div.content_section_text ul, div.content_section_text li {div.content_section_text p {margin-bottom: 6px;font-style: italic;}border-color: #000000;background-color: #F5F6F7;border-width: 1px;border-style: dotted;div.content_section_text pre {margin: 8px 0px 8px 0px;padding: 8px 8px 8px 8px;font-size: 100%;}padding: 4px 8px 4px 8px;color: #000000;}div.content_section_text {background-color: #FFFFFF;text-align: left;div.content_section {margin: 3px 3px 3px 3px;margin: 6px 0px 0px 6px;}}div.table_of_contents_item a {color: #000000;text-align: left;margin: 4px 0px 0px 0px;background-color: #FFFFFF;width: 100%;div.table_of_contents_item {clear: left;text-align: left;}margin: 3px 3px 3px 3px;background-color: #FFFFFF;min-width: 200px;div.table_of_contents {clear: left;border: 0px 0px 0px;}div.page_header img {margin: 3px 0px 0px 40px;font-size: 180%;font-weight: bold;}div.page_header span {margin: 15px 0px 0px 50px;background-color: #F5F6F7;}height: 99px;width: 100%;}div.page_header {background-color: #FFFFFF;text-align: center;border-color: #212738;border-style: solid;padding: 0px 0px 0px 0px;border-width: 2px;margin-bottom: 3px;margin-left: auto;margin-right: auto;width: 800px;div.main_page {position: relative;display: table;text-align: center;}font-family: Verdana, sans-serif;font-size: 11pt;padding: 3px 3px 3px 3px;background-color: #D8DBE2;}body, html {* {margin: 0px 0px 0px 0px;padding: 0px 0px 0px 0px;<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><title>Apache2 Ubuntu Default Page: It works</title><style type="text/css" media="screen">    See: https://launchpad.net/bugs/1288690  --><head><!--    Modified from the Debian original for Ubuntu    Last updated: 2016-11-16<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.or><html xmlns="http://www.w3.org/1999/xhtml">  GNU nano 4.8                 /var/www/html/index.html                          <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.or><html xmlns="http://www.w3.org/1999/xhtml"><!--    Modified from the Debian original for Ubuntu    Last updated: 2016-11-16    See: https://launchpad.net/bugs/1288690  --><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><title>Apache2 Ubuntu Default Page: It works</title><style type="text/css" media="screen">* {margin: 0px 0px 0px 0px;padding: 0px 0px 0px 0px;}body, html {padding: 3px 3px 3px 3px;background-color: #D8DBE2;font-family: Verdana, sans-serif;font-size: 11pt;text-align: center;}div.main_page {position: relative;display: table;width: 800px;^G ^O ^W ^K   ^J ^C ^X ^R ^\ ^U   ^T   ^_   GNU nano 4.8                 /var/www/html/index.html                          <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.or><html xmlns="http://www.w3.org/1999/xhtml"><!--    Modified from the Debian original for Ubuntu    Last updated: 2016-11-16    See: https://launchpad.net/bugs/1288690  --><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><title>Apache2 Ubuntu Default Page: It works</title><style type="text/css" media="screen">* {margin: 0px 0px 0px 0px;padding: 0px 0px 0px 0px;}body, html {padding: 3px 3px 3px 3px;background-color: #D8DBE2;font-family: Verdana, sans-serif;font-size: 11pt;text-align: center;}div.main_page {position: relative;display: table;width: 800px;       /var/www/html/index.html             g/TR/xhtml1/D>^G ^O ^W ^K     ^J ^C ^X ^R ^\ ^U     ^T     ^_ 
+margin-bottom: 3px;margin-left: auto;margin-right: auto;padding: 0px 0px 0px 0px;border-width: 2px;border-color: #212738;border-style: solid;background-color: #FFFFFF;text-align: center;}div.page_header {height: 99px;width: 100%;background-color: #F5F6F7;}div.page_header span {margin: 15px 0px 0px 50px;font-size: 180%;font-weight: bold;}div.page_header img {margin: 3px 0px 0px 40px;border: 0px 0px 0px;}margin-bottom: 3px;width: 800px;div.main_page {position: relative;display: table;text-align: center;}font-family: Verdana, sans-serif;font-size: 11pt;padding: 3px 3px 3px 3px;background-color: #D8DBE2;}body, html {* {margin: 0px 0px 0px 0px;padding: 0px 0px 0px 0px;<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><title>Apache2 Ubuntu Default Page: It works</title><style type="text/css" media="screen">    See: https://launchpad.net/bugs/1288690  --><head><!--    Modified from the Debian original for Ubuntu    Last updated: 2016-11-16<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/D><html xmlns="http://www.w3.org/1999/xhtml">
+margin-bottom: 3px;margin-left: auto;margin-right: auto;padding: 0px 0px 0px 0px;border-width: 2px;border-color: #212738;border-style: solid;background-color: #FFFFFF;text-align: center;}div.page_header {height: 99px;width: 100%;background-color: #F5F6F7;}div.page_header span {margin: 15px 0px 0px 50px;font-size: 180%;font-weight: bold;}div.page_header img {margin: 3px 0px 0px 40px;border: 0px 0px 0px;}div.table_of_contents {clear: left;min-width: 200px;margin: 3px 3px 3px 3px;background-color: #FFFFFF;text-align: left;}div.table_of_contents_item {clear: left;width: 100%;margin: 4px 0px 0px 0px;background-color: #FFFFFF;div.page_header span {background-color: #F5F6F7;}height: 99px;width: 100%;}div.page_header {background-color: #FFFFFF;text-align: center;border-color: #212738;border-style: solid;padding: 0px 0px 0px 0px;border-width: 2px;margin-bottom: 3px;margin-left: auto;margin-right: auto;width: 800px;div.main_page {position: relative;display: table;text-align: center;}font-family: Verdana, sans-serif;font-size: 11pt;padding: 3px 3px 3px 3px;background-color: #D8DBE2;}body, html {* {margin: 0px 0px 0px 0px;padding: 0px 0px 0px 0px;<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><title>Apache2 Ubuntu Default Page: It works</title><style type="text/css" media="screen">
+background-color: #FFFFFF;text-align: center;}div.page_header {height: 99px;width: 100%;background-color: #F5F6F7;}div.page_header span {margin: 15px 0px 0px 50px;font-size: 180%;font-weight: bold;}div.page_header img {margin: 3px 0px 0px 40px;border: 0px 0px 0px;}div.table_of_contents {clear: left;min-width: 200px;margin: 3px 3px 3px 3px;background-color: #FFFFFF;text-align: left;}div.table_of_contents_item {clear: left;width: 100%;margin: 4px 0px 0px 0px;background-color: #FFFFFF;color: #000000;text-align: left;}div.table_of_contents_item a {margin: 6px 0px 0px 6px;}div.content_section {margin: 3px 3px 3px 3px;background-color: #FFFFFF;text-align: left;}div.content_section_text {padding: 4px 8px 4px 8px;color: #000000;font-size: 100%;}div.content_section_text pre {margin: 8px 0px 8px 0px;padding: 8px 8px 8px 8px;border-width: 1px;border-style: dotted;border-color: #000000;background-color: #F5F6F7;font-style: italic;}div.content_section_text p {margin-bottom: 6px;}div.content_section_text ul, div.content_section_text li {padding: 4px 8px 4px 16px;}div.section_header {padding: 3px 6px 3px 6px;background-color: #8E9CB2;color: #FFFFFF;font-weight: bold;font-size: 112%;text-align: center;}div.section_header_red {background-color: #CD214F;}div.section_header_grey {background-color: #9F9386;}.floating_element {position: relative;float: left;}div.table_of_contents_item a,div.content_section_text a {text-decoration: none;font-weight: bold;}div.table_of_contents_item a:link,div.table_of_contents_item a:visited,div.table_of_contents_item a:active {color: #000000;}div.table_of_contents_item a:hover {background-color: #000000;color: #FFFFFF;}div.content_section_text a:link,div.content_section_text a:visited,div.content_section_text a:active {background-color: #DCDFE6;color: #000000;}div.content_section_text a:hover {background-color: #000000;color: #DCDFE6;}div.validator {}</style></head><body><div class="main_page"><div class="page_header floating_element"><img src="/icons/ubuntu-logo.png" alt="Ubuntu Logo" class="floating_element"/><span class="floating_element">Apache2 Ubuntu Default Page</span></div><!--      <div class="table_of_contents floating_element"> <div class="section_header section_header_grey"> TABLE OF CONTENTS </div> <div class="table_of_contents_item floating_element"> <a href="#about">About</a> </div> <div class="table_of_contents_item floating_element"> <a href="#changes">Changes</a> </div> <div class="table_of_contents_item floating_element"> <a href="#scope">Scope</a> </div> <div class="table_of_contents_item floating_element"> <a href="#files">Config files</a> </div> </div>--><div class="content_section floating_element"><div class="section_header section_header_red"><div id="about"></div>It works!</div><div class="content_section_text"><p>This is the default welcome page used to test the correctoperation of the Apache2 server after installation on Ubuntu systems.It is based on the equivalent page on Debian, from which the Ubuntu Apachepackaging is derived.If you can read this page, it means that the Apache HTTP server installed atthis site is working properly. You should <b>replace this file</b> (located at<tt>/var/www/html/index.html</tt>) before continuing to operate your HTTP ser></p><p>If you are a normal user of this web site and don't know what this page isabout, this probably means that the site is currently unavailable due tomaintenance.If the problem persists, please contact the site's administrator.</p></div><div class="section_header"><div id="changes"></div>Configuration Overview</div><div class="content_section_text"><p>Ubuntu's Apache2 default configuration is different from theupstream default configuration, and split into several files optimized forinteraction with Ubuntu tools. The configuration system is<b>fully documented in/usr/share/doc/apache2/README.Debian.gz</b>. Refer to this for the fulldocumentation. Documentation for the web server itself can befound by accessing the <a href="/manual">manual</a> if the <tt>apache2-doc</t>package was installed on this server.</p><p>The configuration layout for an Apache2 web server installation on Ubuntu sys></p><pre>/etc/apache2/|-- apache2.conf|`--  ports.conf|-- mods-enabled||-- *.load|`-- *.conf|-- conf-enabled|`-- *.conf|-- sites-enabled|`-- *.conf</pre><ul><li><tt>apache2.conf</tt> is the main configurationfile. It puts the pieces together by including all remaining confi>files when starting up the web server.</li><li><tt>ports.conf</tt> is always included from themain configuration file. It is used to determine the listening por>incoming connections, and this file can be customized anytime.</li><li>Configuration files in the <tt>mods-enabled/</tt>,<tt>conf-enabled/</tt> and <tt>sites-enabled/</tt> directories con>particular configuration snippets which manage modules, global con>fragments, or virtual host configurations, respectively.</li><li>They are activated by symlinking availableconfiguration files from their respective*-available/ counterparts. These should be managedby using our helpers<tt>a2enmod,a2dismod,</tt><tt>a2ensite,a2dissite,</tt>and<tt>a2enconf,a2disconf</tt>. See their respective man pages for detailed information.</li><li>The binary is called apache2. Due to the use ofenvironment variables, in the default configuration, apache2 needs>started/stopped with <tt>/etc/init.d/apache2</tt> or <tt>apache2ct><b>Calling <tt>/usr/bin/apache2</tt> directly will not work</b> wi>default configuration.</li></ul></div><div class="section_header"><div id="docroot"></div>Document Roots</div><div class="content_section_text"><p>By default, Ubuntu does not allow access through the web browser to<em>any</em> file apart of those located in <tt>/var/www</tt>,<a href="http://httpd.apache.org/docs/2.4/mod/mod_userdir.html" rel="nofollow>directories (when enabled) and <tt>/usr/share</tt> (for webapplications). If your site is using a web document rootlocated elsewhere (such as in <tt>/srv</tt>) you may need to whitelist yourdocument root directory in <tt>/etc/apache2/apache2.conf</tt>.</p><p>The default Ubuntu document root is <tt>/var/www/html</tt>. Youcan make your own virtual hosts under /var/www. This is differentto previous releases which provides better security out of the box.</p></div><div class="section_header"><div id="bugs"></div>Reporting Problems</div><div class="content_section_text"><p>Please use the <tt>ubuntu-bug</tt> tool to report bugs in theApache2 package with Ubuntu. However, check <ahref="https://bugs.launchpad.net/ubuntu/+source/apache2"rel="nofollow">existing bug reports</a> before reporting a new bug.</p><p>Please report bugs specific to modules (such as PHP and others)to respective packages, not to the web server itself.</p></div></div></div><div class="validator"></div></body></html>sun@sun-virtual-machine:~$ ^C
+sun@sun-virtual-machine:~$ index.htmlsudo nano /var/www/html/index.html
+[ ... ][  375  ]  GNU nano 4.8                        /var/www/html/index.html                                ^G ^O ^W ^K     ^J ^C ^X ^R ^\ ^U     ^T     ^_ <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/D><html xmlns="http://www.w3.org/1999/xhtml"><!--    Modified from the Debian original for Ubuntu    Last updated: 2016-11-16    See: https://launchpad.net/bugs/1288690  --><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><title>Apache2 Ubuntu Default Page: It works</title><style type="text/css" media="screen">* {margin: 0px 0px 0px 0px;padding: 0px 0px 0px 0px;}body, html {padding: 3px 3px 3px 3px;background-color: #D8DBE2;font-family: Verdana, sans-serif;font-size: 11pt;text-align: center;}div.main_page {position: relative;display: table;width: 800px;sun@sun-virtual-machine:~$ sudo nano /var/www/html/index.htmlsudo nano /var/www/html/index.htmlsudo nano /var/www/html/index.html
+sudo service apache2 reload
+sun@sun-virtual-machine:~$ 192.168.1424.128
+192.168.124.128
+sun@sun-virtual-machine:~$ 192.168.124.128
+192.168.124.128
+sun@sun-virtual-machine:~$ sudo service apache2 status
+ apache2.service - The Apache HTTP Server
+     Loaded: loaded (/lib/systemd/system/apache2.service; enabled; vendor preset: enabled)
+     Active: active (running) since Wed 2023-09-27 16:52:55 CST; 16min ago
+       Docs: https://httpd.apache.org/docs/2.4/
+    Process: 8603 ExecReload=/usr/sbin/apachectl graceful (code=exited, status=0/SUCCESS)
+   Main PID: 7373 (apache2)
+      Tasks: 55 (limit: 4561)
+     Memory: 5.2M
+     CGroup: /system.slice/apache2.service
+             7373 /usr/sbin/apache2 -k start
+             8607 /usr/sbin/apache2 -k start
+             8608 /usr/sbin/apache2 -k start
+
+9 27 16:52:55 sun-virtual-machine systemd[1]: Starting The Apache HTTP Server...
+9 27 16:52:55 sun-virtual-machine apachectl[7372]: AH00558: apache2: Could not reliably det>
+9 27 16:52:55 sun-virtual-machine systemd[1]: Started The Apache HTTP Server.
+9 27 17:06:34 sun-virtual-machine systemd[1]: Reloading The Apache HTTP Server.
+9 27 17:06:34 sun-virtual-machine apachectl[8606]: AH00558: apache2: Could not reliably det>
+9 27 17:06:34 sun-virtual-machine systemd[1]: Reloaded The Apache HTTP Server.
+lines 1-19/19 (END) apache2.service - The Apache HTTP Server
+     Loaded: loaded (/lib/systemd/system/apache2.service; enabled; vendor preset: enabled)
+     Active: active (running) since Wed 2023-09-27 16:52:55 CST; 16min ago
+       Docs: https://httpd.apache.org/docs/2.4/
+    Process: 8603 ExecReload=/usr/sbin/apachectl graceful (code=exited, status=0/SUCCESS)
+   Main PID: 7373 (apache2)
+      Tasks: 55 (limit: 4561)
+     Memory: 5.2M
+     CGroup: /system.slice/apache2.service
+             7373 /usr/sbin/apache2 -k start
+             8607 /usr/sbin/apache2 -k start
+             8608 /usr/sbin/apache2 -k start
+
+9 27 16:52:55 sun-virtual-machine systemd[1]: Starting The Apache HTTP Server...
+9 27 16:52:55 sun-virtual-machine apachectl[7372]: AH00558: apache2: Could not reliably determine the>
+9 27 16:52:55 sun-virtual-machine systemd[1]: Started The Apache HTTP Server.
+9 27 17:06:34 sun-virtual-machine systemd[1]: Reloading The Apache HTTP Server.
+9 27 17:06:34 sun-virtual-machine apachectl[8606]: AH00558: apache2: Could not reliably determine the>
+9 27 17:06:34 sun-virtual-machine systemd[1]: Reloaded The Apache HTTP Server.
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+lines 1-19/19 (END)...skipping...
+ apache2.service - The Apache HTTP Server
+     Loaded: loaded (/lib/systemd/system/apache2.service; enabled; vendor preset: enabled)
+     Active: active (running) since Wed 2023-09-27 16:52:55 CST; 16min ago
+       Docs: https://httpd.apache.org/docs/2.4/
+    Process: 8603 ExecReload=/usr/sbin/apachectl graceful (code=exited, status=0/SUCCESS)
+   Main PID: 7373 (apache2)
+      Tasks: 55 (limit: 4561)
+     Memory: 5.2M
+     CGroup: /system.slice/apache2.service
+             7373 /usr/sbin/apache2 -k start
+             8607 /usr/sbin/apache2 -k start
+             8608 /usr/sbin/apache2 -k start
+
+9 27 16:52:55 sun-virtual-machine systemd[1]: Starting The Apache HTTP Server...
+9 27 16:52:55 sun-virtual-machine apachectl[7372]: AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 127.0.1.1. Set the 'ServerName' di>
+9 27 16:52:55 sun-virtual-machine systemd[1]: Started The Apache HTTP Server.
+9 27 17:06:34 sun-virtual-machine systemd[1]: Reloading The Apache HTTP Server.
+9 27 17:06:34 sun-virtual-machine apachectl[8606]: AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 127.0.1.1. Set the 'ServerName' di>
+9 27 17:06:34 sun-virtual-machine systemd[1]: Reloaded The Apache HTTP Server.
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+lines 1-19/19 (END)-log file: uuddoo  ttaaiill  --ff  //vvaarr//lloogg//aappaacchhee22//aacccceessss..llooggCannot write to "udo tail -f /var/log/apache2/access.log"  (press RETURN)lines 1-19/19 (END)lines 1-19/19 (END)lines 1-19/19 (END)lines 1-19/19 (END)lines 1-19/19 (END)lines 1-19/19 (END)lines 1-19/19 (END):11lines 1-19/19 (END)lines 1-19/19 (END)lines 1-19/19 (END)lines 1-19/19 (END) ESCESCOOAAlines 1-19/19 (END) ESCESCOOAAlines 1-19/19 (END) ESCESCOOAAlines 1-19/19 (END) ESCESCOOAAlines 1-19/19 (END):1122lines 1-19/19 (END)lines 1-19/19 (END):11lines 1-19/19 (END)lines 1-19/19 (END)lines 1-19/19 (END)lines 1-19/19 (END)lines 1-19/19 (END)

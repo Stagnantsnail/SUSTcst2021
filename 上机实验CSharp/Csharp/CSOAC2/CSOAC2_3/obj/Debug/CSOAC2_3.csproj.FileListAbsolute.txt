@@ -1,0 +1,8 @@
+D:\Csharp\CSOAC2\CSOAC2_3\bin\Debug\CSOAC2_3.exe.config
+D:\Csharp\CSOAC2\CSOAC2_3\bin\Debug\CSOAC2_3.exe
+D:\Csharp\CSOAC2\CSOAC2_3\bin\Debug\CSOAC2_3.pdb
+D:\Csharp\CSOAC2\CSOAC2_3\obj\Debug\CSOAC2_3.csproj.AssemblyReference.cache
+D:\Csharp\CSOAC2\CSOAC2_3\obj\Debug\CSOAC2_3.csproj.SuggestedBindingRedirects.cache
+D:\Csharp\CSOAC2\CSOAC2_3\obj\Debug\CSOAC2_3.csproj.CoreCompileInputs.cache
+D:\Csharp\CSOAC2\CSOAC2_3\obj\Debug\CSOAC2_3.exe
+D:\Csharp\CSOAC2\CSOAC2_3\obj\Debug\CSOAC2_3.pdb

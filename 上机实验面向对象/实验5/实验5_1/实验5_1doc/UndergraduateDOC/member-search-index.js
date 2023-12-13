@@ -1,0 +1,1 @@
+memberSearchIndex = [{"l":"isPass()","h":"","u":""},{"l":"Undergraduate(String, Integer, Integer, Integer)","h":"","u":"Undergraduate-java.lang.String-java.lang.Integer-java.lang.Integer-java.lang.Integer-"}]

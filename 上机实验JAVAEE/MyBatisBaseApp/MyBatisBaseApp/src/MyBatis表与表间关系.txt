@@ -1,0 +1,109 @@
+-- 1.创建数据库mybatis
+CREATE DATABASE mybatis;
+
+USE mybatis;
+
+-- 2.创建表tb_idcard
+CREATE TABLE tb_idcard (
+	id INT PRIMARY KEY AUTO_INCREMENT,
+	code VARCHAR(18)
+);
+-- 添加记录
+INSERT INTO tb_idcard(code) VALUES('320705198802120563');
+INSERT INTO tb_idcard(code) VALUES('330705198302160523');
+INSERT INTO tb_idcard(code) VALUES('320505199802220517');
+
+-- 3.创建表tb_person
+CREATE TABLE tb_person (
+	id INT PRIMARY KEY AUTO_INCREMENT,
+	name VARCHAR(32),
+	age INT,
+	sex VARCHAR(8),
+	card_id INT UNIQUE,
+	FOREIGN KEY(card_id) REFERENCES tb_idcard(id)
+);
+
+-- 添加记录
+INSERT INTO tb_person(name,age,sex,card_id) VALUES('Rose',31,'女',1);
+INSERT INTO tb_person(name,age,sex,card_id) VALUES('Jose',26,'女',2);
+INSERT INTO tb_person(name,age,sex,card_id) VALUES('Tonny',21,'男',3);
+
+-- 3.创建表tb_user
+CREATE TABLE tb_user (
+	id INT PRIMARY KEY AUTO_INCREMENT,
+	username VARCHAR(32),
+	address VARCHAR(256)
+);
+
+-- 添加记录
+INSERT INTO tb_user VALUES(1,'宋大力','江苏无锡人民路30号');
+INSERT INTO tb_user VALUES(2,'王大为','浙江绍兴中山路68号');
+INSERT INTO tb_user VALUES(3,'孙小圣','广东佛山广州路1333号');
+
+-- 4.创建表tb_orders
+CREATE TABLE tb_orders (
+	id INT PRIMARY KEY AUTO_INCREMENT,
+	number VARCHAR(32) NOT NULL,
+	user_id INT NOT NULL,
+	FOREIGN KEY(user_id) REFERENCES tb_user(id)
+);
+
+-- 添加记录
+INSERT INTO tb_order VALUES(1,'1000011',1);
+INSERT INTO tb_order VALUES(2,'1000012',1);
+INSERT INTO tb_order VALUES(3,'1000013',2);
+
+-- 5.创建表tb_product
+CREATE TABLE tb_product (
+	id INT PRIMARY KEY AUTO_INCREMENT,
+	name VARCHAR(32),
+	price DOUBLE
+);
+
+-- 添加记录
+INSERT INTO tb_product VALUES(1,'C++PRIME',45.6);
+INSERT INTO tb_product VALUES(2,'Thinking Java',64.2);
+INSERT INTO tb_product VALUES(3,'Java EE开发技术宝典',75.5);
+
+-- 5.创建(中间)表tb_ordersitem
+CREATE TABLE tb_ordersitem (
+	id INT PRIMARY KEY AUTO_INCREMENT,
+	orders_id INT(32),
+	product_id INT(32),
+	FOREIGN KEY(orders_id) REFERENCES tb_orders(id),
+	FOREIGN KEY(product_id) REFERENCES tb_product(id)
+
+);
+
+-- 添加记录
+INSERT INTO tb_ordersitem VALUES(1,1,1);
+INSERT INTO tb_ordersitem VALUES(2,1,3);
+INSERT INTO tb_ordersitem VALUES(3,3,3);
+
+-- 查询
+SELECT
+	tb_user.id,
+	tb_user.username,
+	tb_user.address,
+	tb_ordersitem.orders_id,
+	tb_product.id as productid,
+	tb_product.`name`,
+	tb_product.price
+FROM
+	tb_user
+	INNER JOIN
+	tb_orders
+	ON
+		tb_user.id = tb_orders.user_id
+	INNER JOIN
+	tb_ordersitem
+	ON
+		tb_orders.id = tb_ordersitem.orders_id
+	INNER JOIN
+	tb_product
+	ON
+		tb_ordersitem.product_id = tb_product.id
+WHERE
+	tb_user.id = 1
+
+ORDER BY tb_orders.id

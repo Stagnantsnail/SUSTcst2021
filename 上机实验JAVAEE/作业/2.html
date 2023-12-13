@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>个人信息录入表单</title>
+    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/bootstrap/4.5.3/css/bootstrap.min.css">
+    <script src="https://cdn.bootcdn.net/ajax/libs/vue/2.6.11/vue.js"></script>
+</head>
+<body>
+<div id="app" class="container">
+    <h1 class="text-center">个人信息录入表单</h1>
+    <form>
+        <div class="form-group">
+            <label for="xm">姓名：</label>
+            <input type="text" class="form-control" id="xm" name="xm" v-model="formData.xm">
+        </div>
+        <div class="form-group">
+            <label>性别：</label>
+            <div class="form-check">
+                <input class="form-check-input" type="radio" name="xb" id="nan" value="nan" v-model="formData.xb">
+                <label class="form-check-label" for="nan">
+                    男
+                </label>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" type="radio" name="xb" id="nv" value="nv" v-model="formData.xb">
+                <label class="form-check-label" for="nv">
+                    女
+                </label>
+            </div>
+        </div>
+        <div class="form-group">
+            <label for="csny">出生年月：</label>
+            <input type="date" class="form-control" id="csny" name="csny" v-model="formData.csny">
+        </div>
+        <div class="form-group">
+            <label for="jzd">居住地：</label>
+            <select class="form-control" id="jzd" name="jzd" v-model="formData.jzd">
+                <option selected="true" disabled="disabled" value="">请选择</option>
+                <option value="volvo">江苏</option>
+                <option value="saab">浙江</option>
+                <option value="opel">内蒙古</option>
+                <option value="audi">新疆</option>
+                <option value="volvo">四川</option>
+                <option value="saab">重庆</option>
+                <option value="opel">青海</option>
+                <option value="audi">广东</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="hobbies">兴趣爱好：</label>
+            <select class="form-control" id="hobbies" name="hobbies" v-model="formData.hobbies">
+                <option selected="true" disabled="disabled" value="">请选择</option>
+                <option value="reading">阅读</option>
+                <option value="music">音乐</option>
+                <option value="sports">运动</option>
+                <option value="travel">旅游</option>
+                <option value="cooking">烹饪</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="grjj">个人简介：</label>
+            <textarea class="form-control" id="grjj" name="grjj" rows="3" v-model="formData.grjj"></textarea>
+        </div>
+        <div class="form-group">
+            <label for="grjz">个人近照：</label>
+            <input type="file" class="form-control-file" id="grjz" name="grjz" accept=".jpg, .jpeg, .png" @change="handleFileChange">
+        </div>
+        <button type="submit" class="btn btn-primary" @click.prevent="handleSubmit">提交</button>
+        <button type="reset" class="btn btn-danger" @click.prevent="handleReset">重置</button>
+    </form>
+</div>
+
+<script>
+    var app = new Vue({
+        el: '#app',
+        data: {
+            formData: {
+                xm: '',
+                xb: '',
+                csny: '',
+                jzd: '',
+                hobbies: [],
+                grjj: '',
+                grjz: null
+            },
+        },
+    },
+    methods: {
+        handleFileChange: function(e) {
+            this.formData.grjz = e.target.files[0];
+        },
+        handleSubmit: function() {
+// 姓名不能为空
+            if (this.formData.xm === '') {
+                alert('姓名不能为空');
+                return;
+            }
+// 性别必须选择
+            if (this.formData.xb === '') {
+                alert('性别必须选择');
+                return;
+            }
+// 出生年月不能为空
+            if (this.formData.csny === '') {
+                alert('出生年月不能为空');
+                return;
+            }
+// 居住地不能为空
+            if (this.formData.jzd === '') {
+                alert('居住地不能为空');
+                return;
+            }
+// 个人爱好至少选择一个
+            if (this.formData.hobbies.length === 0) {
+                alert('个人爱好至少选择一个');
+                return;
+            }
+// 个人简介不能为空
+            if (this.formData.grjj === '') {
+                alert('个人简介不能为空');
+                return;
+            }
+            if (this.formData.grjz === null) {
+                alert('个人近照不能为空');
+                return;
+            }
+            alert('数据即将提交：' + JSON.stringify(this.formData));
+        },
+        handleReset: function() {
+            this.formData = {
+                xm: '',
+                xb: '',
+                csny: '',
+                jzd: '',
+                hobbies: [],
+                grjj: '',
+                grjz: null
+        };
+        }
+    }
+    });
+</script>
+</body>
+</html>

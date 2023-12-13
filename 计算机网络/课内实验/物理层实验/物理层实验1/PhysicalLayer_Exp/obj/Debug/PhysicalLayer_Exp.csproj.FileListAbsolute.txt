@@ -1,0 +1,30 @@
+C:\Documents and Settings\ni\My Documents\教学资料\2008-2009第二学期\计算机网络原理\网络原理实验\物理层实验\PhysicalLayer_Exp\obj\Debug\PHL_Experiment.exe
+C:\Documents and Settings\ni\My Documents\教学资料\2008-2009第二学期\计算机网络原理\网络原理实验\物理层实验\PhysicalLayer_Exp\obj\Debug\PHL_Experiment.pdb
+C:\Documents and Settings\ni\My Documents\教学资料\2008-2009第二学期\计算机网络原理\网络原理实验\物理层实验\PhysicalLayer_Exp\bin\Debug\PHL_Experiment.exe
+C:\Documents and Settings\ni\My Documents\教学资料\2008-2009第二学期\计算机网络原理\网络原理实验\物理层实验\PhysicalLayer_Exp\bin\Debug\PHL_Experiment.pdb
+C:\Documents and Settings\ni\My Documents\教学资料\2008-2009第二学期\计算机网络原理\网络原理实验\物理层实验\PhysicalLayer_Exp\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\ni\My Documents\教学资料\2008-2009第二学期\计算机网络原理\网络原理实验\物理层实验\PhysicalLayer_Exp\obj\Debug\PHL_Experiment.ChildForm.resources
+C:\Documents and Settings\ni\My Documents\教学资料\2008-2009第二学期\计算机网络原理\网络原理实验\物理层实验\PhysicalLayer_Exp\obj\Debug\PHL_Experiment.MainForm.resources
+C:\Documents and Settings\ni\My Documents\教学资料\2008-2009第二学期\计算机网络原理\网络原理实验\物理层实验\PhysicalLayer_Exp\obj\Debug\PHL_Experiment.Properties.Resources.resources
+C:\Documents and Settings\ni\My Documents\教学资料\2008-2009第二学期\计算机网络原理\网络原理实验\物理层实验\PhysicalLayer_Exp\obj\Debug\PhysicalLayer_Exp.csproj.GenerateResource.Cache
+D:\学习资料\计算机网络\物理层实验\PhysicalLayer_Exp\bin\Debug\PHL_Experiment.exe
+D:\学习资料\计算机网络\物理层实验\PhysicalLayer_Exp\obj\Debug\PhysicalLayer_Exp.csproj.AssemblyReference.cache
+D:\学习资料\计算机网络\物理层实验\PhysicalLayer_Exp\obj\Debug\PHL_Experiment.ChildForm.resources
+D:\学习资料\计算机网络\物理层实验\PhysicalLayer_Exp\obj\Debug\PHL_Experiment.MainForm.resources
+D:\学习资料\计算机网络\物理层实验\PhysicalLayer_Exp\obj\Debug\PHL_Experiment.Properties.Resources.resources
+D:\学习资料\计算机网络\物理层实验\PhysicalLayer_Exp\obj\Debug\PhysicalLayer_Exp.csproj.GenerateResource.cache
+D:\学习资料\计算机网络\物理层实验\PhysicalLayer_Exp\obj\Debug\PhysicalLayer_Exp.csproj.CoreCompileInputs.cache
+D:\学习资料\计算机网络\物理层实验\PhysicalLayer_Exp\obj\Debug\PHL_Experiment.exe
+D:\学习资料\计算机网络\物理层实验\PhysicalLayer_Exp\obj\Debug\PHL_Experiment.pdb
+D:\桌面\物理层实验1\PhysicalLayer_Exp\bin\Debug\PHL_Experiment.exe
+D:\桌面\物理层实验1\PhysicalLayer_Exp\bin\Debug\PHL_Experiment.pdb
+D:\桌面\物理层实验1\PhysicalLayer_Exp\obj\Debug\PhysicalLayer_Exp.csproj.AssemblyReference.cache
+D:\桌面\物理层实验1\PhysicalLayer_Exp\obj\Debug\PHL_Experiment.ChildForm.resources
+D:\桌面\物理层实验1\PhysicalLayer_Exp\obj\Debug\PHL_Experiment.MainForm.resources
+D:\桌面\物理层实验1\PhysicalLayer_Exp\obj\Debug\PHL_Experiment.Properties.Resources.resources
+D:\桌面\物理层实验1\PhysicalLayer_Exp\obj\Debug\PhysicalLayer_Exp.csproj.GenerateResource.cache
+D:\桌面\物理层实验1\PhysicalLayer_Exp\obj\Debug\PhysicalLayer_Exp.csproj.CoreCompileInputs.cache
+D:\桌面\物理层实验1\PhysicalLayer_Exp\obj\Debug\PHL_Experiment.exe
+D:\桌面\物理层实验1\PhysicalLayer_Exp\obj\Debug\PHL_Experiment.pdb
+C:\Users\15547\Desktop\物理层实验1\PhysicalLayer_Exp\obj\Debug\PHL_Experiment.exe
+C:\Users\15547\Desktop\物理层实验1\PhysicalLayer_Exp\obj\Debug\PHL_Experiment.pdb

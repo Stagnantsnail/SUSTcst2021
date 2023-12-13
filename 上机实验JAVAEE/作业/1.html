@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Register</title>
+    <script type="text/javascript" src="http://code.jquery.com/jquery-latest.js"></script>
+    <script type="text/javascript" src="js/layer/layer.js"></script>
+    <script>
+        function doRegister() {
+            var username = $("#username");
+            var password = $("#password");
+            var repassword = $("#repassword");
+            var loadingIndex = -1;
+
+            if($.trim(username.val()) == ""){
+                layer.msg("用户账号不能为空，请重新输入！", {time:1000, icon:5, shift:6}, function () {
+                    username.val("");
+                    username.focus();
+                });
+                return false;
+            }
+
+            if(password.val()!=repassword.val()){
+                layer.msg("两次输入的密码不一致！请重新输入！", {time:1000, icon:5, shift:6}, function () {
+                    password.val("");
+                    repassword.val("");
+                    password.focus();
+                });
+                return false;
+            }
+
+            var flag = $("#rememberme")[0].checked;
+
+            $.ajax({
+                type : "post",
+                data : {
+                    "username" : username.val(),
+                    "password" : password.val(),
+                    "rememberme":flag?"1":"0"
+                },
+                url : "/doRegister",
+                beforeSend : function () {
+                    loadingIndex = layer.msg('处理中', {icon: 16});
+                    return true;
+                },
+                success : function(result){
+                    layer.close(loadingIndex);
+                    if(result.success){
+                        layer.msg("注册成功！", {time: 1000, icon: 6, shift: 6});
+                    }else{
+                        layer.msg(result.message , {time: 1000, icon: 5, shift: 6});
+                    }
+                },
+                error : function(){
+                    layer.msg("注册失败！", {time: 1000, icon: 5, shift: 6});
+                }
+            });
+        }
+    </script>
+</head>
+
+<body>
+<form method="post" action="">
+    <fieldset>
+        <legend>Register</legend>
+        <label for="username">Username:</label>
+        <input type="text" name="username" id="username"/><br>
+        <label for="password">Password:</label>
+        <input type="password" name="password" id="password"/><br>
+        <label for="repassword">Confirm Password:</label>
+        <input type="password" name="repassword" id="repassword"/><br>
+        <label>Remember me:</label>
+        <input type="checkbox" name="rememberme" id="rememberme"/><br>
+        <input type="button" name="register" value="Register" onclick="doRegister()"/>
+    </fieldset>
+</form>
+</body>
+</html>

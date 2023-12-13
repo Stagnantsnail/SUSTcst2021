@@ -1,0 +1,11 @@
+D:\Csharp\CSOAC3\CSOAC3_3\bin\Debug\CSOAC3_3.exe.config
+D:\Csharp\CSOAC3\CSOAC3_3\bin\Debug\CSOAC3_3.exe
+D:\Csharp\CSOAC3\CSOAC3_3\bin\Debug\CSOAC3_3.pdb
+D:\Csharp\CSOAC3\CSOAC3_3\obj\Debug\CSOAC3_3.csproj.AssemblyReference.cache
+D:\Csharp\CSOAC3\CSOAC3_3\obj\Debug\CSOAC3_3.csproj.SuggestedBindingRedirects.cache
+D:\Csharp\CSOAC3\CSOAC3_3\obj\Debug\CSOAC3_3.Form1.resources
+D:\Csharp\CSOAC3\CSOAC3_3\obj\Debug\CSOAC3_3.Properties.Resources.resources
+D:\Csharp\CSOAC3\CSOAC3_3\obj\Debug\CSOAC3_3.csproj.GenerateResource.cache
+D:\Csharp\CSOAC3\CSOAC3_3\obj\Debug\CSOAC3_3.csproj.CoreCompileInputs.cache
+D:\Csharp\CSOAC3\CSOAC3_3\obj\Debug\CSOAC3_3.exe
+D:\Csharp\CSOAC3\CSOAC3_3\obj\Debug\CSOAC3_3.pdb

@@ -1,0 +1,307 @@
+=~=~=~=~=~=~=~=~=~=~=~= MobaXterm log 2023.10.11 15:35:09 =~=~=~=~=~=~=~=~=~=~=~=
+    
+                      MobaXterm Personal Edition v23.2                  
+                   (SSH client, X server and network tools)               
+                                                                          
+      SSH session to sun@192.168.124.128                                 
+        Direct SSH      :                                               
+        SSH compression :                                               
+        SSH-browser     :                                               
+        X11-forwarding  :    (remote display is forwarded through SSH)  
+                                                                          
+      For more info, ctrl+click on help or visit our website.            
+    
+
+Welcome to Ubuntu 20.04.3 LTS (GNU/Linux 5.15.0-83-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+163 updates can be applied immediately.
+To see these additional updates run: apt list --upgradable
+
+New release '22.04.3 LTS' available.
+Run 'do-release-upgrade' to upgrade to it.
+
+Your Hardware Enablement Stack (HWE) is supported until April 2025.
+Last login: Tue Oct 10 21:49:28 2023 from 192.168.124.1
+sun@sun-virtual-machine:~$ sudo apt update
+[sudo] sun  
+0% []0% [ cn.archive.ubuntu.com (2403:2c80:5::6)] []                                                                             :1 http://security.ubuntu.com/ubuntu focal-security InRelease [114 kB]
+0% [ cn.archive.ubuntu.com (2403:2c80:5::6)] [1 InRelease 13.3 kB/114 kB 12%]0% [ cn.archive.ubuntu.com (2403:2c80:5::6)] [1 InRelease 40.5 kB/114 kB 36%]                                                                                         0% [ cn.archive.ubuntu.com (2403:2c80:5::6)]0% [ cn.archive.ubuntu.com (2403:2c80:5::6)]0% [ cn.archive.ubuntu.com (2403:2c80:5::6)] []                                                                             :2 http://security.ubuntu.com/ubuntu focal-security/main amd64 Packages [2,500 kB]
+0% [ cn.archive.ubuntu.com (2403:2c80:5::6)] [2 Packages 46.5 kB/2,500 kB 2%]0% [ cn.archive.ubuntu.com (2403:2c80:5::6)] [2 Packages 246 kB/2,500 kB 10%]0% [ cn.archive.ubuntu.com (2403:2c80:5::6)] [2 Packages 640 kB/2,500 kB 26%]0% [ cn.archive.ubuntu.com (2403:2c80:5::6)] [2 Packages 1,949 kB/2,500 kB 78%]                                                                                           0% [ cn.archive.ubuntu.com (2403:2c80:5::6)]0% [2 Packages store 0 B] [ cn.archive.ubuntu.com (2403:2c80:5::6)]                                                                               0% [ cn.archive.ubuntu.com (2403:2c80:5::6)] []                                                                             :3 http://security.ubuntu.com/ubuntu focal-security/main i386 Packages [660 kB]
+0% [ cn.archive.ubuntu.com (2403:2c80:5::6)] [3 Packages 0 B/660 kB 0%]                                                                                   0% [ cn.archive.ubuntu.com (2403:2c80:5::6)]0% [3 Packages store 0 B] [ cn.archive.ubuntu.com (2403:2c80:5::6)]                                                                               :4 http://security.ubuntu.com/ubuntu focal-security/main Translation-en [390 kB]
+0% [3 Packages store 0 B] [ cn.archive.ubuntu.com (2403:2c80:5::6)] [4 Translation-en                                                                                                 0% [3 Packages store 0 B] [ cn.archive.ubuntu.com (2403:2c80:5::6)]                                                                               :5 http://security.ubuntu.com/ubuntu focal-security/main amd64 DEP-11 Metadata [59.8 kB]
+0% [3 Packages store 0 B] [ cn.archive.ubuntu.com (2403:2c80:5::6)] [5 Components-amd                                                                                                 0% [3 Packages store 0 B] [ cn.archive.ubuntu.com (2403:2c80:5::6)]                                                                               :6 http://security.ubuntu.com/ubuntu focal-security/main DEP-11 48x48 Icons [18.9 kB]
+0% [3 Packages store 0 B] [ cn.archive.ubuntu.com (2403:2c80:5::6)] [6 icons-48x48 0                                                                                                  0% [3 Packages store 0 B] [ cn.archive.ubuntu.com (2403:2c80:5::6)]                                                                               :7 http://security.ubuntu.com/ubuntu focal-security/main DEP-11 64x64 Icons [36.0 kB]
+0% [3 Packages store 0 B] [ cn.archive.ubuntu.com (2403:2c80:5::6)] [7 icons-64x64 0                                                                                                  0% [3 Packages store 0 B] [ cn.archive.ubuntu.com (2403:2c80:5::6)]                                                                               0% [ cn.archive.ubuntu.com (2403:2c80:5::6)] []0% [4 Translation-en store 0 B] [ cn.archive.ubuntu.com (2403:2c80:5::6)] [                                                                                                 :8 http://security.ubuntu.com/ubuntu focal-security/main amd64 c-n-f Metadata [13.2 kB]
+0% [4 Translation-en store 0 B] [ cn.archive.ubuntu.com (2403:2c80:5::6)] [8 Commands                                                                                                 0% [4 Translation-en store 0 B] [ cn.archive.ubuntu.com (2403:2c80:5::6)]                                                                                     :9 http://security.ubuntu.com/ubuntu focal-security/restricted i386 Packages [33.3 kB]
+0% [4 Translation-en store 0 B] [ cn.archive.ubuntu.com (2403:2c80:5::6)] [9 Packages                                                                                                 0% [4 Translation-en store 0 B] [ cn.archive.ubuntu.com (2403:2c80:5::6)]                                                                                     :10 http://security.ubuntu.com/ubuntu focal-security/restricted amd64 Packages [2,267 kB]
+0% [4 Translation-en store 0 B] [ cn.archive.ubuntu.com (2403:2c80:5::6)] [10 Package                                                                                                 0% [ cn.archive.ubuntu.com (2403:2c80:5::6)] [10 Packages 1,413 kB/2,267 kB 62%]0% [5 Components-amd64 store 0 B] [ cn.archive.ubuntu.com (2403:2c80:5::6)] [10 Packa                                                                                                 0% [ cn.archive.ubuntu.com (2403:2c80:5::6)] [10 Packages 1,640 kB/2,267 kB 72%]0% [6 icons-48x48 store 0 B] [ cn.archive.ubuntu.com (2403:2c80:5::6)] [10 Packages 1                                                                                                 0% [ cn.archive.ubuntu.com (2403:2c80:5::6)] [10 Packages 1,640 kB/2,267 kB 72%]0% [7 icons-64x64 store 0 B] [ cn.archive.ubuntu.com (2403:2c80:5::6)] [10 Packages 1                                                                                                 0% [ cn.archive.ubuntu.com (2403:2c80:5::6)] [10 Packages 1,640 kB/2,267 kB 72%]0% [8 Commands-amd64 store 0 B] [ cn.archive.ubuntu.com (2403:2c80:5::6)] [10 Package                                                                                                 0% [ cn.archive.ubuntu.com (2403:2c80:5::6)] [10 Packages 1,658 kB/2,267 kB 73%]0% [9 Packages store 0 B] [ cn.archive.ubuntu.com (2403:2c80:5::6)] [10 Packages 1,65                                                                                                 0% [ cn.archive.ubuntu.com (2403:2c80:5::6)] [10 Packages 1,668 kB/2,267 kB 74%]                                                                                            0% []0% [10 Packages store 0 B] []                                               :11 http://security.ubuntu.com/ubuntu focal-security/restricted Translation-en [317 kB]
+0% [10 Packages store 0 B] [] [11 Translation-en 0 B/317 kB 0%]                                                                                 0% [10 Packages store 0 B] []                                               :12 http://security.ubuntu.com/ubuntu focal-security/restricted amd64 c-n-f Metadata [572 B]
+0% [10 Packages store 0 B] [] [12 Commands-amd64 0 B/572 B 0%]                                                                                0% [10 Packages store 0 B] []                                               :13 http://security.ubuntu.com/ubuntu focal-security/universe amd64 Packages [891 kB]
+0% [10 Packages store 0 B] [] [13 Packages 0 B/891 kB 0%]                                                                           0% [10 Packages store 0 B] []                                               :14 http://security.ubuntu.com/ubuntu focal-security/universe i386 Packages [617 kB]
+0% [10 Packages store 0 B] [] [14 Packages 0 B/617 kB 0%]                                                                           0% [10 Packages store 0 B] []                                               :15 http://security.ubuntu.com/ubuntu focal-security/universe Translation-en [186 kB]
+0% [10 Packages store 0 B] [] [15 Translation-en 0 B/186 kB 0%]                                                                                 0% [10 Packages store 0 B] []                                               :16 http://security.ubuntu.com/ubuntu focal-security/universe amd64 DEP-11 Metadata [96.3 kB]
+0% [10 Packages store 0 B] [] [16 Components-amd64 0 B/96.3 kB 0%]                                                                                    0% [10 Packages store 0 B] []                                               :17 http://security.ubuntu.com/ubuntu focal-security/universe DEP-11 48x48 Icons [55.5 kB]
+0% [10 Packages store 0 B] [] [17 icons-48x48 0 B/55.5 kB 0%]                                                                               0% [10 Packages store 0 B] []                                               :18 http://security.ubuntu.com/ubuntu focal-security/universe DEP-11 64x64 Icons [106 kB]
+0% [10 Packages store 0 B] [] [18 icons-64x64 0 B/106 kB 0%]                                                                              0% [10 Packages store 0 B] []                                               :19 http://security.ubuntu.com/ubuntu focal-security/universe amd64 c-n-f Metadata [19.2 kB]
+0% [10 Packages store 0 B] [] [19 Commands-amd64 0 B/19.2 kB 0%]                                                                                  0% [10 Packages store 0 B] []                                               :20 http://security.ubuntu.com/ubuntu focal-security/multiverse amd64 Packages [23.6 kB]
+0% [10 Packages store 0 B] [] [20 Packages 0 B/23.6 kB 0%]                                                                            0% [10 Packages store 0 B] []                                               :21 http://security.ubuntu.com/ubuntu focal-security/multiverse amd64 DEP-11 Metadata [940 B]
+0% [10 Packages store 0 B] [] [21 Components-amd64 0 B/940 B 0%]                                                                                  0% [10 Packages store 0 B] []                                               :22 http://security.ubuntu.com/ubuntu focal-security/multiverse amd64 c-n-f Metadata [548 B]
+0% [10 Packages store 0 B] [] [22 Commands-amd64 0 B/548 B 0%]                                                                                0% [10 Packages store 0 B] []                                               0% []0% [11 Translation-en store 0 B] []                                                     0% []0% [12 Commands-amd64 store 0 B] []                                                     0% []0% [13 Packages store 0 B] []                                               0% []0% [14 Packages store 0 B] []                                               0% []0% [15 Translation-en store 0 B] []                                                     0% []0% [16 Components-amd64 store 0 B] []                                                       0% []0% [17 icons-48x48 store 0 B] []                                                  0% []0% [18 icons-64x64 store 0 B] []                                                  0% []0% [19 Commands-amd64 store 0 B] []                                                     0% []0% [20 Packages store 0 B] []                                               0% []0% [21 Components-amd64 store 0 B] []                                                       0% []0% [22 Commands-amd64 store 0 B] []                                                     0% []0% []                                                           1,312 kB/s 00% []                                                                    1,312 kB/s 0                                                                                                 :23 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal InRelease
+0% []                                                           1,312 kB/s 00% []                                                           1,312 kB/s 00% []                                                           1,312 kB/s 00% []                                                           1,312 kB/s 00% []                                                           1,312 kB/s 00% []                                                           1,312 kB/s 00% []                                                           1,312 kB/s 00% []                                                           1,312 kB/s 00% []                                                           1,312 kB/s 00% []                                                           1,312 kB/s 00% []                                                           1,312 kB/s 00% []                                                           1,312 kB/s 0                                                                                                 0% []0% []0% []0% []0% []0% []0% []0% []                       :24 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates InRelease [114 kB]
+0% [24 InRelease 13.3 kB/114 kB 12%] []                                                         0% [24 InRelease 28.2 kB/114 kB 25%]                                    0% []0% []                       :25 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-backports InRelease [108 kB]
+0% [25 InRelease 10.5 kB/108 kB 10%]                                    0% []53% []                        :26 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main i386 Packages [893 kB]
+53% [26 Packages 7,826 B/893 kB 1%]                                   57% []                        :27 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 Packages [2,888 kB]
+57% [27 Packages 8,998 B/2,888 kB 0%]57% [27 Packages 25.3 kB/2,888 kB 1%] [26 Packages store 0 B]                                                             58% [27 Packages 158 kB/2,888 kB 5%]                                    69% []69% [27 Packages store 0 B]                           :28 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main Translation-en [473 kB]
+69% [28 Translation-en 0 B/473 kB 0%] [27 Packages store 0 B]                                                             71% [27 Packages store 0 B]                           :29 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 DEP-11 Metadata [275 kB]
+71% [29 Components-amd64 0 B/275 kB 0%] [27 Packages store 0 B]                                                               72% [29 Components-amd64 260 kB/275 kB 94%]72% [29 Components-amd64 260 kB/275 kB 94%] [28 Translation-en store 0 B]                                                                         72% [28 Translation-en store 0 B]                                 :30 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main DEP-11 48x48 Icons [60.8 kB]
+72% [30 icons-48x48 0 B/60.8 kB 0%] [28 Translation-en store 0 B]                                                                 72% [30 icons-48x48 35.9 kB/60.8 kB 59%]72% [30 icons-48x48 35.9 kB/60.8 kB 59%] [29 Components-amd64 store 0 B]                                                                        72% [30 icons-48x48 35.9 kB/60.8 kB 59%]                                        72% []72% [30 icons-48x48 store 0 B]                              :31 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main DEP-11 64x64 Icons [98.3 kB]
+72% [31 icons-64x64 0 B/98.3 kB 0%] [30 icons-48x48 store 0 B]                                                              72% [31 icons-64x64 0 B/98.3 kB 0%]                                   73% []73% [31 icons-64x64 store 0 B]                              :32 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 c-n-f Metadata [17.1 kB]
+73% [32 Commands-amd64 0 B/17.1 kB 0%] [31 icons-64x64 store 0 B]                                                                 73% [32 Commands-amd64 0 B/17.1 kB 0%]                                      73% []73% [32 Commands-amd64 store 0 B]                                 :33 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/restricted amd64 Packages [2,383 kB]
+73% [33 Packages 0 B/2,383 kB 0%] [32 Commands-amd64 store 0 B]                                                               73% [33 Packages 49.4 kB/2,383 kB 2%]                                     83% []83% [33 Packages store 0 B]                           :34 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/restricted i386 Packages [34.6 kB]
+83% [34 Packages 0 B/34.6 kB 0%] [33 Packages store 0 B]                                                        83% [33 Packages store 0 B]                           :35 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/restricted Translation-en [334 kB]
+83% [35 Translation-en 0 B/334 kB 0%] [33 Packages store 0 B]                                                             84% [33 Packages store 0 B]                           :36 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/restricted amd64 c-n-f Metadata [572 B]
+84% [36 Commands-amd64 0 B/572 B 0%] [33 Packages store 0 B]                                                            84% [33 Packages store 0 B]                           :37 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/universe amd64 Packages [1,123 kB]
+84% [37 Packages 0 B/1,123 kB 0%] [33 Packages store 0 B]                                                         89% [33 Packages store 0 B]                           :38 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/universe i386 Packages [750 kB]
+89% [38 Packages 0 B/750 kB 0%] [33 Packages store 0 B]91% [38 Packages 386 kB/750 kB 52%]                                               1,525 kB/s 191% [38 Packages 386 kB/750 kB 52%] [34 Packages store 0 B]                       1,525 kB/s 191% [38 Packages 480 kB/750 kB 64%]                                               1,525 kB/s 191% [38 Packages 480 kB/750 kB 64%] [35 Translation-en store 0 B]                 1,525 kB/s 192% [38 Packages 580 kB/750 kB 77%]                                               1,525 kB/s 192% [38 Packages 580 kB/750 kB 77%] [36 Commands-amd64 store 0 B]                 1,525 kB/s 192% [38 Packages 580 kB/750 kB 77%]                                               1,525 kB/s 192% [38 Packages 580 kB/750 kB 77%] [37 Packages store 0 B]                       1,525 kB/s 192% [] [37 Packages store 0 B]                                  1,525 kB/s 1                                                                                                 :39 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/universe Translation-en [268 kB]
+92% [39 Translation-en 348 B/268 kB 0%] [37 Packages store 0 B]                   1,525 kB/s 193% [39 Translation-en 348 B/268 kB 0%]                                           1,525 kB/s 193% [39 Translation-en 348 B/268 kB 0%] [38 Packages store 0 B]                   1,525 kB/s 193% [39 Translation-en 348 B/268 kB 0%]                                           1,525 kB/s 194% []                                                          1,525 kB/s 0                                                                                                 :40 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/universe amd64 DEP-11 Metadata [414 kB]
+94% [40 Components-amd64 0 B/414 kB 0%]                                           1,525 kB/s 094% [40 Components-amd64 0 B/414 kB 0%] [39 Translation-en store 0 B]             1,525 kB/s 095% [39 Translation-en store 0 B]                                                 1,525 kB/s 0                                                                                                 :41 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/universe DEP-11 48x48 Icons [287 kB]
+95% [41 icons-48x48 0 B/287 kB 0%] [39 Translation-en store 0 B]                  1,525 kB/s 097% [] [39 Translation-en store 0 B]                            1,525 kB/s 0                                                                                                 :42 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/universe DEP-11 64x64 Icons [503 kB]
+97% [42 icons-64x64 23.4 kB/503 kB 5%] [39 Translation-en store 0 B]              1,525 kB/s 099% [] [39 Translation-en store 0 B]                            1,525 kB/s 0                                                                                                 :43 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/universe amd64 c-n-f Metadata [25.6 kB]
+99% [43 Commands-amd64 25.6 kB/25.6 kB 100%] [39 Translation-en store 0 B]        1,525 kB/s 099% [] [39 Translation-en store 0 B]                            1,525 kB/s 0                                                                                                 :44 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/multiverse amd64 Packages [25.8 kB]
+99% [44 Packages 18.4 kB/25.8 kB 71%] [39 Translation-en store 0 B]               1,525 kB/s 099% [] [39 Translation-en store 0 B]                            1,525 kB/s 0                                                                                                 :45 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/multiverse amd64 DEP-11 Metadata [940 B]
+99% [45 Components-amd64 940 B/940 B 100%] [39 Translation-en store 0 B]          1,525 kB/s 099% [] [39 Translation-en store 0 B]                            1,525 kB/s 0                                                                                                 :46 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/multiverse amd64 c-n-f Metadata [620 B]
+99% [46 Commands-amd64 620 B/620 B 100%] [39 Translation-en store 0 B]            1,525 kB/s 099% [] [39 Translation-en store 0 B]                            1,525 kB/s 0                                                                                                 :47 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-backports/main amd64 DEP-11 Metadata [7,988 B]
+99% [47 Components-amd64 7,988 B/7,988 B 100%] [39 Translation-en store 0 B]      1,525 kB/s 099% [] [39 Translation-en store 0 B]                            1,525 kB/s 0                                                                                                 :48 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-backports/universe amd64 DEP-11 Metadata [30.5 kB]
+99% [48 Components-amd64 30.5 kB/30.5 kB 100%] [39 Translation-en store 0 B]      1,525 kB/s 099% [39 Translation-en store 0 B]                                                 1,525 kB/s 099% []                                                                   1,525 kB/s 099% [40 Components-amd64 store 0 B]                                               1,525 kB/s 099% []                                                                   1,525 kB/s 099% [41 icons-48x48 store 0 B]                                                    1,525 kB/s 099% []                                                                   1,525 kB/s 099% [42 icons-64x64 store 0 B]                                                    1,525 kB/s 099% []                                                                   1,525 kB/s 099% [43 Commands-amd64 store 0 B]                                                 1,525 kB/s 0100% []                                                                  1,525 kB/s 0100% [44 Packages store 0 B]                                                      1,525 kB/s 0100% []                                                                  1,525 kB/s 0100% [45 Components-amd64 store 0 B]                                              1,525 kB/s 0100% []                                                                  1,525 kB/s 0100% [46 Commands-amd64 store 0 B]                                                1,525 kB/s 0100% []                                                                  1,525 kB/s 0100% [47 Components-amd64 store 0 B]                                              1,525 kB/s 0100% []                                                                  1,525 kB/s 0100% [48 Components-amd64 store 0 B]                                              1,525 kB/s 0100% []                                                                  1,525 kB/s 0                                                                                                  19.5 MB 19 (1,017 kB/s)
+^C
+sun@sun-virtual-machine:~$ audo sudo apt install gcc
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+
+  binutils binutils-common binutils-x86-64-linux-gnu gcc-9 libasan5 libbinutils libc-dev-bin
+  libc6 libc6-dbg libc6-dev libcrypt-dev libctf-nobfd0 libctf0 libgcc-9-dev libitm1 liblsan0
+  libquadmath0 libtsan0 libubsan1 linux-libc-dev manpages-dev
+
+  binutils-doc gcc-multilib autoconf automake libtool flex bison gcc-doc gcc-9-multilib
+  gcc-9-doc gcc-9-locales glibc-doc
+
+  binutils binutils-common binutils-x86-64-linux-gnu gcc gcc-9 libasan5 libbinutils libc-dev-bin
+  libc6-dev libcrypt-dev libctf-nobfd0 libctf0 libgcc-9-dev libitm1 liblsan0 libquadmath0
+  libtsan0 libubsan1 linux-libc-dev manpages-dev
+
+  libc6 libc6-dbg
+ 2  20  0  209 
+ 26.4 MB/48.4 MB 
+ 74.1 MB 
+ [Y/n] y
+52% []52% [ cn.archive.ubuntu.com (2403:2c80:5::6)]52% [ cn.archive.ubuntu.com (2403:2c80:5::6)]                                                         52% []                        52% []52% [] []                                             52% []                        :1 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 libc6-dbg amd64 2.31-0ubuntu9.12 [20.0 MB]
+52% [1 libc6-dbg 10.5 kB/20.0 MB 0%]                                    52% [1 libc6-dbg 114 kB/20.0 MB 1%]52% [1 libc6-dbg 348 kB/20.0 MB 2%]53% [1 libc6-dbg 737 kB/20.0 MB 4%]55% [1 libc6-dbg 1,783 kB/20.0 MB 9%]57% [1 libc6-dbg 3,061 kB/20.0 MB 15%]58% [1 libc6-dbg 4,050 kB/20.0 MB 20%]61% [1 libc6-dbg 5,506 kB/20.0 MB 28%]63% [1 libc6-dbg 6,968 kB/20.0 MB 35%]66% [1 libc6-dbg 8,493 kB/20.0 MB 42%]                                            4,822 kB/s 368% [1 libc6-dbg 10.0 MB/20.0 MB 50%]                                             4,822 kB/s 370% [1 libc6-dbg 11.1 MB/20.0 MB 55%]                                             4,822 kB/s 373% [1 libc6-dbg 13.1 MB/20.0 MB 66%]                                             4,822 kB/s 277% [1 libc6-dbg 15.4 MB/20.0 MB 77%]                                             4,822 kB/s 281% [1 libc6-dbg 17.6 MB/20.0 MB 88%]                                             4,822 kB/s 184% [1 libc6-dbg 19.4 MB/20.0 MB 97%]                                             4,822 kB/s 186% []                                                                   4,822 kB/s 1                                                                                                 :2 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 libc6 amd64 2.31-0ubuntu9.12 [2,722 kB]
+86% [2 libc6 0 B/2,722 kB 0%]                                                     4,822 kB/s 190% [2 libc6 2,307 kB/2,722 kB 85%]                                               4,822 kB/s 091% []                                                                   4,822 kB/s 0                                                                                                 :3 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 libc-dev-bin amd64 2.31-0ubuntu9.12 [71.6 kB]
+91% [3 libc-dev-bin 0 B/71.6 kB 0%]                                               4,822 kB/s 092% []                                                                   4,822 kB/s 0                                                                                                 :4 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 linux-libc-dev amd64 5.4.0-164.181 [1,112 kB]
+92% [4 linux-libc-dev 0 B/1,112 kB 0%]                                            4,822 kB/s 095% []                                                                   4,822 kB/s 0                                                                                                 :5 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 libc6-dev amd64 2.31-0ubuntu9.12 [2,519 kB]
+95% [5 libc6-dev 0 B/2,519 kB 0%]                                                 4,822 kB/s 0100% []                                                                  4,822 kB/s 0                                                                                                  26.4 MB 11 (2,510 kB/s)
+ ...
+
+( ... ( ... 5%( ... 10%( ... 15%( ... 20%( ... 25%( ... 30%( ... 35%( ... 40%( ... 45%( ... 50%( ... 55%( ... 60%( ... 65%( ... 70%( ... 75%( ... 80%( ... 85%( ... 90%( ... 95%( ... 100%( ...  186217 )
+ .../libc6-dbg_2.31-0ubuntu9.12_amd64.deb  ...
+[  0%] [................................................................................] [  1%] [................................................................................]  libc6-dbg:amd64 (2.31-0ubuntu9.12)  (2.31-0ubuntu9.7) ...
+[  2%] [#...............................................................................]  .../libc6_2.31-0ubuntu9.12_amd64.deb  ...
+[  3%] [##..............................................................................]  libc6:amd64 (2.31-0ubuntu9.12)  (2.31-0ubuntu9.7) ...
+[  4%] [###.............................................................................]  libc6:amd64 (2.31-0ubuntu9.12) ...
+[  6%] [####............................................................................] [  7%] [#####...........................................................................]  binutils-common:amd64
+( ... ( ... 5%( ... 10%( ... 15%( ... 20%( ... 25%( ... 30%( ... 35%( ... 40%( ... 45%( ... 50%( ... 55%( ... 60%( ... 65%( ... 70%( ... 75%( ... 80%( ... 85%( ... 90%( ... 95%( ... 100%( ...  186385 )
+ .../00-binutils-common_2.34-6ubuntu1.6_amd64.deb  ...
+[  8%] [######..........................................................................]  binutils-common:amd64 (2.34-6ubuntu1.6) ...
+[  9%] [#######.........................................................................]  libbinutils:amd64
+ .../01-libbinutils_2.34-6ubuntu1.6_amd64.deb  ...
+[ 10%] [########........................................................................]  libbinutils:amd64 (2.34-6ubuntu1.6) ...
+[ 11%] [########........................................................................]  libctf-nobfd0:amd64
+ .../02-libctf-nobfd0_2.34-6ubuntu1.6_amd64.deb  ...
+[ 12%] [#########.......................................................................]  libctf-nobfd0:amd64 (2.34-6ubuntu1.6) ...
+[ 13%] [##########......................................................................]  libctf0:amd64
+ .../03-libctf0_2.34-6ubuntu1.6_amd64.deb  ...
+[ 15%] [###########.....................................................................]  libctf0:amd64 (2.34-6ubuntu1.6) ...
+[ 16%] [############....................................................................]  binutils-x86-64-linux-gnu
+ .../04-binutils-x86-64-linux-gnu_2.34-6ubuntu1.6_amd64.deb  ...
+[ 17%] [#############...................................................................]  binutils-x86-64-linux-gnu (2.34-6ubuntu1.6) ...
+[ 18%] [##############..................................................................]  binutils
+ .../05-binutils_2.34-6ubuntu1.6_amd64.deb  ...
+[ 19%] [###############.................................................................]  binutils (2.34-6ubuntu1.6) ...
+[ 20%] [################................................................................]  libitm1:amd64
+ .../06-libitm1_10.5.0-1ubuntu1~20.04_amd64.deb  ...
+[ 21%] [#################...............................................................]  libitm1:amd64 (10.5.0-1ubuntu1~20.04) ...
+[ 22%] [#################...............................................................]  libasan5:amd64
+ .../07-libasan5_9.4.0-1ubuntu1~20.04.2_amd64.deb  ...
+[ 24%] [##################..............................................................]  libasan5:amd64 (9.4.0-1ubuntu1~20.04.2) ...
+[ 25%] [###################.............................................................]  liblsan0:amd64
+ .../08-liblsan0_10.5.0-1ubuntu1~20.04_amd64.deb  ...
+[ 26%] [####################............................................................]  liblsan0:amd64 (10.5.0-1ubuntu1~20.04) ...
+[ 27%] [#####################...........................................................]  libtsan0:amd64
+ .../09-libtsan0_10.5.0-1ubuntu1~20.04_amd64.deb  ...
+[ 28%] [######################..........................................................]  libtsan0:amd64 (10.5.0-1ubuntu1~20.04) ...
+[ 29%] [#######################.........................................................]  libubsan1:amd64
+ .../10-libubsan1_10.5.0-1ubuntu1~20.04_amd64.deb  ...
+[ 30%] [########################........................................................]  libubsan1:amd64 (10.5.0-1ubuntu1~20.04) ...
+[ 31%] [#########################.......................................................]  libquadmath0:amd64
+ .../11-libquadmath0_10.5.0-1ubuntu1~20.04_amd64.deb  ...
+[ 33%] [##########################......................................................]  libquadmath0:amd64 (10.5.0-1ubuntu1~20.04) ...
+[ 34%] [##########################......................................................]  libgcc-9-dev:amd64
+ .../12-libgcc-9-dev_9.4.0-1ubuntu1~20.04.2_amd64.deb  ...
+[ 35%] [###########################.....................................................]  libgcc-9-dev:amd64 (9.4.0-1ubuntu1~20.04.2) ...
+[ 36%] [############################....................................................]  gcc-9
+ .../13-gcc-9_9.4.0-1ubuntu1~20.04.2_amd64.deb  ...
+[ 37%] [#############################...................................................]  gcc-9 (9.4.0-1ubuntu1~20.04.2) ...
+[ 38%] [##############################..................................................]  gcc
+ .../14-gcc_4%3a9.3.0-1ubuntu2_amd64.deb  ...
+[ 39%] [###############################.................................................]  gcc (4:9.3.0-1ubuntu2) ...
+[ 40%] [################################................................................]  libc-dev-bin
+ .../15-libc-dev-bin_2.31-0ubuntu9.12_amd64.deb  ...
+[ 42%] [#################################...............................................]  libc-dev-bin (2.31-0ubuntu9.12) ...
+[ 43%] [##################################..............................................]  linux-libc-dev:amd64
+ .../16-linux-libc-dev_5.4.0-164.181_amd64.deb  ...
+[ 44%] [###################################.............................................]  linux-libc-dev:amd64 (5.4.0-164.181) ...
+[ 45%] [###################################.............................................]  libcrypt-dev:amd64
+ .../17-libcrypt-dev_1%3a4.4.10-10ubuntu4_amd64.deb  ...
+[ 46%] [####################################............................................]  libcrypt-dev:amd64 (1:4.4.10-10ubuntu4) ...
+[ 47%] [#####################################...........................................]  libc6-dev:amd64
+ .../18-libc6-dev_2.31-0ubuntu9.12_amd64.deb  ...
+[ 48%] [######################################..........................................]  libc6-dev:amd64 (2.31-0ubuntu9.12) ...
+[ 49%] [#######################################.........................................]  manpages-dev
+ .../19-manpages-dev_5.05-1_all.deb  ...
+[ 51%] [########################################........................................]  manpages-dev (5.05-1) ...
+[ 52%] [#########################################.......................................]  manpages-dev (5.05-1) ...
+[ 53%] [##########################################......................................] [ 54%] [###########################################.....................................]  binutils-common:amd64 (2.34-6ubuntu1.6) ...
+[ 55%] [############################################....................................] [ 56%] [############################################....................................]  linux-libc-dev:amd64 (5.4.0-164.181) ...
+[ 57%] [#############################################...................................] [ 58%] [##############################################..................................]  libctf-nobfd0:amd64 (2.34-6ubuntu1.6) ...
+[ 60%] [###############################################.................................] [ 61%] [################################################................................]  libc6-dbg:amd64 (2.31-0ubuntu9.12) ...
+[ 62%] [#################################################...............................] [ 63%] [##################################################..............................]  libasan5:amd64 (9.4.0-1ubuntu1~20.04.2) ...
+[ 64%] [###################################################.............................] [ 65%] [####################################################............................]  libquadmath0:amd64 (10.5.0-1ubuntu1~20.04) ...
+[ 66%] [#####################################################...........................] [ 67%] [#####################################################...........................]  libubsan1:amd64 (10.5.0-1ubuntu1~20.04) ...
+[ 69%] [######################################################..........................] [ 70%] [#######################################################.........................]  libcrypt-dev:amd64 (1:4.4.10-10ubuntu4) ...
+[ 71%] [########################################################........................] [ 72%] [#########################################################.......................]  libbinutils:amd64 (2.34-6ubuntu1.6) ...
+[ 73%] [##########################################################......................] [ 74%] [###########################################################.....................]  libc-dev-bin (2.31-0ubuntu9.12) ...
+[ 75%] [############################################################....................] [ 76%] [#############################################################...................]  liblsan0:amd64 (10.5.0-1ubuntu1~20.04) ...
+[ 78%] [##############################################################..................] [ 79%] [##############################################################..................]  libitm1:amd64 (10.5.0-1ubuntu1~20.04) ...
+[ 80%] [###############################################################.................] [ 81%] [################################################################................]  libtsan0:amd64 (10.5.0-1ubuntu1~20.04) ...
+[ 82%] [#################################################################...............] [ 83%] [##################################################################..............]  libctf0:amd64 (2.34-6ubuntu1.6) ...
+[ 84%] [###################################################################.............] [ 85%] [####################################################################............]  libgcc-9-dev:amd64 (9.4.0-1ubuntu1~20.04.2) ...
+[ 87%] [#####################################################################...........] [ 88%] [######################################################################..........]  libc6-dev:amd64 (2.31-0ubuntu9.12) ...
+[ 89%] [#######################################################################.........] [ 90%] [#######################################################################.........]  binutils-x86-64-linux-gnu (2.34-6ubuntu1.6) ...
+[ 91%] [########################################################################........] [ 92%] [#########################################################################.......]  binutils (2.34-6ubuntu1.6) ...
+[ 93%] [##########################################################################......] [ 94%] [###########################################################################.....]  gcc-9 (9.4.0-1ubuntu1~20.04.2) ...
+[ 96%] [############################################################################....] [ 97%] [#############################################################################...]  gcc (4:9.3.0-1ubuntu2) ...
+[ 98%] [##############################################################################..] [ 99%] [###############################################################################.]  man-db (2.9.1-1)  ...
+ libc-bin (2.31-0ubuntu9.7)  ...
+
+sun@sun-virtual-machine:~$ tuochouch testgcc.c
+sun@sun-virtual-machine:~$ vim testgcc.c
+
+Command 'vim' not found, but can be installed with:
+
+sudo apt install vim         # version 2:8.1.2269-1ubuntu5.18, or
+sudo apt install vim-tiny    # version 2:8.1.2269-1ubuntu5.18
+sudo apt install vim-athena  # version 2:8.1.2269-1ubuntu5.18
+sudo apt install vim-gtk3    # version 2:8.1.2269-1ubuntu5.18
+sudo apt install vim-nox     # version 2:8.1.2269-1ubuntu5.18
+sudo apt install neovim      # version 0.4.3-3
+
+sun@sun-virtual-machine:~$ vim testgcc.c testgcc.c
+"testgcc.c" 0 lines, 0 characters~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 E348: No string under cursor: #include <stdio.h>int main(void){pieC printf("Hello,World!\n")return 0;}:C
+:wq"testgcc.c" 8 lines, 78 characters written
+sun@sun-virtual-machine:~$ sudo dsudo sccgcc -o testgcc testgcc.c
+testgcc.c: In function main:
+testgcc.c:4:26: error: expected ; before return
+    4 |  printf("Hello,World!\n")
+      |                          ^
+      |                          ;
+    5 |  return 0;
+      |  ~~~~~~                   
+sun@sun-virtual-machine:~$ sudo gcc -o testgcc testgcc.cvim testgcc.c testgcc.c
+"testgcc.c" 8 lines, 78 characters#include <stdio.h>
+int main(void)
+{printf("Hello,World!\n")return 0;
+
+}
+
+~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 ~                                                                                                 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBAAABBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBAAAAAAiBBBBBBBBBBBBAAAAAAAAAAAAAAAAAA
+
+
+
+
+
+
+
+
+
+A:wqqE37: No write since last change (add ! to override)
+
+
+
+
+
+:wq"testgcc.c" 154 lines, 370 characters written
+sun@sun-virtual-machine:~$ vi testgcc.c
+"testgcc.c" 154 lines, 370 charactersA
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+Ai
+A
+A
+A
+A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

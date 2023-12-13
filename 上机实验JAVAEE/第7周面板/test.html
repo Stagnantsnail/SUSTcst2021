@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>测试结果</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/twitter-bootstrap/4.6.0/css/bootstrap.min.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>测试结果</h1>
+        <h2>注册新学生</h2>
+        <p th:text="${student1.toString()}"></p>
+        
+        <h2>修改学生信息</h2>
+        <p th:text="${updatedStudent1.toString()}"></p>
+        
+        <h2>添加新学生</h2>
+        <p th:text="${students[2].toString()}"></p>
+        
+        <h2>查询所有学生</h2>
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>姓名</th>
+                    <th>电话</th>
+                    <th>地址</th>
+                    <th>部门</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr th:each="student : ${students}">
+                    <td th:text="${student.id}"></td>
+                    <td th:text="${student.name}"></td>
+                    <td th:text="${student.phone}"></td>
+                    <td th:text="${student.address}"></td>
+                    <td th:text="${student.department}"></td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <h2>登录测试</h2>
+        <p th:if="${loginResult}">登录成功</p>
+        <p th:if="${not loginResult}">登录失败</p>
+        
+        <h2>删除学生</h2>
+        <p th:if="${deletedStudent1 == null}">删除成功</p>
+        <p th:if="${deletedStudent1 != null}">删除失败</p>
+        
+        <h2>统计学生数量</h2>
+        <p th:text="'籍贯为江苏的学生数量为' + ${count}"></p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312" />
+<base href="http://192.168.8.8:8080/WeiXin/" />
+<style type="text/css">
+@charset "utf-8";
+
+* {
+	margin: 0;
+	padding: 0;
+}
+/*global css*/
+body,h1,h2,h3,h4,h5,h6,hr,p,blockquote,dl,dt,dd,ul,ol,li,pre,form,img,fieldset,legend,button,input,textarea,th,td
+	{
+	margin: 0;
+	padding: 0;
+}
+
+body,button,input,select,textarea {
+	font: 12px/1.5 tahoma, arial, \5b8b\4f53;
+}
+
+h1,h2,h3,h4,h5,h6 {
+	font-size: 100%;
+}
+
+address,cite,dfn,em,var {
+	font-style: normal;
+}
+
+code,kbd,pre,samp {
+	font-family: courier new, courier, monospace;
+}
+
+small {
+	font-size: 12px;
+}
+
+ul,ol {
+	list-style: none;
+}
+
+a {
+	color: blue;
+	text-decoration: none;
+}
+
+a:hover {
+	color: blue;
+	text-decoration: underline;
+}
+
+a:active {
+	color: blue;
+	text-decoration: underline;
+}
+
+a:visited {
+	color: blue;
+	text-decoration: none;
+}
+
+a:link {
+	color: blue;
+	text-decoration: none;
+}
+
+sup {
+	vertical-align: text-top;
+}
+
+sub {
+	vertical-align: text-bottom;
+}
+
+legend {
+	color: #000;
+}
+
+fieldset,img {
+	border: 0;
+}
+
+button,input,select,textarea {
+	font-size: 100%;
+}
+
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+#main {
+	position: relative;
+	text-align: center;
+	width: auto;
+	height: 800px;
+	padding: 10px;
+	background-color: #E1E0DE
+}
+
+#split {
+	margin: 25px 0px 25px 0px;
+}
+</style>
+</head>
+<body>
+	<div id="main">
+		<img id="pyq" onclick="window.weixin.tofriends();" /><br /> 
+		<img id="tjhy" style="padding-bottom: 30px" /><br />
+		<img id="fjdr" style="margin-left: 1px" /><br />
+		<img id="yyy" /><br />
+		<img id="plp" /><br />
+	</div>
+	<!-- window.weixin.getImageByName 是系统的Java类的方法，需要通过 addJavascriptInterface 暴露这个类-->
+	<script type="text/javascript">
+		function init(){
+			window.document.getElementById('pyq').src = window.weixin
+					.getImageByName('pyq.png');
+			window.document.getElementById('tjhy').src = window.weixin
+					.getImageByName('tjhy.png');
+			window.document.getElementById('fjdr').src = window.weixin
+					.getImageByName('fjdr.png');
+			window.document.getElementById('yyy').src = window.weixin
+					.getImageByName('yyy.png');
+			window.document.getElementById('plp').src = window.weixin
+					.getImageByName('plp.png');
+		}
+		
+		init();
+	</script>
+</body>
+</html>
+

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+	<style type="text/css">
+		.hidden{
+			display: none;
+		}
+		#div1{
+			position: absolute;
+			top: 50px;
+			left: 100px;
+		}
+		#div2{
+			position: absolute;
+			top: 210px;
+			left: 510px;
+		}
+		a{
+			display: block;
+			float: left;
+			width: 20px;
+			height: 20px;
+			background-color: #fff;
+			color: #000;
+			margin-right: 2px;
+			text-align: center;
+			line-height: 22px;
+			font-size: 12px;
+			border: 1px solid #999;
+		}
+	</style>
+	<script type="text/javascript">
+		var max=4; 
+		var now=1;
+		var timer;
+
+		function show(id){
+			if(id){
+				now=id;
+				clearTimeout(timer); 
+			}
+
+			for(var i=1;i<=max;i++){
+				if(i==now){
+					$("ad"+now).style.display="block";
+				}else{
+					$("ad"+i).style.display="none";
+				}
+			}
+			if(now==max){
+				now=1;
+			}else{
+				now++;
+			}
+			timer=setTimeout(show, 2000); }
+
+		window.onload=function(){
+			show();
+		};
+
+		function $(id){
+			return document.getElementById(id);
+		}
+	</script>
+</head>
+<body>
+	<div id="div1">
+		<img src="1.png" id="ad1">
+		<img src="2.png" id="ad2" class="hidden">
+		<img src="3.png" id="ad3" class="hidden">
+		<img src="4.png" id="ad4" class="hidden">
+	</div>
+	<div id="div2">
+		<a onmouseover="show(1)">1</a>
+		<a onmouseover="show(2)">2</a>
+		<a onmouseover="show(3)">3</a>
+		<a onmouseover="show(4)">4</a>
+	</div>
+</body>
+</html>

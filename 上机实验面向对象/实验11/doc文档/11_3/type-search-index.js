@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"JavaCoding11_2","h":"","u":""}]

@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"compare","h":"","u":""}]

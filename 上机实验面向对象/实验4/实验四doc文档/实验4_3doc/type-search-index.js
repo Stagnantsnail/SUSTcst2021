@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"Teacher","h":"","u":""}]

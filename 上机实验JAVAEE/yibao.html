@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>药物服务中心</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="stylesheet" href="前置包/bootstrap-5.3.0-alpha1-dist/css/bootstrap.min.css">
+    <script src="前置包/popper.js-1.15.0/docs/js/jquery.min.js"></script>
+    <script src="前置包/bootstrap-5.3.0-alpha1-dist/js/bootstrap.bundle.min.js"></script>
+
+</head>
+
+<body>
+    <script type="text/javascript">
+        function show(n) {
+            for (var i = 1; i <= 4; i++) {
+                var ty = document.getElementById("type_" + i);
+                if (n == i) {
+                    ty.style.display = "block";
+                } else {
+                    ty.style.display = "none";
+                }
+            }
+        }
+        function Find() {
+            var fv = document.getElementsByName("find-value");
+            var fc = document.getElementsByName("checkbox[]");
+            var fvaules = "";
+            var fnum = fv.length + fc.length;
+            var numtrue = 0;
+            for (var i = 0; i < fv.length; i++) {
+                if (fv[i].value != "") {
+                    fvaules += fv[i].value + "<br />";
+                }
+            }
+            for (var i = 0; i < fc.length; i++) {
+                if (fc[i].value != "") {
+                    fvaules += fc[i].value + "<br />";
+                }
+            }
+
+            document.getElementById("s").innerHTML = fnum + fvaules;
+        }
+        function Reset() {
+            document.getElementById("re_1"), innerHTML = "西药房";
+            document.getElementById("re_2"), innerHTML = "请选择配送单位";
+            document.getElementById("re_3"), innerHTML = "请选择基药类型";
+            document.getElementById("re_4"), innerHTML = "启用";
+            for (var i = 5; i <= 8; i++) {
+                $("#re_" + i).val("");
+            }
+            for (var i = 13; i < 19; i++) {
+                $("#re_" + i + "input").prop("checked", false); //取消勾选
+            }
+
+        }
+        //添加信息函数
+        function va() {
+            var Form_xh = 1; //序号
+            var Form_num = 0; //库存数量
+            var Form_psdw = "未知"; //配送单位
+            var Form_1 = document.getElementById("Module_1").value; //医疗机构
+            var Form_2 = document.getElementById("Module_2").value; //药库
+            var Form_3 = document.getElementById("Module_3").value; //药品编码
+            var Form_4 = document.getElementById("Module_4").value; //药品名称
+            var Form_5 = document.getElementById("Module_5").value; //商品名
+            var Form_6 = document.getElementById("Module_6").value; //医保编码
+            var Form_7 = document.getElementById("Module_7").value; //包装规格
+            var Form_8 = document.getElementById("Module_8").value; //生产企业
+            var Form_9 = document.getElementById("Module_9").value; //单价
+            var Form_10 = document.getElementById("Module_10").value; //采购库存下限
+            var New = $('<tr>' +
+                '<td>' + Form_xh + '</td>' +
+                '<td>' + Form_1 + '</td>' +
+                '<td>' + Form_2 + '</td>' +
+                '<td>' + Form_3 + '</td>' +
+                '<td>' + Form_4 + '</td>' +
+                '<td>' + Form_5 + '</td>' +
+                '<td>' + Form_7 + '</td>' +
+                '<td>' + Form_8 + '</td>' +
+                '<td>' + Form_9 + '</td>' +
+                '<td>' + Form_num + '</td>' +
+                '<td>' + Form_psdw + '</td>' +
+                '<td>' + Form_10 + '</td>' +
+                '<td>' + Form_6 + '</td>' +
+                '<td><input name="BG" class="btn bg-success" type="button" value="编辑"><input class="btn bg-primary" type="button" value="确定"></td>' +
+                '</tr>');
+
+            $('#tb').append(New);
+        }
+
+        //重复调用 赋予编辑、确定能力
+        setInterval(function () {
+            //文档准备就绪
+            $(function () {
+                //设置 所有 td 居中
+                $('table td').attr("align", "center");
+                //标签+属性选择所有<编辑>按钮
+                $('input[value="编辑"]').click(function () {
+                    //获取每一个<编辑>按钮的 下标（从0开始 所以需要+1 = 按钮在表格的所在行数）
+                    var numId = $('input[value="编辑"]').index($(this)) + 1;
+                    //选择表格中的所有tr 通过eq方法取得当前tr
+                    var ttr = $('table tr').eq(numId);
+                    /*当前行使用find方法找到每一个td列
+                     each方法为每一个td设置function
+                     */
+                    ttr.find("td").each(function () {
+                        /*过滤 td中的元素
+                         button、text 不需要执行append
+                         注意 return 为 跳出当前 each
+                         return false 为 跳出整个 each
+                         */
+                        if ($(this).children("input[type='button']").length > 0) {
+                            return;
+                        }
+                        if ($(this).children("input[type='text']").length > 0) {
+                            return;
+                        }
+                        var tdText = $(this).html();
+                        $(this).html("");
+                        var inputObj = $("<input type='text'>");
+                        inputObj.appendTo($(this));
+
+                        inputObj.val(tdText);
+                    });
+                });
+                //为每一个确定按钮设置点击事件
+                $('input[value="确定"]').click(function () {
+                    /*通过parents方法获取<确定>按钮的父容器tr
+                     再为 tr中的每一个text设置function
+                     */
+                    var ttr = $(this).parents("tr");
+                    ttr.find('input[type="text"]').each(function () {
+                        var inputVal = $(this).val();
+                        $(this).parents('td').html(inputVal);
+                    })
+                });
+            })
+        }, 1000)
+    </script>
+    <style>
+        table {
+            text-align: center;
+            /* 表格居中对齐 */
+        }
+
+        body {
+            background-color: #8fcbff
+        }
+    </style>
+    <div class="container-fluid bg-info">
+        <div class="row mt-3">
+            <div class="border border-danger text-nowrap">
+                医疗机构 苏州市姑苏区娄江社区卫生服务中心
+            </div>
+            <div class="col-xl-3 ml-5 mt-3 p-0">
+                药库：
+                <select class=" custom" style="width: 100px;">
+                    <option value=""></option>
+                    <option value="">西药房</option>
+                    <option value="">东药房</option>
+                    <option value="">中药方</option>
+                </select>
+            </div>
+            <div class="col-lg-3 ml-4 mt-3 p-0">
+                配送企业：
+                <select class="custom " style=" width: 100px;">
+                    <option value=""></option>
+                    <option value="">上海医药有限公司</option>
+                    <option value="">中国医药集团总公司</option>
+                    <option value="">南京医药产业有限公司</option>
+                    <option value="">哈药集团有限公司</option>
+                </select>
+            </div>
+            <div class="col-lg-3 ml-4 mt-3 p-0">
+                基药类型：
+                <select class="custom " style=" width: 100px;">
+                    <option value=""></option>
+                    <option value="">请选择基药类型</option>
+                    <option value="">基药</option>
+                    <option value="">非基药</option>
+                </select>
+            </div>
+            <div class="col-lg-3 ml-4 mt-3 p-0">
+                状态：
+                <select class="custom " style=" width: 100px;">
+                    <option value=""></option>
+                    <option value="">启用</option>
+                    <option value="">停止</option>
+                </select>
+            </div>
+            <div class="col-lg-3 ml-3 mt-3 p-0 form-group">
+                产品编码：
+                <input type="text" class="form-control d-inline-block " style="width: 100px;height: 1.5rem;">
+            </div>
+            <div class="col-lg-3 ml-3 mt-3 p-0">
+                医保编码：
+                <input type="text" class="form-control d-inline-block " style="width: 100px;height: 1.5rem;">
+            </div>
+            <div class="col-lg-3 ml-3 mt-3 p-0">
+                生产企业：
+                <input type="text" class="form-control d-inline-block " style="width: 100px;height: 1.5rem;">
+            </div>
+            <div class="col align-self-start">
+                药品通用名：
+                <input type="text" class="form-control d-inline-block " style="width: 100px;height: 1.5rem;">
+            </div>
+
+        </div>
+        <div class="btn-group col-lg-2.5">
+            <div class=" m-auto">药品分类:</div>
+            <input type="radio" name="radio" class="form-check active " data-target="#checkbox" data-slide-to="0"
+                checked>
+            <label class="form-check-label" onclick="show(1)">药品类别</label>
+            <input type="radio" name="radio" class="form-check" data-target="#checkbox" onclick="show(2)">
+            <label class="form-check-label">基药类型</label>
+            <input type="radio" name="radio" class="form-check" data-target="#checkbox" onclick="show(3)">
+            <label class="form-check-label">集采类型</label>
+        </div>
+        <div class="btn-group col-4" data-toggle="buttons" style="display: block;" id="type_1">
+            <div class="d-inline-block m-auto">分类明细:</div>
+            <div class="form-check form-check-inline">
+                <input type="checkbox" name="checkbox" class="form-check ">
+                <label class="form-check-label">西药</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input type="checkbox" name="checkbox" class="form-check ">
+                <label class="form-check-label">中成药</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input type="checkbox" name="checkbox" class="form-check ">
+                <label class="form-check-label">中药饮片</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input type="checkbox" name="checkbox" class="form-check ">
+                <label class="form-check-label">精二类</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input type="checkbox" name="checkbox" class="form-check ">
+                <label class="form-check-label">自制药剂</label>
+            </div>
+        </div>
+
+        <div class="btn-group col-4" data-toggle="buttons" style="display: none;" id="type_2">
+            <div class="d-inline-block m-auto">分类明细:</div>
+            <div class="form-check form-check-inline">
+                <input type="checkbox" name="checkbox" class="form-check ">
+                <label class="form-check-label">国基</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input type="checkbox" name="checkbox" class="form-check ">
+                <label class="form-check-label">非国基</label>
+            </div>
+        </div>
+
+        <div class="btn-group col-4" data-toggle="buttons" style="display: none;" id="type_3">
+            <div class="d-inline-block m-auto">分类明细:</div>
+            <div class="form-check form-check-inline">
+                <input type="checkbox" name="checkbox" class="form-check ">
+                <label class="form-check-label">国家集采</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input type="checkbox" name="checkbox" class="form-check ">
+                <label class="form-check-label">省集采</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input type="checkbox" name="checkbox" class="form-check ">
+                <label class="form-check-label">非集采</label>
+            </div>
+        </div>
+        <div class="btn-group " data-toggle="buttons" style="display: none;" id="type_4">
+            <div class="d-inline-block m-auto">分类明细:</div>
+            <div class="form-check form-check-inline">
+                <input type="checkbox" name="checkbox" class="form-check ">
+                <label class="form-check-label">四大类</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input type="checkbox" name="checkbox" class="form-check ">
+                <label class="form-check-label">非四大类</label>
+            </div>
+        </div>
+        <div class="col-4 m-auto" style="text-align: center;">
+            <input class="btn btn-primary" type="button" value="搜索"></input>
+            <input class="btn btn-info" type="reset" onclick="Reset()" value="重置"></input>
+        </div>
+        <div class="row">
+            <div class="col-4 m-2">
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                    data-bs-target="#exampleModal">新增</button>
+                <button class="btn btn-warning">导出</button>
+
+            </div>
+        </div>
+        <div class="table-responsive">
+            <table class="table table-bordered table-striped">
+                <thead class="table-primary">
+                    <tr>
+                        <th id="Form_0" style="width: 2%;">序号</th>
+                        <th id="Form_1" style="width: 4%;">医疗机构</th>
+                        <th id="Form_2" style="width: 3%;">药库</th>
+                        <th id="Form_3" style="width: 5%;">药品编码</th>
+                        <th id="Form_4" style="width: 10%;">药品名称</th>
+                        <th id="Form_5" style="width: 10%;">商品名</th>
+                        <th id="Form_6" style="width: 10%;">规格</th>
+                        <th id="Form_7" style="width: 5%;">省份</th>
+                        <th id="Form_8" style="width: 10%;">价格</th>
+                        <th id="Form_9" style="width: 5%;">库存&nbsp;</th>
+                        <th id="Form_10" style="width: 3%;">单位</th>
+                        <th id="Form_11" style="width: 3%;">存放下限</th>
+                        <th id="Form_12" style="width: 4%;">医保代码</th>
+                        <th id=" " style="width: 6%;">操作</th>
+                    </tr>
+                </thead>
+                <tbody id="tb" class="text-nowrap">
+                    <tr>
+                        <td>1</td>
+                        <td>苏州市姑苏区娄江社区</td>
+                        <td>西药房</td>
+                        <td>184420</td>
+                        <td>血府逐瘀口服液</td>
+                        <td>血府逐瘀口服液</td>
+                        <td>10ml*12</td>
+                        <td>吉林省</td>
+                        <td>25.08</td>
+                        <td>30</td>
+                        <td>未知</td>
+                        <td>100</td>
+                        <td>4326871&nbsp;</td>
+                        <td>
+                            <input class="btn bg-success" type="button" value="编辑">
+                            <input class="btn bg-primary" type="button" value="确定">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>苏州市姑苏区娄江社区</td>
+                        <td>西药房</td>
+                        <td>100913</td>
+                        <td>（培达）西洛他唑</td>
+                        <td>培达&nbsp;</td>
+                        <td>50mg*12&nbsp;</td>
+                        <td>浙江省</td>
+                        <td>46.14</td>
+                        <td>30</td>
+                        <td>未知</td>
+                        <td>200&nbsp;</td>
+                        <td>5234678</td>
+                        <td>
+                            <input class="btn bg-success" type="button" value="编辑">
+                            <input class="btn bg-primary" type="button" value="确定">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>3&nbsp;</td>
+                        <td>苏州市姑苏区娄江社区</td>
+                        <td>西药房</td>
+                        <td>100913</td>
+                        <td>（培达）西洛他唑</td>
+                        <td>培达&nbsp;</td>
+                        <td>50mg*12&nbsp;</td>
+                        <td>浙江省</td>
+                        <td>46.14</td>
+                        <td>30</td>
+                        <td>未知</td>
+                        <td>200&nbsp;</td>
+                        <td>5234678</td>
+                        <td>
+                            <input class="btn bg-success" type="button" value="编辑">
+                            <input class="btn bg-primary" type="button" value="确定">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>4&nbsp;</td>
+                        <td>苏州市姑苏区娄江社区</td>
+                        <td>西药房</td>
+                        <td>184488</td>
+                        <td>金莲花胶囊&nbsp;</td>
+                        <td>金莲花胶囊&nbsp;</td>
+                        <td>0.35*48&nbsp;</td>
+                        <td>贵州省</td>
+                        <td>19.66&nbsp;</td>
+                        <td>30</td>
+                        <td>未知</td>
+                        <td>200&nbsp;</td>
+                        <td>324567&nbsp;</td>
+                        <td>
+                            <input class="btn bg-success" type="button" value="编辑">
+                            <input class="btn bg-primary" type="button" value="确定">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>5&nbsp;</td>
+                        <td>苏州市姑苏区娄江社区</td>
+                        <td>西药房</td>
+                        <td>184488</td>
+                        <td>金莲花胶囊&nbsp;</td>
+                        <td>金莲花胶囊&nbsp;</td>
+                        <td>0.35*48&nbsp;</td>
+                        <td>贵州省</td>
+                        <td>19.66&nbsp;</td>
+                        <td>30</td>
+                        <td>未知</td>
+                        <td>200&nbsp;</td>
+                        <td>324567&nbsp;</td>
+                        <td>
+                            <input class="btn bg-success" type="button" value="编辑">
+                            <input class="btn bg-primary" type="button" value="确定">
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <nav class="navbar navbar-expand-sm navbar-light bg-light ml-auto " style="width: 70%;">
+                <div class="collapse navbar-collapse juestify-content-between">
+                    <span class="mx-3">共654条</span>
+                    <select class="custom " style="width: 125px;">
+                        <option value="">5条/页</option>
+                        <option value="">1</option>
+                        <option value="">2</option>
+                        <option value="">3</option>
+                        <option value="">4</option>
+                        <option value="">5</option>
+                        <option value="">6</option>
+                        <option value="">7</option>
+                        <option value="">8</option>
+                        <option value="">9</option>
+                        <option value="">10</option>
+                    </select>
+                </div>
+                <div class="ml-2">
+                    前往
+                    <input type="text" value="1" style="width: 4rem;">
+                    页
+                </div>
+            </nav>
+        </div>
+    </div>
+
+
+
+</body>
+
+</html>

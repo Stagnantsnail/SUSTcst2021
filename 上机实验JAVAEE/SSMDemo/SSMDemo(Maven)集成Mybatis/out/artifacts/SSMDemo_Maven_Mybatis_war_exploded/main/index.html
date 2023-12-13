@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head >
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>JavaEE开发技术基础</title>
+
+     <link rel="stylesheet" type="text/css" href="../js/easyui/themes/default/easyui.css">
+    <link rel="stylesheet" type="text/css" href="../js/easyui/themes/icon.css">
+    <link rel="stylesheet" type="text/css" href="../js/easyui/demo/demo.css">
+
+
+    <script type="text/javascript" src="../js/easyui/jquery.min.js"></script>
+    <script type="text/javascript" src="../js/easyui/jquery.easyui.min.js"></script>
+
+    <link rel="stylesheet" type="text/css" href="../js/easyui/themes/gray/easyui.css">
+
+	<link  rel="stylesheet"  type="text/css" href="../css/admin.css"/>
+
+	<link  rel="stylesheet"  type="text/css" href="../css/icon.css"/>
+
+    <script src="../js/common/common.js"></script>
+
+</head>
+<body class="easyui-layout" data-options="fit:true,scroll:'no'">
+	<!--布局中的北-->
+	<div region="north" split="true" scroll="no"  border="false" style="overflow: hidden; height: 100px;
+         #7f99be repeat-x center 50%;
+        line-height: 20px;color: #fff; font-family: Verdana, 楷体,黑体;  background: #2596ea;" >        
+			<span style="float:right; padding-top:30px;padding-right:30px;" class="head">
+				<span style="padding-left:100px; font-size: 50px; ">JavaEE开发技术基础</span>				
+                
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="SystemServlet?method=Login" id="login"><span style="color:red; font-weight:bold; font-size: 15px;">请登录</span></a>
+
+                    ${user.name}&nbsp;您好&nbsp;&nbsp;&nbsp;
+                        <a href="SystemServlet?method=LoginOut" id="loginOut">安全退出</a>
+
+            </span>
+    </div>
+
+	<!--布局中的西，导航菜单部分-->
+    <div data-options="region:'west',split:true,title:'后台管理功能菜单' " style="width: 170px;">
+        <div class="easyui-accordion" data-options="fit:true,border:false">
+            <div title="项目管理" data-options="selected:true" style="padding: 10px;">
+                <div style="margin: 5px">
+                    <ul class="tree easyui-tree" data-options="animate:true,lines:true ">
+                        <li data-options="iconCls:'icon-group' ">
+                            <span >项目基本信息设置</span>
+                            <ul>
+                                <li data-options="iconCls:'icon-group_add' ">
+								<div data-options="title:'项目创建'" />
+                                    <a href="javascript:openTab('项目创建','refresh.jsp') "><span>项目创建</span></a>
+                                </li>
+                                <li data-options="iconCls:'icon-group_edit'">
+                                    <a href="javascript:openTab('项目维护','SystemServlet?method=toAdminPersonalView') "><span>项目维护</span></a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li data-options="state:'closed',iconCls:'icon-joystick'">
+                            <span>系统设置</span>
+                            <ul>
+                                <li data-options="iconCls:'icon-joystick_add'">
+									<a href="javascript:openTab('数据库配置','SystemServlet?method=toAdminPersonalView') "><span>数据库配置</span></a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div title="会员管理" style="padding: 10px;" >
+                <div style="margin: 5px">
+                    <ul class="tree easyui-tree" data-options="animate:true,lines:true">
+                        <li data-options="iconCls:'icon-group'">
+                            <span>会员管理</span>
+                            <ul>
+                                <li data-options="iconCls:'icon-group_add'">
+                                    <a href="javascript:openTab('新增会员','/register') "><span>新增会员</span></a>
+                                </li>
+                                <li data-options="iconCls:'icon-group_edit'">
+                                    <a href="javascript:openTab('会员维护','/membermaintenance') "><span>会员维护</span></a>
+                                </li>
+								<li data-options="iconCls:'icon-lock_edit'">
+                                    <a href="javascript:openTab('重置密码','SystemServlet?method=toAdminPersonalView') "><span>重置密码</span></a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li data-options="state:'closed',iconCls:'icon-joystick'">
+                            <span>个人资料</span>
+                            <ul>
+                                <li data-options="iconCls:'icon-joystick_add'">
+                                    <a href="javascript:openTab('个人资料维护','SystemServlet?method=toAdminPersonalView') "><span>个人资料维护</span></a>
+                                </li>
+								<li data-options="iconCls:'icon-lock_edit'">
+                                    <a href="javascript:openTab('修改密码','SystemServlet?method=toAdminPersonalView') "><span>修改密码</span></a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div title="联系我们" style="padding: 10px">
+				<ul class="tree easyui-tree" data-options="animate:true,lines:true">
+                            <li data-options="iconCls:'icon-joystick_add'">
+                                  <a href="javascript:openTab('联系我们','SystemServlet?method=toAdminPersonalView', 'icon-add') "><span>联系我们</span></a>
+                            </li>
+				</ul>
+                
+            </div>
+        </div>
+    </div>
+
+	<!--布局中的南，版权、通信联系方式等-->
+    <div data-options="region:'south',border:false" style="height: 23px;">
+        <div class="footer">CS2018, USTS. 版权所有®.</div>
+    </div>
+
+	<!--布局中的中，内容呈现部分-->
+    <div data-options="region:'center'">
+        <div id="tabs" class="easyui-tabs" data-options="tools:'#tab-tools',fit:true,border:false" >
+            <div title="主页" data-options="iconCls:'icon-house'" style="padding: 10px;">
+
+                <center><h2>主页</h2></center>						
+				<iframe scrolling="auto" frameborder="0" src="refresh.jsp" style="width:100%;height:100%;" ></iframe>
+            </div>
+        </div>
+	</div>
+
+</body>
+</html>

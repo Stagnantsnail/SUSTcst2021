@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"server","h":"","u":""},{"l":"server.ChatThread","h":"","u":""}]

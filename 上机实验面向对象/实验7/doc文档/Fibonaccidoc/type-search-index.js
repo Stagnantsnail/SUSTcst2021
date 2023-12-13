@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"Fibonacci","h":"","u":""}]

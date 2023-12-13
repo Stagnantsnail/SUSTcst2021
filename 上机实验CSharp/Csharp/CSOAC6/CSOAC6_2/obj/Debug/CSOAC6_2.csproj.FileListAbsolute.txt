@@ -1,0 +1,11 @@
+D:\Csharp\CSOAC6\CSOAC6_2\bin\Debug\CSOAC6_2.exe.config
+D:\Csharp\CSOAC6\CSOAC6_2\bin\Debug\CSOAC6_2.exe
+D:\Csharp\CSOAC6\CSOAC6_2\bin\Debug\CSOAC6_2.pdb
+D:\Csharp\CSOAC6\CSOAC6_2\obj\Debug\CSOAC6_2.csproj.AssemblyReference.cache
+D:\Csharp\CSOAC6\CSOAC6_2\obj\Debug\CSOAC6_2.csproj.SuggestedBindingRedirects.cache
+D:\Csharp\CSOAC6\CSOAC6_2\obj\Debug\CSOAC6_2.Form1.resources
+D:\Csharp\CSOAC6\CSOAC6_2\obj\Debug\CSOAC6_2.Properties.Resources.resources
+D:\Csharp\CSOAC6\CSOAC6_2\obj\Debug\CSOAC6_2.csproj.GenerateResource.cache
+D:\Csharp\CSOAC6\CSOAC6_2\obj\Debug\CSOAC6_2.csproj.CoreCompileInputs.cache
+D:\Csharp\CSOAC6\CSOAC6_2\obj\Debug\CSOAC6_2.exe
+D:\Csharp\CSOAC6\CSOAC6_2\obj\Debug\CSOAC6_2.pdb

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head >
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>JavaEE开发技术基础</title>
+
+     <link rel="stylesheet" type="text/css" href="../js/easyui/themes/default/easyui.css">
+    <link rel="stylesheet" type="text/css" href="../js/easyui/themes/icon.css">
+    <link rel="stylesheet" type="text/css" href="../js/easyui/demo/demo.css">
+<strong></strong>
+    <script type="text/javascript" src="../js/easyui/jquery.min.js"></script>
+    <script type="text/javascript" src="../js/easyui/jquery.easyui.min.js"></script>
+
+    <link rel="stylesheet" type="text/css" href="../js/easyui/themes/gray/easyui.css">
+
+</head>
+<body class="easyui-layout" data-options="fit:true,scroll:'no'">
+    <!--布局中的北-->
+    <div region="north" split="true" scroll="no"  border="false" style="overflow: hidden; height: 100px;  #7f99be repeat-x center 50%;   line-height: 20px; color: #fff;  font-family: Verdana, 楷体,黑体;  background: #2596ea;" >        
+			我是北，系统logo、标题、用户登录信息或登录状态在这里。
+    </div>
+
+    <!--布局中的西，导航菜单部分-->
+    <div data-options="region:'west',split:true,title:'后台管理功能菜单' " style="width: 170px;">
+         我是西，导航菜单部分在这里。
+    </div>
+
+   <!--布局中的南，版权、通信联系方式等-->
+    <div data-options="region:'south',border:false" style="height: 23px;">
+        <div class="footer">CS2018, USTS. 版权所有®.</div>
+    </div>
+
+	<!--布局中的中，内容呈现部分-->
+    <div data-options="region:'center'">
+        我是内容中心
+    </div>
+
+</body>
+</html>

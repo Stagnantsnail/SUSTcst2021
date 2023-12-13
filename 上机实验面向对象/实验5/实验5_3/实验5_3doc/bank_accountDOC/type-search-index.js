@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"bank_account","h":"","u":""},{"l":"bank_account.ABCBankCard","h":"","u":""},{"l":"bank_account.BCMBankCard","h":"","u":""},{"l":"bank_account.ICBCBankCard","h":"","u":""}]

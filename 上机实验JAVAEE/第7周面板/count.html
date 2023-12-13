@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>统计</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/twitter-bootstrap/4.6.0/css/bootstrap.min.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>统计</h1>
+        <form th:action="@{/count}" method="get">
+            <div class="form-group">
+                <label for="address">籍贯</label>
+                <input type="text" class="form-control" id="address" name="address" required>
+            </div>
+            <button type="submit" class="btn btn-primary">统计</button>
+        </form>
+        <p th:if="${count != null}" th:text="'籍贯为' + ${address} + '的学生数量为' + ${count}"></p>
+    </div>
+</body>
+</html>

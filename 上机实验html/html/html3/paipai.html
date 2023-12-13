@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="UTF-8">
+        <title>拍拍用户注册</title>
+        <style>
+            table, th, td {
+              border: 1px solid black;
+            }
+            
+            table {
+              width: 20%;
+            }
+            </style>
+    </head>
+    <body>
+        <table width="400" border="1">
+            <tr>
+                    <td colspan="2" align="center">拍拍用户注册</td>
+            </tr>
+            <tr>
+                <td>真实姓名:</td>
+                <td>
+                    <input type="text" name="name" id="name">
+                </td>
+            </tr>
+            <tr>
+                <td>用户性别:</td>
+                <td>
+                    <label><input type="radio" name="n">男</label>
+                    <label><input type="radio" name="n">女</label>
+                </td>
+            </tr>
+            <tr>
+                <td>密码:</td>
+                <td>
+                    <input type="password" name="pwd" id="pwd">
+                </td>
+            </tr>
+            <tr>
+                <td>密码保护问题:</td>
+                <td>
+                    <select name="select">
+                        <option value="HTML" selected>选择一个问题</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>请选择关注的商品类别:</td>
+                <td>
+                    <label><input type="checkbox" name="f">数码产品</label>
+                    <label><input type="checkbox" name="f">运动系列</label>
+                    <label><input type="checkbox" name="f">家具用品</label>
+                    <label><input type="checkbox" name="f">音像制品</label>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center"><input type="submit" value="提交">
+                <align="right"><input type="submit" value="清空">
+                <p>点击提交，即表示同意接受下面《拍拍协议》</p>
+                </td>
+            </tr>
+            <tr>
+                <td>拍拍协议:</td>
+                <td>
+                    <form action="" method="post">
+                        <textarea name="content" cols="10" rows="20" readonly="readonly">
+腾讯公司依据本协议的规定提供服务，本协议具有合同效力。您必须完全同意本协议，
+才能够享受本网站提供的服务。您在拍拍网登录即表示您完全接受本协议的全部条款。
+重要须知:腾讯在此特别提醒用户认真阅读本《拍拍网
+                        </textarea>
+                    </form>
+                </td>
+            </tr>
+        </table>
+    </body>
+</html>

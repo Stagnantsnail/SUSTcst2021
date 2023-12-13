@@ -1,0 +1,80 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>美图欣赏</title>
+</head>
+<style>
+        body {margin:0;}
+        
+        ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #333;
+            position: fixed;
+            top: 0;
+            width: 100%;
+        }
+        
+        li {
+            float: left;
+        }
+        
+        li a {
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+        
+        li a:hover:not(.active) {
+            background-color: #111;
+        }
+        
+        .active {
+            background-color: #4CAF50;
+        }
+    </style>
+                <script language="JavaScript">
+                    var NowFrame = 1;
+                    var MaxFrame = 4;
+                    function show(d1) {
+                    if(Number(d1)){
+                    clearTimeout(theTimer);
+                    NowFrame=d1;
+                    }
+                    for(var i=1;i<(MaxFrame+1);i++){
+                    if(i==NowFrame)
+                    document.getElementById('div'+NowFrame).style.display ='';   //当前图片示
+                    else
+                    document.getElementById('div'+i).style.display ='none';    //隐藏其他图片层
+                    }
+                    { if(NowFrame == MaxFrame)   //设置下一个显示的图片
+                    NowFrame = 1;
+                    else
+                    NowFrame++;}
+                    theTimer=setTimeout('show()', 3000);   //设置定时器，显示下一张图片
+                    }
+    </script>
+    <body>
+	        <ul>
+            <li><a class="active" href="admin.html">航拍主页</a></li>
+            <li><a href="pho.html">航拍美图欣赏</a></li>
+            <li><a href="co.html">联系</a></li>
+            <li><a href="tema.html">重新登录</a></li>
+          	</ul>
+
+            <body onLoad="show();">
+            <div style="position:absolute;left:0px;top:60px;">
+            <img src="a1.jpg" style="display:none;" id="div1" border="0">
+            <img src="a2.jpg" style="display:none;" id="div2" border="0">
+            <img src="a3.jpg" style="display:none;" id="div3" border="0">
+            <img src="a4.jpg" style="display:none;" id="div4" border="0">
+            </div>
+            <div  style="position:absolute;left:0px;top:230px;"  align="center"><a href="javascript:show(1)">1</a> <a href="javascript:show(2)">2</a> <a href="javascript:show(3)">3</a> <a href="javascript:show(4)">4</a>
+            </div>
+	</body>
+</html>

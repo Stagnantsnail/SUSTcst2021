@@ -1,0 +1,11 @@
+[2023-08-30 17:22:57] [WARNING]: 恢复会话失败: exchange_emp failed: 15 , 尝试使用正常流程登录. 
+[2023-08-30 17:23:28] [WARNING]: 账号密码未配置, 将使用二维码登录. 
+[2023-08-30 17:23:28] [WARNING]: 将在 5秒 后继续. 
+[2023-08-30 17:24:24] [WARNING]: 账号密码未配置, 将使用二维码登录. 
+[2023-08-30 17:24:24] [WARNING]: 将在 5秒 后继续. 
+[2023-08-30 17:24:46] [WARNING]: Protocol -> device lock is disable. http api may fail. 
+[2023-08-30 17:24:53] [WARNING]: 警告: 心跳功能已关闭，若非预期，请检查配置文件。 
+[2023-08-30 17:25:40] [WARNING]: 上报 Event 数据 {"post_type":"message","message_type":"private","time":1693387538,"self_id":2753622819,"sub_type":"friend","font":0,"sender":{"age":0,"nickname":"罔两","sex":"unknown","user_id":1554764731},"message_id":-1019619604,"user_id":1554764731,"target_id":2753622819,"message":"可以帮我写一篇3000字的返家乡的个人实践报告吗？","raw_message":"可以帮我写一篇3000字的返家乡的个人实践报告吗？"}
+ 到 http://127.0.0.1:5555/ 失败: Post "http://127.0.0.1:5555/": dial tcp 127.0.0.1:5555: connectex: No connection could be made because the target machine actively refused it. 停止上报：已达重试上限 
+[2023-08-30 17:25:45] [WARNING]: 上报 Event 数据 {"post_type":"notice","notice_type":"client_status","time":1693387543,"self_id":2753622819,"online":false,"client":{"app_id":537173577,"device_kind":"Android","device_name":"2206122SC"}}
+ 到 http://127.0.0.1:5555/ 失败: Post "http://127.0.0.1:5555/": dial tcp 127.0.0.1:5555: connectex: No connection could be made because the target machine actively refused it. 停止上报：已达重试上限 

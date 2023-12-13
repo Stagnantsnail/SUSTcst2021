@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+     "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="cn.edu.usts.cs.mapper.ProductMapper">
+	<select id="findProductById" parameterType="Integer" 
+                                       resultType="Product">
+		SELECT * from tb_product where id IN(
+		   SELECT product_id FROM tb_ordersitem  WHERE orders_id = #{id}
+		)
+	</select>
+
+	<select id="findProductByOrderId" parameterType="Integer"
+			resultType="Product">
+		SELECT p.id, p.name, p.price
+		FROM tb_product p
+				   INNER JOIN
+						 tb_ordersitem o
+			   		ON
+				   p.id = o.product_id
+		WHERE o.orders_id = #{id}
+
+	</select>
+</mapper>
