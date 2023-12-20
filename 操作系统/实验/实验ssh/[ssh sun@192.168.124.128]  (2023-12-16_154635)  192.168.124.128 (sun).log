@@ -1,0 +1,897 @@
+=~=~=~=~=~=~=~=~=~=~=~= MobaXterm log 2023.12.16 15:46:35 =~=~=~=~=~=~=~=~=~=~=~=
+    
+                      MobaXterm Personal Edition v23.2                  
+                   (SSH client, X server and network tools)               
+                                                                          
+      SSH session to sun@192.168.124.128                                 
+        Direct SSH      :                                               
+        SSH compression :                                               
+        SSH-browser     :                                               
+        X11-forwarding  :    (remote display is forwarded through SSH)  
+                                                                          
+      For more info, ctrl+click on help or visit our website.            
+    
+
+Welcome to Ubuntu 20.04.3 LTS (GNU/Linux 5.15.0-86-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+159 updates can be applied immediately.
+To see these additional updates run: apt list --upgradable
+
+
+The list of available updates is more than a week old.
+To check for new updates run: sudo apt update
+Your Hardware Enablement Stack (HWE) is supported until April 2025.
+Last login: Thu Dec  7 09:56:53 2023 from 192.168.124.1
+sun@sun-virtual-machine:~$ cd exp
+sun@sun-virtual-machine:~/exp$ mkdir e3cd e3
+sun@sun-virtual-machine:~/exp/e3$ namono pipe.c
+[  ]  GNU nano 4.8                                     pipe.c                                             ^G ^O ^W ^K    ^J ^C    M-U ^X ^R ^\ ^U    ^T    ^_ M-E sd   GNU nano 4.8                                     pipe.c                                       [  ]^G ^O ^W ^K    ^J ^C    M-U   GNU nano 4.8                                     pipe.c                                       ^G ^O ^W ^K    ^J ^C    M-U ^X ^R ^\ ^U    ^T    ^_ M-E // P1sleep(1);// 2char buffer2[30];read(pipe_fd[0], buffer2, 30);printf("%s", buffer2);close(pipe_fd[0]); // }}return 0;}char buffer1[30];read(pipe_fd[0], buffer1, 30);printf("%s", buffer1);close(pipe_fd[1]); // // 1// 2waitpid(child2, NULL, 0);close(pipe_fd[1]); // exit(EXIT_SUCCESS);} else { // // write(pipe_fd[1], "Child 2 is sending a message!\n", 30);if (child2 == 0) { // 2close(pipe_fd[0]); // exit(EXIT_FAILURE);}// 2if ((child2 = fork()) == -1) {perror("Fork 2 failed");// 1waitpid(child1, NULL, 0);close(pipe_fd[1]); // exit(EXIT_SUCCESS);} else { // // write(pipe_fd[1], "Child 1 is sending a message!\n", 30);if (child1 == 0) {  // 1close(pipe_fd[0]); // exit(EXIT_FAILURE);}// 1if ((child1 = fork()) == -1) {perror("Fork 1 failed");exit(EXIT_FAILURE);}// if (pipe(pipe_fd) == -1) {perror("Pipe creation failed");int pipe_fd[2];pid_t child1, child2;#include <unistd.h>int main() {#include <stdio.h>#include <stdlib.h>// 1waitpid(child1, NULL, 0);// 2if ((child2 = fork()) == -1) {perror("Fork 2 failed");exit(EXIT_FAILURE);}if (child2 == 0) { // 2close(pipe_fd[0]); // // write(pipe_fd[1], "Child 2 is sending a message!\n", 30);close(pipe_fd[1]); // exit(EXIT_SUCCESS);} else { // // 2waitpid(child2, NULL, 0);close(pipe_fd[1]); // // 1char buffer1[30];read(pipe_fd[0], buffer1, 30);printf("%s", buffer1);// P1sleep(1);// 2char buffer2[30];read(pipe_fd[0], buffer2, 30);printf("%s", buffer2);close(pipe_fd[0]); // }}return 0;}                                                                                   Y  N     ^C ^G M-D DOS M-A M-B ^C          M-M Mac M-P ^T : pipe.c [ ... ]       72  ]sun@sun-virtual-machine:~/exp/e3$ nano pipe.ccd e3xp./producgcc produc.c -o produc -pthread -lrtpipepipe
+pipe.c: In function main:
+pipe.c:31:9: warning: implicit declaration of function waitpid [-Wimplicit-function-declaration]
+   31 |         waitpid(child1, NULL, 0);
+      |         ^~~~~~~
+sun@sun-virtual-machine:~/exp/e3$ ^C
+sun@sun-virtual-machine:~/exp/e3$ gcc pipe.c -o pipe -pthread -lrt
+sun@sun-virtual-machine:~/exp/e3$ peipe
+
+Command 'pipe' not found, did you mean:
+
+  command 'pip3' from deb python3-pip (20.0.2-5ubuntu1.9)
+  command 'ipe' from deb ipe (7.2.13-2build1)
+  command 'spipe' from deb spiped (1.6.0-5)
+  command 'wipe' from deb wipe (0.24-6)
+  command 'pip' from deb python3-pip (20.0.2-5ubuntu1.9)
+  command 'pipx' from deb pipx (0.12.3.1-2ubuntu1)
+  command 'vipe' from deb moreutils (0.63-1)
+  command 'zpipe' from deb opencaster (3.2.2+dfsg-1.1build2)
+  command 'dpipe' from deb vde2 (2.3.2+r586-2.2build1)
+  command 'cpipe' from deb cpipe (3.0.1-2)
+  command 'piper' from deb piper (0.4-1)
+
+Try: sudo apt install <deb name>
+
+sun@sun-virtual-machine:~/exp/e3$ ./pipe
+Child 1 is sending a message!
+Child 2 is sending a message!
+sun@sun-virtual-machine:~/exp/e3$ mnano buf.c
+[  ]  GNU nano 4.8                                     buf.c                                              ^G ^O ^W ^K    ^J ^C    M-U ^X ^R ^\ ^U    ^T    ^_ M-E perror("msgrcv");exit(EXIT_FAILURE);}printf("Received message: %s\n", message.mtext);// if (msgctl(msgid, IPC_RMID, NULL) == -1) {perror("msgctl");exit(EXIT_FAILURE);}return 0;}if (msgrcv(msgid, &message, sizeof(message.mtext), 1, 0) == -1) {sleep(1);// }// if (msgsnd(msgid, &message, sizeof(message.mtext), 0) == -1) {perror("msgsnd");exit(EXIT_FAILURE);sprintf(message.mtext, "Personal contact information...");// int main() {key_t key = ftok(".", 'a');int msgid = msgget(key, IPC_CREAT | 0666);if (msgid == -1) {perror("msgget");exit(EXIT_FAILURE);}struct msgbuf message;message.mtype = 1;long mtype;char mtext[1024];};#include <sys/msg.h>struct msgbuf {#include <stdlib.h>#include <sys/types.h>#include <sys/ipc.h>#include <stdio.h>                                                                                   Y  N     ^C ^G M-D DOS M-A M-B ^C          M-M Mac M-P ^T : buf.c [ ... ]       49  ]sun@sun-virtual-machine:~/exp/e3$ nano buf.c./pipepipegcc pipe.c -o pipe -pthread -lrtbufbuf
+buf.c: In function main:
+buf.c:32:5: warning: implicit declaration of function sleep [-Wimplicit-function-declaration]
+   32 |     sleep(1);
+      |     ^~~~~
+sun@sun-virtual-machine:~/exp/e3$ ^C
+sun@sun-virtual-machine:~/exp/e3$ gcc buf.c -o buf -pthread -lrt
+sun@sun-virtual-machine:~/exp/e3$ gcc buf.c -o buf -pthread -lrtnano buf.c.c.c.cs.ch.cf.c
+[  ]  GNU nano 4.8                                     shf.c                                              ^G ^O ^W ^K    ^J ^C    M-U ^X ^R ^\ ^U    ^T    ^_ M-E // printf("Received message: %s\n", shared_memory);// shmdt(shared_memory);// if (shmctl(shmid, IPC_RMID, NULL) == -1) {perror("shmctl");exit(EXIT_FAILURE);}return 0;}// sleep(1);// sprintf(shared_memory, "Personal contact information...");}char *shared_memory = (char *)shmat(shmid, NULL, 0);if (shmid == -1) {perror("shmget");exit(EXIT_FAILURE);key_t key = ftok(".", 'b');int shmid = shmget(key, 1024, IPC_CREAT | 0666);#include <string.h>int main() {#include <sys/types.h>#include <sys/ipc.h>#include <sys/shm.h>#include <stdio.h>#include <stdlib.h>                                                                                   Y  N     ^C ^G M-D DOS M-A M-B ^C          M-M Mac M-P ^T : shf.c [ ... ]       38  ]sun@sun-virtual-machine:~/exp/e3$ nano shf.cgcc buf.c -o buf -pthread -lrtshsh
+shf.c: In function main:
+shf.c:23:5: warning: implicit declaration of function sleep [-Wimplicit-function-declaration]
+   23 |     sleep(1);
+      |     ^~~~~
+sun@sun-virtual-machine:~/exp/e3$ gcc shf.c -o shf -pthread -lrt
+sun@sun-virtual-machine:~/exp/e3$ gcc shf.c -o shf -pthread -lrtnano shf.cgcc buf.c -o buf -pthread -lrtnano buf.c./pipebuf
+Received message: Personal contact information...
+sun@sun-virtual-machine:~/exp/e3$ ./shf
+Received message: Personal contact information...
+sun@sun-virtual-machine:~/exp/e3$ C^C
+sun@sun-virtual-machine:~/exp/e3$ ^C
+sun@sun-virtual-machine:~/exp/e3$ cd
+sun@sun-virtual-machine:~$ cd exp
+sun@sun-virtual-machine:~/exp$ mkdir e4
+sun@sun-virtual-machine:~/exp$ ecd e4
+sun@sun-virtual-machine:~/exp/e4$ namono tol.c
+[  ]  GNU nano 4.8                                     tol.c                                              ^G ^O ^W ^K    ^J ^C    M-U ^X ^R ^\ ^U    ^T    ^_ M-E }// printf("FIFO: %.2f\n", calculateHitRate(sizeof(access_sequence) / sizeof(access_sequenc>printf("LRU: %.2f\n", calculateHitRate(sizeof(access_sequence) / sizeof(access_sequence>printf("NUR: %.2f\n", calculateHitRate(sizeof(access_sequence) / sizeof(access_sequence>// free(fifo_memory.pages);free(lru_memory.pages);free(nur_memory.pages);return 0;}}page_faults_nur++;} else {updateReferenceInfo(&nur_memory, page_number);// NURif (!isInMemory(&nur_memory, page_number)) {replacePageNUR(&nur_memory, page_number);updateReferenceInfo(&lru_memory, page_number);}replacePageLRU(&lru_memory, page_number);page_faults_lru++;} else {// LRUif (!isInMemory(&lru_memory, page_number)) {insertPage(&fifo_memory, page_number);page_faults_fifo++;}// FIFOif (!isInMemory(&fifo_memory, page_number)) {for (int i = 0; i < sizeof(access_sequence) / sizeof(access_sequence[0]); ++i) {int page_number = access_sequence[i];int page_faults_fifo = 0;int page_faults_lru = 0;int page_faults_nur = 0;Memory nur_memory = initMemory(virtual_memory_size);// // Memory fifo_memory = initMemory(virtual_memory_size);Memory lru_memory = initMemory(virtual_memory_size);int virtual_memory_size = 5;int access_sequence[] = {1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5};int main() {// float calculateHitRate(int total_accesses, int page_faults) {return 1.0 - ((float)page_faults / total_accesses);}}// // mem->pages[0].page_number = page_number;mem->pages[0].referenced = 0;return;}}if (mem->pages[i].referenced == 0) {mem->pages[i].page_number = page_number;mem->pages[i].referenced = 0;// NURvoid replacePageNUR(Memory *mem, int page_number) {for (int i = 0; i < mem->size; ++i) {mem->pages[least_recently_used_index].referenced = 0;}}}mem->pages[least_recently_used_index].page_number = page_number;for (int i = 1; i < mem->size; ++i) {if (mem->pages[i].referenced < mem->pages[least_recently_used_index].referenced) {least_recently_used_index = i;// LRUvoid replacePageLRU(Memory *mem, int page_number) {int least_recently_used_index = 0;}}mem->pages[i].referenced = 1;  // break;}void updateReferenceInfo(Memory *mem, int page_number) {for (int i = 0; i < mem->size; ++i) {if (mem->pages[i].page_number == page_number) {}// NUR// mem->pages[mem->capacity - 1].page_number = page_number;}for (int i = 0; i < mem->capacity - 1; ++i) {mem->pages[i] = mem->pages[i + 1];}mem->size++;} else {// // FIFOif (mem->size < mem->capacity) {mem->pages[mem->size].page_number = page_number;// void insertPage(Memory *mem, int page_number) {}return 0;  // }if (mem->pages[i].page_number == page_number) {return 1;  // }// int isInMemory(Memory *mem, int page_number) {for (int i = 0; i < mem->size; ++i) {return mem;}mem.pages[i].referenced = 0;}// for (int i = 0; i < capacity; ++i) {mem.pages[i].page_number = -1;mem.size = 0;mem.pages = (Page *)malloc(capacity * sizeof(Page));Memory initMemory(int capacity) {Memory mem;mem.capacity = capacity;} Memory;// int capacity;int size;Page *pages;// typedef struct {int page_number;int referenced;  // NUR} Page;// typedef struct {#include <stdio.h>#include <stdlib.h>                                                                                   Y  N     ^C ^G M-D DOS M-A M-B ^C          M-M Mac M-P ^T : tol.c [ ... ]      [  152  ]sun@sun-virtual-machine:~/exp/e4$ nano tol.ccd e4mkdircd exp./shfbufgcc shf.c -o shf -pthread -lrtnano shf.cgcc shf.c -o shf -pthread -lrttoltol
+sun@sun-virtual-machine:~/exp/e4$ ./tol
+FIFO: 0.58
+LRU: 0.00
+NUR: 0.00
+sun@sun-virtual-machine:~/exp/e4$ ./tol
+FIFO: 0.58
+LRU: 0.00
+NUR: 0.00
+sun@sun-virtual-machine:~/exp/e4$ ^C
+sun@sun-virtual-machine:~/exp/e4$ ./tolgcc tol.c -o tol -pthread -lrt
+sun@sun-virtual-machine:~/exp/e4$ gcc tol.c -o tol -pthread -lrt./tol
+FIFO: 0.58
+LRU: 0.00
+NUR: 0.00
+sun@sun-virtual-machine:~/exp/e4$ ^C
+sun@sun-virtual-machine:~/exp/e4$ ./tolgcc tol.c -o tol -pthread -lrt
+sun@sun-virtual-machine:~/exp/e4$ gcc tol.c -o tol -pthread -lrt./tol
+FIFO: 0.58
+LRU: 0.00
+NUR: 0.00
+sun@sun-virtual-machine:~/exp/e4$ ./tolgcc tol.c -o tol -pthread -lrt
+sun@sun-virtual-machine:~/exp/e4$ gcc tol.c -o tol -pthread -lrt./tol
+FIFO: 0.58
+LRU: 0.00
+NUR: 0.00
+sun@sun-virtual-machine:~/exp/e4$ #include <stdio.h>
+sun@sun-virtual-machine:~/exp/e4$ #include <stdlib.h>
+sun@sun-virtual-machine:~/exp/e4$ 
+sun@sun-virtual-machine:~/exp/e4$ // 
+    mem->pages[least_recently_used_index].page_number = page_number;
+    mem->pages[least_recently_used_index].referenced = 1;  // 
+}
+
+// NUR
+void replacePageNUR(Memory *mem, int page_number) {
+    for (int i = 0; i < mem->size; ++i) {
+        if (mem->pages[i].referenced == 0) {
+            mem->pages[i].page_number = page_number;
+            mem->pages[i].referenced = 1;  // 
+            return;
+        }
+    }
+    // 
+    mem->pages[0].page_number = page_number;
+    mem->pages[0].referenced = 1;  // 
+}
+
+// 
+float calculateHitRate(int total_accesses, int page_faults) {
+    return 1.0 - ((float)page_faults / total_accesses);
+}
+
+int main() {
+    // 
+    int virtual_memory_size = 5;
+    int access_sequence[] = {1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5};
+
+    // 
+    Memory fifo_memory = initMemory(virtual_memory_size);
+    Memory lru_memory = initMemory(virtual_memory_size);
+    Memory nur_memory = initMemory(virtual_memory_size);
+
+    // 
+    int page_faults_fifo = 0;
+    int page_faults_lru = 0;
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$ typedef struct {
+    int page_faults_nur = 0;
+
+    for (int i = 0; i < sizeof(access_sequence) / sizeof(access_sequence[0]); ++i) {
+        int page_number = access_sequence[i];
+
+        // FIFO
+        if (!isInMemory(&fifo_memory, page_number)) {
+            insertPage(&fifo_memory, page_number);
+            page_faults_fifo++;
+        }
+
+        // LRU
+        if (!isInMemory(&lru_memory, page_number)) {
+            replacePageLRU(&lru_memory, page_number);
+            page_faults_lru++;
+        } else {
+            updateReferenceInfo(&lru_memory, page_number);
+        }
+
+        // NUR
+        if (!isInMemory(&nur_memory, page_number)) {
+            replacePageNUR(&nur_memory, page_number);
+            page_faults_nur++;
+        } else {
+     typedef
+sun@sun-virtual-machine:~/exp/e4$     int page_number;
+
+Command 'int' not found, but there are 16 similar ones.
+
+sun@sun-virtual-machine:~/exp/e4$     int referenced;  // NUR
+
+Command 'int' not found, but there are 16 similar ones.
+
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$ } Page;
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$ 
+sun@sun-virtual-machine:~/exp/e4$ // 
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$ typedef struct {
+typedef
+sun@sun-virtual-machine:~/exp/e4$     int capacity;
+
+Command 'int' not found, but there are 16 similar ones.
+
+sun@sun-virtual-machine:~/exp/e4$     int size;
+
+Command 'int' not found, but there are 16 similar ones.
+
+sun@sun-virtual-machine:~/exp/e4$     Page *pages;
+
+Command 'Page' not found, did you mean:
+
+  command 'sage' from deb sagemath-common (9.0-1ubuntu4)
+  command 'page' from deb tcllib (1.20+dfsg-1)
+  command 'Paje' from deb paje.app (1.98-1build7)
+  command 'Pager' from deb afterstep (2.2.12-13)
+
+Try: sudo apt install <deb name>
+
+sun@sun-virtual-machine:~/exp/e4$ } Memory;
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$ 
+sun@sun-virtual-machine:~/exp/e4$ // 
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$ Memory initMemory(int capacity) {
+-bash: (
+sun@sun-virtual-machine:~/exp/e4$     Memory mem;
+Memory
+sun@sun-virtual-machine:~/exp/e4$     mem.capacity = capacity;
+mem.capacity
+sun@sun-virtual-machine:~/exp/e4$     mem.size = 0;
+mem.size
+sun@sun-virtual-machine:~/exp/e4$     mem.pages = (Page *)malloc(capacity * sizeof(Page));
+-bash: (
+sun@sun-virtual-machine:~/exp/e4$ 
+sun@sun-virtual-machine:~/exp/e4$     // 
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$     for (int i = 0; i < capacity; ++i) {
+-bash: (
+sun@sun-virtual-machine:~/exp/e4$         mem.pages[i].page_number = -1;
+mem.pages[i].page_number
+sun@sun-virtual-machine:~/exp/e4$         mem.pages[i].referenced = 0;
+mem.pages[i].referenced
+sun@sun-virtual-machine:~/exp/e4$     }
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$ 
+sun@sun-virtual-machine:~/exp/e4$     return mem;
+-bash: return: mem
+-bash: return: (`return')
+sun@sun-virtual-machine:~/exp/e4$ }
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$ 
+sun@sun-virtual-machine:~/exp/e4$ // 
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$ int isInMemory(Memory *mem, int page_number) {
+-bash: (
+sun@sun-virtual-machine:~/exp/e4$     for (int i = 0; i < mem->size; ++i) {
+-bash: (
+sun@sun-virtual-machine:~/exp/e4$         if (mem->pages[i].page_number == page_number) {
+-bash: {
+sun@sun-virtual-machine:~/exp/e4$             // 
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$             mem->pages[i].referenced = 1;
+
+Command 'mem-' not found, did you mean:
+
+  command 'meme' from snap meme (1.0)
+
+See 'snap info <snapname>' for additional versions.
+
+sun@sun-virtual-machine:~/exp/e4$             return 1;  // 
+-bash: return: (`return')
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$         }
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$     }
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$     return 0;  // 
+-bash: return: (`return')
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$ }
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$ 
+sun@sun-virtual-machine:~/exp/e4$ // 
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$ void insertPage(Memory *mem, int page_number) {
+-bash: (
+sun@sun-virtual-machine:~/exp/e4$     // FIFO
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$     if (mem->size < mem->capacity) {
+-bash: {
+sun@sun-virtual-machine:~/exp/e4$         mem->pages[mem->size].page_number = page_number;
+
+Command 'mem-' not found, did you mean:
+
+  command 'meme' from snap meme (1.0)
+
+See 'snap info <snapname>' for additional versions.
+
+sun@sun-virtual-machine:~/exp/e4$         mem->pages[mem->size].referenced = 1;  // 
+
+Command 'mem-' not found, did you mean:
+
+  command 'meme' from snap meme (1.0)
+
+See 'snap info <snapname>' for additional versions.
+
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$         mem->size++;
+
+Command 'mem-' not found, did you mean:
+
+  command 'meme' from snap meme (1.0)
+
+See 'snap info <snapname>' for additional versions.
+
+sun@sun-virtual-machine:~/exp/e4$     } else {
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$         // 
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$         for (int i = 0; i < mem->capacity - 1; ++i) {
+-bash: (
+sun@sun-virtual-machine:~/exp/e4$             mem->pages[i] = mem->pages[i + 1];
+
+Command 'mem-' not found, did you mean:
+
+  command 'meme' from snap meme (1.0)
+
+See 'snap info <snapname>' for additional versions.
+
+sun@sun-virtual-machine:~/exp/e4$         }
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$         // 
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$         mem->pages[mem->capacity - 1].page_number = page_number;
+
+Command 'mem-' not found, did you mean:
+
+  command 'meme' from snap meme (1.0)
+
+See 'snap info <snapname>' for additional versions.
+
+sun@sun-virtual-machine:~/exp/e4$         mem->pages[mem->capacity - 1].referenced = 1;  //  
+
+Command 'mem-' not found, did you mean:
+
+  command 'meme' from snap meme (1.0)
+
+See 'snap info <snapname>' for additional versions.
+
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$     }
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$ }
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$ 
+sun@sun-virtual-machine:~/exp/e4$ // NUR
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$ void updateReferenceInfo(Memory *mem, int page_number) {
+-bash: (
+sun@sun-virtual-machine:~/exp/e4$     for (int i = 0; i < mem->size; ++i) {
+-bash: (
+sun@sun-virtual-machine:~/exp/e4$         if (mem->pages[i].page_number == page_number) {
+-bash: {
+sun@sun-virtual-machine:~/exp/e4$             mem->pages[i].referenced = 1;  // 
+
+Command 'mem-' not found, did you mean:
+
+  command 'meme' from snap meme (1.0)
+
+See 'snap info <snapname>' for additional versions.
+
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$             break;
+-bash: break:  `for' `while' `until' 
+sun@sun-virtual-machine:~/exp/e4$         }
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$     }
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$ }
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$ 
+sun@sun-virtual-machine:~/exp/e4$ // LRU
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$ void replacePageLRU(Memory *mem, int page_number) {
+-bash: (
+sun@sun-virtual-machine:~/exp/e4$     int least_recently_used_index = 0;
+
+Command 'int' not found, but there are 16 similar ones.
+
+sun@sun-virtual-machine:~/exp/e4$     for (int i = 1; i < mem->size; ++i) {
+-bash: (
+sun@sun-virtual-machine:~/exp/e4$         if (mem->pages[i].referenced < mem->pages[least_recently_used_index].referenced) {
+-bash: {
+sun@sun-virtual-machine:~/exp/e4$             least_recently_used_index = i;
+least_recently_used_index
+sun@sun-virtual-machine:~/exp/e4$         }
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$     }
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$     mem->pages[least_recently_used_index].page_number = page_number; ;
+
+Command 'mem-' not found, did you mean:
+
+  command 'meme' from snap meme (1.0)
+
+See 'snap info <snapname>' for additional versions.
+
+sun@sun-virtual-machine:~/exp/e4$     mem->pages[least_recently_used_index].referenced = 1;  // 
+
+Command 'mem-' not found, did you mean:
+
+  command 'meme' from snap meme (1.0)
+
+See 'snap info <snapname>' for additional versions.
+
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$ }
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$ 
+sun@sun-virtual-machine:~/exp/e4$ // NUR
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$ void replacePageNUR(Memory *mem, int page_number) {
+-bash: (
+sun@sun-virtual-machine:~/exp/e4$     for (int i = 0; i < mem->size; ++i) {
+-bash: (
+sun@sun-virtual-machine:~/exp/e4$         if (mem->pages[i].referenced == 0) {
+-bash: {
+sun@sun-virtual-machine:~/exp/e4$             mem->pages[i].page_number = page_number;
+
+Command 'mem-' not found, did you mean:
+
+  command 'meme' from snap meme (1.0)
+
+See 'snap info <snapname>' for additional versions.
+
+sun@sun-virtual-machine:~/exp/e4$             mem->pages[i].referenced = 1;  // 
+
+Command 'mem-' not found, did you mean:
+
+  command 'meme' from snap meme (1.0)
+
+See 'snap info <snapname>' for additional versions.
+
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$             return;
+-bash: return: (`return')
+sun@sun-virtual-machine:~/exp/e4$         }
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$     }
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$     // 
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$     mem->pages[0].page_number = page_number;
+
+Command 'mem-' not found, did you mean:
+
+  command 'meme' from snap meme (1.0)
+
+See 'snap info <snapname>' for additional versions.
+
+sun@sun-virtual-machine:~/exp/e4$     mem->pages[0].referenced = 1;  // 
+
+Command 'mem-' not found, did you mean:
+
+  command 'meme' from snap meme (1.0)
+
+See 'snap info <snapname>' for additional versions.
+
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$ }
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$ 
+sun@sun-virtual-machine:~/exp/e4$ // 
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$ float calculateHitRate(int total_accesses, int page_faults) {
+-bash: (
+sun@sun-virtual-machine:~/exp/e4$     return 1.0 - ((float)page_faults / total_accesses);
+-bash: (
+sun@sun-virtual-machine:~/exp/e4$ }
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$ 
+sun@sun-virtual-machine:~/exp/e4$ int main() {
+-bash: (
+sun@sun-virtual-machine:~/exp/e4$     // 
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$     int virtual_memory_size = 5;
+
+Command 'int' not found, but there are 16 similar ones.
+
+sun@sun-virtual-machine:~/exp/e4$     int access_sequence[] = {1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5};
+
+Command 'int' not found, but there are 16 similar ones.
+
+sun@sun-virtual-machine:~/exp/e4$ 
+sun@sun-virtual-machine:~/exp/e4$     // 
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$     Memory fifo_memory = initMemory(virtual_memory_size);
+-bash: (
+sun@sun-virtual-machine:~/exp/e4$     Memory lru_memory = initMemory(virtual_memory_size);
+-bash: (
+sun@sun-virtual-machine:~/exp/e4$     Memory nur_memory = initMemory(virtual_memory_size);
+-bash: (
+sun@sun-virtual-machine:~/exp/e4$ 
+sun@sun-virtual-machine:~/exp/e4$     // 
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$     int page_faults_fifo = 0;
+
+Command 'int' not found, but there are 16 similar ones.
+
+sun@sun-virtual-machine:~/exp/e4$     int page_faults_lru = 0;
+
+Command 'int' not found, but there are 16 similar ones.
+
+sun@sun-virtual-machine:~/exp/e4$     int page_faults_nur = 0;
+
+Command 'int' not found, but there are 16 similar ones.
+
+sun@sun-virtual-machine:~/exp/e4$ 
+sun@sun-virtual-machine:~/exp/e4$     for (int i = 0; i < sizeof(access_sequence) / sizeof(access_sequence[0]); ++i) {
+-bash: (
+sun@sun-virtual-machine:~/exp/e4$         int page_number = access_sequence[i];
+
+Command 'int' not found, but there are 16 similar ones.
+
+sun@sun-virtual-machine:~/exp/e4$ 
+sun@sun-virtual-machine:~/exp/e4$         // FIFO
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$         if (!isInMemory(&fifo_memory, page_number)) {
+-bash: !isInMemory: event not found
+sun@sun-virtual-machine:~/exp/e4$             insertPage(&fifo_memory, page_number);
+-bash: &
+sun@sun-virtual-machine:~/exp/e4$             page_faults_fifo++;
+page_faults_fifo++
+sun@sun-virtual-machine:~/exp/e4$         }
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$ 
+sun@sun-virtual-machine:~/exp/e4$         // LRU
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$         if (!isInMemory(&lru_memory, page_number)) {
+-bash: !isInMemory: event not found
+sun@sun-virtual-machine:~/exp/e4$             replacePageLRU(&lru_memory, page_number);
+-bash: &
+sun@sun-virtual-machine:~/exp/e4$             page_faults_lru++;
+page_faults_lru++
+sun@sun-virtual-machine:~/exp/e4$         } else {
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$             updateReferenceInfo(&lru_memory, page_number);
+-bash: &
+sun@sun-virtual-machine:~/exp/e4$         }
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$ 
+sun@sun-virtual-machine:~/exp/e4$         // NUR
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$         if (!isInMemory(&nur_memory, page_number)) {
+-bash: !isInMemory: event not found
+sun@sun-virtual-machine:~/exp/e4$             replacePageNUR(&nur_memory, page_number);
+-bash: &
+sun@sun-virtual-machine:~/exp/e4$             page_faults_nur++;
+page_faults_nur++
+sun@sun-virtual-machine:~/exp/e4$         } else {
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$             updateReferenceInfo(&nur_memory, page_number);
+-bash: &
+sun@sun-virtual-machine:~/exp/e4$         }
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$     }
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$ 
+sun@sun-virtual-machine:~/exp/e4$     // 
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$     printf("FIFO: %.2f\n", calculateHitRate(sizeof(access_sequence) / sizeof(access_sequence[0]), page_faults_fifo));
+-bash: "FIFO: %.2f\n",
+sun@sun-virtual-machine:~/exp/e4$     printf("LRU: %.2f\n", calculateHitRate(sizeof(access_sequence) / sizeof(access_sequence[0]), page_faults_lru));
+-bash: "LRU: %.2f\n",
+sun@sun-virtual-machine:~/exp/e4$     printf("NUR: %.2f\n", calculateHitRate(sizeof(access_sequence) / sizeof(access_sequence[0]), page_faults_nur));
+-bash: "NUR: %.2f\n",
+sun@sun-virtual-machine:~/exp/e4$ 
+sun@sun-virtual-machine:~/exp/e4$     // 
+-bash: //
+sun@sun-virtual-machine:~/exp/e4$     free(fifo_memory.pages);
+-bash: fifo_memory.pages
+sun@sun-virtual-machine:~/exp/e4$     free(lru_memory.pages);
+-bash: lru_memory.pages
+sun@sun-virtual-machine:~/exp/e4$     free(nur_memory.pages);
+-bash: nur_memory.pages
+sun@sun-virtual-machine:~/exp/e4$ 
+sun@sun-virtual-machine:~/exp/e4$     return 0;
+-bash: return: (`return')
+sun@sun-virtual-machine:~/exp/e4$ }
+-bash: }
+sun@sun-virtual-machine:~/exp/e4$ cd
+sun@sun-virtual-machine:~$ middirdik cd exop
+sun@sun-virtual-machine:~/exp$ midrkekikdikrdik e45
+mrdik
+sun@sun-virtual-machine:~/exp$ mrdik e5cd exp}int main() {}float calculateHitRate(int total_accesses, int page_faults) {// }void replacePageNUR(Memory *mem, int page_number) {// NUR}void replacePageLRU(Memory *mem, int page_number) {// LRU}void updateReferenceInfo(Memory *mem, int page_number) {// NUR}void insertPage(Memory *mem, int page_number) {// }int isInMemory(Memory *mem, int page_number) {// }Memory initMemory(int capacity) {// } Memory;typedef struct {// } Page;typedef struct {// #include <stdlib.h>io.h>./tolgcc tol.c -o tol -pthread -lrt./tolgcc tol.c -o tol -pthread -lrt./tolgcc tol.c -o tol -pthread -lrt./tolgcc tol.c -o tol -pthread -lrtnano tol.ccd e4mkdircd exp./shfbufgcc shf.c -o shf -pthread -lrtnano shf.cgcc buf.c -o buf -pthread -lrtnano buf.c./pipepipegcc pipe.c -o pipe -pthread -lrtnano pipe.ccd e3xp./producgcc produc.c -o produc -pthread -lrt./producgcc produc.c -o produc -pthread -lrt./producgcc produc.c -o producnano produc.cgcc produc.c -o producnano produc.c./proexpproexpgcc proexp.c -o proexpnano proexp.ccd e2mkdircd exp./minishelltouch file1./minishellminishellgcc minishell.c -o minishellnano minishell.cvimmkdircd e1mkdircd expmkdircdtouch file2sudo suduwhokill 2278ps auxkill 2720ps auxkill 2704ps aux-ashutdown -ckudo suhutdown -kifconfigvim test.csudo apt install vimvim test.ctouchcatmakecat makefilelltouch makefilesudo suxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorcat testgcc
+
+
+
+.cmakefilemakesudo apt install makegdb a.outcc -g testgcc.c -osudo suwhokill -lps aux | grep vimsudo sumv linux-6.5.5.tar.xz /bootsudo su./testgccsudo gcc -o testgcc testgcc.cvisudo gcc -o testgccvim testgcc.ctouchsudo apt install gccupdateservice ssh restartvi /etc/ssh/sshd_configpasswd root/home$ wget http://releases.linaro.org/components/toolchain/binaries/7.3-2018.05/aarch64-linux-gnu/gcc-linaro-7.3.1-2018.05-x86_64_aarch64-linux-gnu.tar.xzsudo su
+rootrootexitrootmkdir -p $TEGRA_KERNEL_OUTcd kernel/kernel-4.9/export LOCALVERSION=-tegraCROSS_COMPILE=/home/gcc-linaro-7.3.1-2018.05-x86_64_aarch64-linux-gnu/bin/aarch64-linux-gnu-sun@sun-virtual-machine:~/exp$ TEGRA_KERNEL_OUT=/home/kernel_out
+E:  http://mirrors.tuna.tsinghua.edu.cn/ubuntu/pool/main/g/glibc/libc6-dev_2.31-0ubuntu9.9_amd64.deb  404  Not Found [IP: 101.6.15.130 80]security.ubuntu.com/ubuntu/pool/main/l/linux/linux-libc-dev_5.4.0-162.17mirrors.tuna.tsinghua.edu.cn/ubuntu/pool/main/g/glibc/libc-dev-bin_2.31-0ubuntu9.6-dbg
+:4 http://security.ubuntu.com/ubuntu focal-updates/main amd64 linux-libc-dev amd64 5.4.0-162.179sun@sun-virtual-machine:~/exp$ 5 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 libc6-dev amd64 2.31-0ubuntu9.9:4
+nux-libc-dev amd64 5.4.0-162.179:3
+bc-dev-bin amd64 2.31-0ubuntu9.92
+61
+-dbgsudo apt install --fix-missing build-essential bc
+E:  apt-get update  --fix-missing sun@sun-virtual-machine:~/exp$  http://mirrors.tuna.tsinghua.edu.cn/ubuntu/pool/main/g/glibc/libc6-dev_2.31-0ubuntu9.9_amd64.deb  404  Not Found [IP: 101.6.15.130 80]security.ubuntu.com/ubuntu/pool/main/l/linux/linux-libc-dev_5.4.0-162.17mirrors.tuna.tsinghua.edu.cn/ubuntu/pool/main/g/glibc/libc-dev-bin_2.31-0ubuntu9.6-dbgsudo apt install build-essential bc
+tar -xjf kernel_src.tbz2cd Linux_for_Tegra/source/public/tar -xjf public_sources.tbz2wget https://developer.download.nvidia.cn/embedded/L4T/r32_Release_v7.1/Sources/T210/public_sources.tbz2tar -xvf gcc-linaro-7.3.1-2018.05-x86_64_aarch64-linux-gnu.tar.xz
+/home$ tar -xvf gcc-linaro-7.3.1-2018.05-x86_64_aarch64-linux-gnu.tar.xzsun@sun-virtual-machine:~/exp$ ping baidu.com
+wget http://releases.linaro.org/components/toolchain/binaries/7.3-2018.05/aarch64-linux-gnu/gcc-linaro-7.3.1-2018.05-x86_64_aarch64-linux-gnu.tar.xz/home$ wget http://releases.linaro.org/components/toolchain/binaries/7.3-2018.05/aarch64-linux-gnu/gcc-linaro-7.3.1-2018.05-x86_64_aarch64-linux-gnu.tar.xzping baidu.com
+ifconfig/home$ wget http://releases.linaro.org/components/toolchain/binaries/7.3-2018.05/aarch64-linux-gnu/gcc-linaro-7.3.1-2018.05-x86_64_aarch64-linux-gnu.tar.xzhttps://blog.csdn.net/weixin_44244400/article/details/124731203sun@sun-virtual-machine:~/exp$ CSDNCC 4.0 BY-SA 
+/home$ wget http://releases.linaro.org/components/toolchain/binaries/7.3-2018.05/aarch64-linux-gnu/gcc-linaro-7.3.1-2018.05-x86_64_aarch64-linux-gnu.tar.xzsudo -i
+rootmount -t auto /dev/sdb1 /mnt/mydisklssudo tail -f /var/log/apache2/access.logvi sum2.shsudo service apache2 status192.168.124.128sudo service apache2 reloadnano /var/www/html/index.htmlapt-get install apache2bash sunsum.shvim1.shbash sum.shvilsvi sum.shgrep '^sun123:' /etc/group | cut -d: -f4sudo gpasswd -d sunhang sun123grep '^sun123:' /etc/group | cut -d: -f4sudo usermod -aG sun123 sunhangaddgroup sun123user sunhangdelgroup sun123adddeluser sunhangaddlsifconfigsudo vi /etc/netplan/01-network-manager-all.yamlsudo vi /etc/netplan/01-network-manager-all.yamlsun@sun-virtual-machine:~/exp$ ifconfig
+sudo vi /etc/netplan/01-network-manager-all.yamlPermitRootLogin yessesudo vi /etc/ssh/ssh_config/etc/ssh/ssh_confignetplan applygedit /etc/netplan/01-network-manager-all.yamlnetplan applygedit /etc/netplan/01-network-manager-all.yamlnetplan applygedit /etc/netplan/01-network-manager-all.yamlnetplan applygedit /etc/netplan/01-network-manager-all.yamlnetplan applydisable-gvfs-metadata.--disable-gvfs-metadata.sudo gedit /etc/netplan/01-network-manager-all.yamlapt-get install ubuntu-desktop remove gvfsapt-getinstallsogoupinyin -getinstallsogoupinyinql`sudo apt-get install gvfs gvfs-client`udo gedit /etc/netplan/01-network-manager-all.yamlnetplan applygedit /etc/netplan/01-network-manager-all.yamlnetplan applywqsun123do vi /etc/netplan/01-network-manager-all.yamlifconfigsudo vi /etc/netplan/01-network-manager-all.yamlroute -nifconfigsudo ufw disablestatusps -e |grep sshifconfigsudo apt install net-tools-getrm -r -f /var/lib/dpkg/lockapt-get install net-toolsrm -r -f /var/lib/dpkg/lock-frontendlssudo apt-get install net-toolsupdate install net-toolsifconfigsudo apt-get updateifconfigsudo apt install openssh-serverps aux | grep -i aptsudo apt install openssh-serverrm /var/lib/dpkg/lock-frontendapt install openssh-serverifconfigcd ~/tmp/mozilla_sun0tmptmpsudo dpkg -i linuxqq_3.1.2-13107_amd64.debr linuxqqrpm -eadminshutdown /s /f /t 0udo rm -rf ~/.config/tencent-qq/1554764731rm -r ~/.config/tencent-qq/1554764731/sudo rm -rf~/.config/tencent-qq/1554764731/rm -rf~/.config/tencent-qq/1554764731sudo install -y /path/to/linuxqq_2.0.0-b2-1089_amd64.debdpkg --helpsudo dpkg install -y /path/to/linuxqq_2.0.0-b2-1089_amd64.debapt install -y /tmp/mozilla_sun0/linuxqq_2.0.0-b2-1089_amd64.debpath/to/linuxqq_2.0.0-b2-1089_amd64.deb./linuxqq_2.0.0-b2-1089_x86_64.shdebamd64.debrpm -ivhsudo ./linuxqq_1.0.1-b1-100_x86_64.debshuname -asudo apt install libgtk2.0-0 # Ubuntuaname -alscpumore/proc/cpuinfolsmkdir e5
+sun@sun-virtual-machine:~/exp$ cd e45
+sun@sun-virtual-machine:~/exp/e5$ sudo maekke
+[sudo] sun  
+make: ***  makefile 
+sun@sun-virtual-machine:~/exp/e5$ cd
+sun@sun-virtual-machine:~$ make
+make: test.out
+sun@sun-virtual-machine:~$ sudo make
+make: test.out
+sun@sun-virtual-machine:~$ sun@sun-virtual-machine:~$ sun@sun-virtual-machine:~$ cd exp
+sun@sun-virtual-machine:~/exp$  cd e 5
+sun@sun-virtual-machine:~/exp/e5$ 
+sun@sun-virtual-machine:~/exp/e5$ sudo insmod char.ko
+insmod: ERROR: could not load module char.ko: No such file or directory
+sun@sun-virtual-machine:~/exp/e5$ cd
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ sudo insmod char.ko
+insmod: ERROR: could not load module char.ko: No such file or directory
+sun@sun-virtual-machine:~$ sudo insmod char.kocdsudo insmod char.kosudo insmod char.kocdsudo insmod char.kocd e5xpsudo make
+make: test.out
+sun@sun-virtual-machine:~$ sudo makesudo makeinsmod char.ko
+insmod: ERROR: could not load module char.ko: No such file or directory
+sun@sun-virtual-machine:~$ cd exxp/c5
+-bash: cd: exp/c5: 
+sun@sun-virtual-machine:~$ cd exp/c5c5\c5
+-bash: cd: expc5: 
+sun@sun-virtual-machine:~$ cd exp\c5
+sun@sun-virtual-machine:~/exp$ cd e5
+sun@sun-virtual-machine:~/exp/e5$ cd e5xp\c5/c5sudo insmod char.komake
+make: ***  makefile 
+sun@sun-virtual-machine:~/exp/e5$ ^C
+sun@sun-virtual-machine:~/exp/e5$ yum -y install make
+
+Command 'yum' not found, did you mean:
+
+  command 'gum' from snap gum (0.12.0)
+  command 'sum' from deb coreutils (8.30-3ubuntu2)
+  command 'uum' from deb freewnn-jserver (1.1.1~a021+cvs20130302-7build1)
+  command 'zum' from deb perforate (1.2-5.1)
+  command 'num' from deb quickcal (2.4-1)
+
+See 'snap info <snapname>' for additional versions.
+
+sun@sun-virtual-machine:~/exp/e5$ ^C
+sun@sun-virtual-machine:~/exp/e5$ vim Makefile
+"Makefile" []  ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     ~                                                                                                     0,0-1i --  --0,1ifneq ($(KERNELRELEASE),)
+# call from kernel build systemobj-m   := char.o
+else        KERNELDIR ?= /lib/modules/$(shell uname -r)/build
+        PWD       := $(shell pwd) modules:        $(MAKE) -C $(KERNELDIR) M=$(PWD) modules
+ endif clean:        rm -rf *.o *~ core .depend .*.cmd *.ko *.mod.c .tmp_versions14,62-69^[  14,61-68     ::wq"Makefile" [] 14L, 290C 
+sun@sun-virtual-machine:~/exp/e5$ makesudo amake
+make -C /lib/modules/5.15.0-86-generic/build M=/home/sun/exp/e5 modules
+make[1]: /usr/src/linux-headers-5.15.0-86-generic
+make[2]: *** /home/sun/exp/e5/char.o/home/sun/exp/e5/char.mod  
+make[1]: *** [Makefile:1909/home/sun/exp/e5]  2
+make[1]: /usr/src/linux-headers-5.15.0-86-generic
+make: *** [Makefile:9modules]  2
+sun@sun-virtual-machine:~/exp/e5$ nano #include <linux/module.h>
+#include <linux/slab.h>
+#include <linux/uaccess.h>
+#include <linux/ioctl.h> 
+#include <linux/device.h>
+ 
+#define MAX_SIZE    0x1024
+#define MEM_CLEAR         0x1
+ 
+static struct class *class;
+static struct device *dev;
+static int lock = 0;
+ 
+struct chardev_dev           //
+{
+    struct cdev cdev;
+    unsigned char mem[MAX_SIZE];
+};
+ 
+struct chardev_dev *devp;    
+dev_t devno;                      //
+ 
+ 
+static int chardev_open(struct inode *inode, struct file *filp)   //open
+{
+    filp->private_data = devp;
+    return 0;
+}
+ 
+ 
+static int chardev_release(struct inode *inode, struct file *filp)  //release
+{
+    return 0;
+}
+ 
+ 
+static long chardev_ioctl(struct file *filp, unsigned int cmd, unsigned long arg)   //ioctl
+{
+    struct chardev_dev *dev = filp->private_data;
+    
+    switch (cmd)
+    {
+    case MEM_CLEAR:
+        memset(dev->mem, 0, MAX_SIZE);
+        printk(KERN_INFO "chardev is set to zero\n");
+        break;
+    
+    default:
+        return -EINVAL;
+    }
+    
+    return 0;
+}
+ 
+static ssize_t chardev_read(struct file *filp, char __user *buf, size_t size, loff_t *ppos)    //read
+{
+ 
+    if(lock = 1){
+    
+    lock = 0;
+    }
+ 
+    unsigned long p = *ppos;
+    unsigned int count = size;
+    int ret = 0;
+    struct chardev_dev *dev = filp->private_data;
+    
+    if (p >= MAX_SIZE)
+        return -EINVAL;
+    
+    if (count > MAX_SIZE - p)
+        count = MAX_SIZE - p;
+        
+    if (copy_to_user(buf, dev->mem + p, count))                             //
+        ret = -EINVAL;
+    else
+    {
+        *ppos += count;
+        ret = count;
+        printk(KERN_INFO "read %u byte(s) from %lu\n", count, p);
+    }
+    
+    return ret;
+}
+ 
+ 
+static ssize_t chardev_write(struct file *filp, const char __user *buf, size_t size,             //write
+                    loff_t *ppos)
+{
+    unsigned long p = *ppos;
+    unsigned int count = size;
+    int ret = 0;
+    struct chardev_dev *dev = filp->private_data;
+    
+    if (p >= MAX_SIZE){
+        chardev_ioctl(filp,1,1);
+        return -EINVAL;
+    }
+ 
+    if (count > MAX_SIZE - p)
+        count = MAX_SIZE - p;
+        
+    if (copy_from_user(dev->mem + p, buf, count))                //
+        ret = -EINVAL;
+    else                    
+    {
+        *ppos += count;
+        ret = count;
+        printk(KERN_INFO "write %u byte(s) from %lu\n", count, p);
+    }
+    
+    return ret;
+}
+ 
+ 
+static loff_t chardev_llseek(struct file *filp, loff_t offset, int orig)                     //llseek
+{
+    loff_t ret = 0;
+    
+    switch (orig)                                     //
+    {
+    case 0:
+        if (offset < 0)
+        {
+            ret = -EINVAL;
+            break;
+        }
+        if (offset > MAX_SIZE)
+        {
+            ret = -EINVAL;
+            break;
+        }
+  GNU nano 4.8                                                                                [  nano   Ctrl+G ]^G ^O ^W ^K    ^J ^C    M-U ^X ^R ^\ ^U    ^T    ^_ M-E #include <linux/fs.h>#include <linux/init.h>#include <linux/cdev.h> [  ] include <linux/init.h> include <linux/cdev.h> include <linux/slab.h> #include <linux/uaccess.h> include <linux/ioctl.h> include <linux/device.h>#define MAX_SIZE 0x1024 define MEM_CLEAR 0x1static struct class *class;static struct device *dev;static int lock = 0;struct chardev_dev //{struct cdev cdev;unsigned char mem[MAX_SIZE];};struct chardev_dev *devp;dev_t devno; //static int chardev_open(struct inode *inode, struct file *filp) //open{filp->private_data = devp;return 0;}static int chardev_release(struct inode *inode, struct file *filp) //release{return 0;}static long chardev_ioctl(struct file *filp, unsigned int cmd, unsigned long arg) //ioctl{struct chardev_dev *dev = filp->private_data;switch (cmd){case MEM_CLEAR:memset(dev->mem, 0, MAX_SIZE);printk(KERN_INFO "chardev isset to zero\n");break;default:return -EINVAL;}return 0;}static ssize_t chardev_read(struct file *filp, char __user *buf, size_t size, loff_t *ppos)//read{if(lock = 1){lock = 0;}unsigned long p = *ppos;unsigned int count = size;int ret = 0;struct chardev_dev *dev =filp->private_data;if (p >= MAX_SIZE)return -EINVAL;if (count > MAX_SIZE - p)count = MAX_SIZE - p;if (copy_to_user(buf, dev->mem + p, count)) //ret = -EINVAL;else{*ppos += count;ret = count;printk(KERN_INFO "read %u byte(s) from %lu\n", count, p);}filp->private_data;if (p >= MAX_SIZE) return -EINVAL;if (count > MAX_SIZE - p) count = MAX_SIZE - p;    if (copy_to_user(buf, dev->mem + p, count)) // ret = -EINVAL; else { *ppos += count; ret = count; printk(KERN_INFO "read %u byte(s) from %lu\n", count, p);}return ret;}static ssize_t chardev_write(struct file *filp, const char __user *buf, size_t size,//writeloff_t *ppos){unsigned long p = *ppos;unsigned int count = size;intret = 0;struct chardev_dev *dev = filp->private_data;if (p >= MAX_SIZE){chardev_ioctl(filp,1,1);return -EINVAL;}if (count > MAX_SIZE - p)count = MAX_SIZE - p;if (copy_from_user(dev->mem + p, buf, count)) //ret = -EINVAL;else{*ppos += count;ret = count;printk(KERN_INFO "write %u byte(s) from %lu\n", count,p);}return ret;}static loff_t chardev_llseek(struct file *filp, loff_t offset, int orig) //llseek{loff_tret = 0;switch (orig) //{case 0:if (offset < 0){ret =-EINVAL;break;}if (offset > MAX_SIZE){ret = -EINVAL;break;}    if (err)printk(KERN_NOTICE "Error %d adding chardev", err);return 0;bad_device_create:class_destroy(class);fail_malloc:unregister_chrdev_region(devno, 1);void __exit chardev_exit(void)//{device_destroy(class, devno);class_destroy(class);cdev_del(&devp->cdev);kfree(devp);unregister_chrdev_region(devno, 1);}module_init(chardev_init); //module_exit(chardev_exit);//MODULE_AUTHOR("hsy");MODULE_LICENSE("GPL"); devp->cdev.owner = THIS_MODULE;err = cdev_add(&devp->cdev, devno, 1);//cdev_addcdev[>cdev_init(&devp->cdev, &chardev_fops);// printk(KERN_ERR "device create error %d\n", ret);goto bad_device_create;} if (IS_ERR(class)){ret = PTR_ERR(dev); class->devnode = chardev_devnode;//dev = device_create(class, NULL, devno, NULL, "chardev"); printk(KERN_ERR "class create error %d\n", ret);goto fail_malloc;} if (IS_ERR(class)){ret = PTR_ERR(class); }class = class_create(NULL, "chardev");// {ret = -ENOMEM;goto fail_malloc; devp = kzalloc(sizeof(struct chardev_dev), GFP_KERNEL);//if (!devp) ret = alloc_chrdev_region(&devno, 0, 1, "chardev");//if (ret < 0)return ret; int ret;int err; static int __init chardev_init(void)//{return NULL;}{if (mode)*mode = 0666;{};static char *chardev_devnode(struct device *dev, umode_t *mode)}.unlocked_ioctl = chardev_ioctl,.open   =  chardev_open,.release = chardev_release, .llseek =  chardev_llseek,.read   =  chardev_read,.write  =  chardev_write, static const struct file_operations chardev_fops =//{.owner  =  THIS_MODULE,s}}return ret; default:ret = -EINVAL;break; ret = filp->f_pos;break; break;}filp->f_pos += offset; if ((filp->f_pos + offset) > MAX_SIZE){ret = -EINVAL; break;} if ((filp->f_pos + offset) < 0 ){ret = -EINVAL; break;case 1: }filp->f_pos = offset;ret = filp->f_pos; -EINVAL; break;}if (offset > MAX_SIZE) { ret = -EINVAL; break; ret = 0;switch (orig) // { case 0: if (offset < 0) { ret = static loff_t chardev_llseek(struct file *filp, loff_t offset, int orig) //llseek { loff_t return ret;}*ppos += count; ret = count; printk(KERN_INFO "write %u byte(s) from %lu\n", count,p);} if (copy_from_user(dev->mem + p, buf, count)) // ret = -EINVAL;else { }if (count > MAX_SIZE - p) count = MAX_SIZE - p; ret = 0; struct chardev_dev *dev = filp->private_data;if (p >= MAX_SIZE){ chardev_ioctl(filp,1,1); return -EINVAL; static ssize_t chardev_write(struct file *filp, const char __user *buf, size_t size,//writeloff_t *ppos) { unsigned long p = *ppos; unsigned int count = size; ints}}return ret; if (copy_to_user(buf, dev->mem + p, count)) // ret = -EINVAL; else {*ppos += count; ret = count; printk(KERN_INFO "read %u byte(s) from %lu\n", count, p); if (p >= MAX_SIZE) return -EINVAL;if (count > MAX_SIZE - p) count = MAX_SIZE - p; unsigned long p = *ppos; unsigned int count = size; int ret = 0; struct chardev_dev *dev =filp->private_data;  lock = 0;}if(lock = 1){ static ssize_t chardev_read(struct file *filp, char __user *buf, size_t size, loff_t *ppos)//read{return 0;}default: return -EINVAL;} switch (cmd) { case MEM_CLEAR: memset(dev->mem, 0, MAX_SIZE); printk(KERN_INFO "chardev isset to zero\n"); break; {struct chardev_dev *dev = filp->private_data;{static long chardev_ioctl(struct file *filp, unsigned int cmd, unsigned long arg) //ioctl static int chardev_release(struct inode *inode, struct file *filp) //release { return 0;}filp->private_data = devp; return 0;}static int chardev_open(struct inode *inode, struct file *filp) //open { };struct chardev_dev *devp; dev_t devno; //}static struct class *class; static struct device *dev; static int lock = 0;struct chardev_dev // { struct cdev cdev; unsigned char mem[MAX_SIZE];s#define MAX_SIZE 0x1024 define MEM_CLEAR 0x1#include <linux/fs.h> include <linux/init.h> include <linux/cdev.h> include <linux/slab.h> #include <linux/uaccess.h> include <linux/ioctl.h> include <linux/device.h>#default: return -EINVAL;} return 0;}static ssize_t chardev_read(struct file *filp, char __user *buf, size_t size, loff_t *ppos)//read/{if(lock = 1){  lock = 0;} unsigned long p = *ppos; unsigned int count = size; int ret = 0; struct chardev_dev *dev =filp->private_data; if (p >= MAX_SIZE) return -EINVAL; if (count > MAX_SIZE - p) count = MAX_SIZE - p;if (copy_to_user(buf, dev->mem + p, count)) // ret = -EINVAL; else { *ppos += count; ret = count; printk(KERN_INFO "read %u byte(s) from %lu\n", count, p);} return ret;}static ssize_t chardev_write(struct file *filp, const char __user *buf, size_t size,//write/loff_t *ppos) { unsigned long p = *ppos; unsigned int count = size; intret = 0; struct chardev_dev *dev = filp->private_data; if (p >= MAX_SIZE){ chardev_ioctl(filp,1,1); return -EINVAL;} if (count > MAX_SIZE - p) count = MAX_SIZE - p;if (copy_from_user(dev->mem + p, buf, count)) // ret = -EINVAL; else {*ppos += count; ret = count; printk(KERN_INFO "write %u byte(s) from %lu\n", count,p); }return ret; }static loff_t chardev_llseek(struct file *filp, loff_t offset, int orig) //llseek { loff_tret = 0; switch (orig) // { case 0: if (offset < 0) { ret =-EINVAL; break;} if (offset > MAX_SIZE) { ret = -EINVAL; break;}filp->f_pos = offset; ret = filp->f_pos;break; case 1:if ((filp->f_pos + offset) < 0 ){                                                                                    Y  N     ^C sun@sun-virtual-machine:~/exp/e5$ nano char.c
+[  ]  GNU nano 4.8                                     char.c                                             ^G ^O ^W ^K    ^J ^C    M-U ^X ^R ^\ ^U    ^T    ^_ M-E static void __exit chardev_exit(void)//{device_destroy(class, devno);class_destroy(class);cdev_del(&devp->cdev);kfree(devp);unregister_chrdev_region(devno, 1);} module_init(chardev_init);//module_exit(chardev_exit);// MODULE_AUTHOR("hsy");MODULE_LICENSE("GPL");  return ret;} class_destroy(class);fail_malloc:unregister_chrdev_region(devno, 1);         bad_device_create:printk(KERN_NOTICE "Error %d adding chardev", err);return 0; devp->cdev.owner = THIS_MODULE;err = cdev_add(&devp->cdev, devno, 1);//cdev_addcdev[>if (err)         cdev_init(&devp->cdev, &chardev_fops);//printk(KERN_ERR "device create error %d\n", ret);goto bad_device_create;} if (IS_ERR(class)){ret = PTR_ERR(dev);     class->devnode = chardev_devnode;//dev = device_create(class, NULL, devno, NULL, "chardev");printk(KERN_ERR "class create error %d\n", ret);goto fail_malloc;} }    class = class_create(NULL, "chardev");//if (IS_ERR(class)){ret = PTR_ERR(class); {ret = -ENOMEM;goto fail_malloc; devp = kzalloc(sizeof(struct chardev_dev), GFP_KERNEL);//if (!devp)ret = alloc_chrdev_region(&devno, 0, 1, "chardev");//if (ret < 0)return ret; int ret;int err;     static int __init chardev_init(void)//{ return NULL;}{if (mode)*mode = 0666;{}; static char *chardev_devnode(struct device *dev, umode_t *mode)}.unlocked_ioctl = chardev_ioctl,.open   =  chardev_open,.release = chardev_release, .llseek =  chardev_llseek,.read   =  chardev_read,.write  =  chardev_write, static const struct file_operations chardev_fops =//{.owner  =  THIS_MODULE,}  }    return ret;     default:ret = -EINVAL;break;ret = filp->f_pos;break;break;}filp->f_pos += offset; if ((filp->f_pos + offset) > MAX_SIZE){ret = -EINVAL; break;}if ((filp->f_pos + offset) < 0 ){ret = -EINVAL; break;case 1: }filp->f_pos = offset;ret = filp->f_pos; {ret = -EINVAL;break; break;}if (offset > MAX_SIZE) if (offset < 0){ret = -EINVAL; switch (orig)//{case 0: {loff_t ret = 0;      static loff_t chardev_llseek(struct file *filp, loff_t offset, int orig)//llseek>    return ret;}ret = count;printk(KERN_INFO "write %u byte(s) from %lu\n", count, p);} else{*ppos += count; if (copy_from_user(dev->mem + p, buf, count))//ret = -EINVAL; if (count > MAX_SIZE - p)count = MAX_SIZE - p;chardev_ioctl(filp,1,1);return -EINVAL;} struct chardev_dev *dev = filp->private_data;    if (p >= MAX_SIZE){ unsigned long p = *ppos;unsigned int count = size;int ret = 0; static ssize_t chardev_write(struct file *filp, const char __user *buf, size_t size,//wr>loff_t *ppos){}  }    return ret; *ppos += count;ret = count;printk(KERN_INFO "read %u byte(s) from %lu\n", count, p); ret = -EINVAL;else{ count = MAX_SIZE - p;if (copy_to_user(buf, dev->mem + p, count))//return -EINVAL;    if (count > MAX_SIZE - p) struct chardev_dev *dev = filp->private_data;    if (p >= MAX_SIZE) unsigned long p = *ppos;unsigned int count = size;int ret = 0; lock = 0;}  if(lock = 1){     static ssize_t chardev_read(struct file *filp, char __user *buf, size_t size, loff_t *ppos)    //read>{    return 0;}    default:return -EINVAL;}printk(KERN_INFO "chardev is set to zero\n");break;    {case MEM_CLEAR:memset(dev->mem, 0, MAX_SIZE); struct chardev_dev *dev = filp->private_data;    switch (cmd)  static long chardev_ioctl(struct file *filp, unsigned int cmd, unsigned long arg)   //ioctl{return 0;}   static int chardev_release(struct inode *inode, struct file *filp)  //release{return 0;} static int chardev_open(struct inode *inode, struct file *filp)   //open{filp->private_data = devp;dev_t devno;//  }; struct chardev_dev *devp;    }{struct cdev cdev;unsigned char mem[MAX_SIZE];{static int lock = 0; struct chardev_dev// static struct class *class;static struct device *dev; #define MAX_SIZE    0x1024#define MEM_CLEAR0x1#include <linux/uaccess.h>#include <linux/ioctl.h> #include <linux/device.h>#include <linux/init.h>#include <linux/cdev.h>#include <linux/slab.h>#include <linux/module.h>#include <linux/fs.h>include <linux/module.h>
+ return 0;                                                                                   Y  N     ^C ^G M-D DOS M-A M-B ^C          M-M Mac M-P ^T : char.c [ ... ]      [  248  ]sun@sun-virtual-machine:~/exp/e5$ nano char.cnano #include <linux/module.h>sudo make
+make -C /lib/modules/5.15.0-86-generic/build M=/home/sun/exp/e5 modules
+make[1]: /usr/src/linux-headers-5.15.0-86-generic
+  CC [M]  /home/sun/exp/e5/char.o
+/home/sun/exp/e5/char.c:1:9: error: expected =, ,, ;, asm or __attribute__ before < token
+    1 | include <linux/module.h>
+      |         ^
+/home/sun/exp/e5/char.c: In function chardev_read:
+/home/sun/exp/e5/char.c:60:8: warning: suggest parentheses around assignment used as truth value [-Wparentheses]
+   60 |     if(lock = 1){
+      |        ^~~~
+/home/sun/exp/e5/char.c:65:5: warning: ISO C90 forbids mixed declarations and code [-Wdeclaration-after-statement]
+   65 |     unsigned long p = *ppos;
+      |     ^~~~~~~~
+In file included from ./include/linux/linkage.h:7,
+                 from ./include/linux/fs.h:5,
+                 from /home/sun/exp/e5/char.c:2:
+/home/sun/exp/e5/char.c: At top level:
+./include/linux/export.h:19:23: error: __this_module undeclared here (not in a function)
+   19 | #define THIS_MODULE (&__this_module)
+      |                       ^~~~~~~~~~~~~
+/home/sun/exp/e5/char.c:166:16: note: in expansion of macro THIS_MODULE
+  166 |     .owner  =  THIS_MODULE,
+      |                ^~~~~~~~~~~
+/home/sun/exp/e5/char.c:243:1: warning: data definition has no type or storage class
+  243 | module_init(chardev_init);                                      //
+      | ^~~~~~~~~~~
+/home/sun/exp/e5/char.c:243:1: error: type defaults to int in declaration of module_init [-Werror=implicit-int]
+/home/sun/exp/e5/char.c:243:1: warning: parameter names (without types) in function declaration
+/home/sun/exp/e5/char.c:244:1: warning: data definition has no type or storage class
+  244 | module_exit(chardev_exit);                                      //
+      | ^~~~~~~~~~~
+/home/sun/exp/e5/char.c:244:1: error: type defaults to int in declaration of module_exit [-Werror=implicit-int]
+/home/sun/exp/e5/char.c:244:1: warning: parameter names (without types) in function declaration
+/home/sun/exp/e5/char.c:246:15: error: expected declaration specifiers or ... before string constant
+  246 | MODULE_AUTHOR("hsy");
+      |               ^~~~~
+/home/sun/exp/e5/char.c:247:16: error: expected declaration specifiers or ... before string constant
+  247 | MODULE_LICENSE("GPL");
+      |                ^~~~~
+/home/sun/exp/e5/char.c:234:20: warning: chardev_exit defined but not used [-Wunused-function]
+  234 | static void __exit chardev_exit(void)                             //
+      |                    ^~~~~~~~~~~~
+/home/sun/exp/e5/char.c:183:19: warning: chardev_init defined but not used [-Wunused-function]
+  183 | static int __init chardev_init(void)                              //
+      |                   ^~~~~~~~~~~~
+cc1: some warnings being treated as errors
+make[2]: *** [scripts/Makefile.build:297/home/sun/exp/e5/char.o]  1
+make[1]: *** [Makefile:1909/home/sun/exp/e5]  2
+make[1]: /usr/src/linux-headers-5.15.0-86-generic
+make: *** [Makefile:9modules]  2
+sun@sun-virtual-machine:~/exp/e5$ sudo makenano #include <linux/module.h>sudo makevim Makefileyum -y install makevim Makefilesudo makenano #include <linux/module.h>sudo makesudo makesudo makesudo makenano #include <linux/module.h>sudo makenano #include <linux/module.h>sudo insmod char.ko
+insmod: ERROR: could not load module char.ko: No such file or directory
+sun@sun-virtual-machine:~/exp/e5$ sudo insmod char.komake
+[sudo] sun  
+make -C /lib/modules/5.15.0-86-generic/build M=/home/sun/exp/e5 modules
+make[1]: /usr/src/linux-headers-5.15.0-86-generic
+  CC [M]  /home/sun/exp/e5/char.o
+/home/sun/exp/e5/char.c: In function chardev_read:
+/home/sun/exp/e5/char.c:61:8: warning: suggest parentheses around assignment used as truth value [-Wparentheses]
+   61 |     if(lock = 1){
+      |        ^~~~
+/home/sun/exp/e5/char.c:66:5: warning: ISO C90 forbids mixed declarations and code [-Wdeclaration-after-statement]
+   66 |     unsigned long p = *ppos;
+      |     ^~~~~~~~
+  MODPOST /home/sun/exp/e5/Module.symvers
+  CC [M]  /home/sun/exp/e5/char.mod.o
+  LD [M]  /home/sun/exp/e5/char.ko
+  BTF [M] /home/sun/exp/e5/char.ko
+Skipping BTF generation for /home/sun/exp/e5/char.ko due to unavailability of vmlinux
+make[1]: /usr/src/linux-headers-5.15.0-86-generic
+sun@sun-virtual-machine:~/exp/e5$ nonano read.c
+[  ]  GNU nano 4.8                                     read.c                                             ^G ^O ^W ^K    ^J ^C    M-U ^X ^R ^\ ^U    ^T    ^_ M-E #include<sys/types.h>#include<unistd.h>#include<sys/stat.h>#include<stdio.h>#include<fcntl.h>#include<string.h>int main(){int fd,i;char msg[1025];fd= open("/dev/chardev",O_RDWR,S_IRUSR|S_IWUSR);if(fd!=-1){for(i=0;i<1025;i++)msg[i]='\0';read(fd,msg,1024);printf("%s\n",msg);}else{printf("device open failure,%d\n",fd);}return 0;}                                                                                   Y  N     ^C ^G M-D DOS M-A M-B ^C          M-M Mac M-P ^T : read.c [ ... ]       24  ]sun@sun-virtual-machine:~/exp/e5$ gcc raead.c -o raead
+sun@sun-virtual-machine:~/exp/e5$ gcc read.c -o readnano read.c.c.c.c.cw.cr.ci.ct.ce.c
+[  ]  GNU nano 4.8                                    write.c                                             ^G ^O ^W ^K    ^J ^C    M-U ^X ^R ^\ ^U    ^T    ^_ M-E if(strcmp(msg,"quit")==0){ close(fd);break;}write(fd,msg,strlen(msg));}}else{printf("device open failure\n");}return 0;}scanf("%s",msg); while(1){printf("Please input the globar:(input quit go out)\n"); fd= open("/dev/chardev",O_RDWR,S_IRUSR|S_IWUSR);if(fd!=-1){ {int fd;char msg[1024];{#include<fcntl.h>#include<string.h>int main()#include<unistd.h>#include<sys/stat.h>#include<stdio.h>#include<sys/types.h>  GNU nano 4.8                                    write.c                                       #include<sys/types.h>#include<unistd.h>#include<sys/stat.h>#include<stdio.h>#include<fcntl.h>#include<string.h>int main(){int fd;char msg[1024];fd= open("/dev/chardev",O_RDWR,S_IRUSR|S_IWUSR);if(fd!=-1){while(1){printf("Please input the globar:(input quit go out)\n");scanf("%s",msg);if(strcmp(msg,"quit")==0){ close(fd);break;}write(fd,msg,strlen(msg));}}else{printf("device open failure\n");^G ^O ^W ^K    ^J ^C    M-U ^X ^R ^\ ^U    ^T    ^_ M-E   GNU nano 4.8                                    write.c                                       #include<sys/types.h>#include<unistd.h>#include<sys/stat.h>#include<stdio.h>#include<fcntl.h>#include<string.h>int main(){int fd;char msg[1024];fd= open("/dev/chardev",O_RDWR,S_IRUSR|S_IWUSR);if(fd!=-1){while(1){printf("Please input the globar:(input quit go out)\n");scanf("%s",msg);if(strcmp(msg,"quit")==0){ close(fd);break;}write(fd,msg,strlen(msg));}}else{printf("device open failure\n");^G ^O ^W ^K    ^J ^C    M-U ^X ^R ^\ ^U    ^T    ^_ M-E     }return 0;} 
+                    
+}}}}    }   } }                                                                                   Y  N     ^C ^G M-D DOS M-A M-B ^C          M-M Mac M-P ^T : write.c [ ... ]       31  ]sun@sun-virtual-machine:~/exp/e5$ gecc write.c -o write
+sun@sun-virtual-machine:~/exp/e5$ nano delete.c
+[  ]  GNU nano 4.8                                    delete.c                                            ^G ^O ^W ^K    ^J ^C    M-U ^X ^R ^\ ^U    ^T    ^_ M-E #include<sys/stat.h>#include<stdio.h>#include<fcntl.h>#include<string.h>#include<sys/ioctl.h>int main(){int fd;fd= open("/dev/chardev",O_RDWR,S_IRUSR|S_IWUSR);if(fd!=-1){  ioctl(fd,1,1);}printf("\n");return 0;}                                                                                   Y  N     ^C ^G M-D DOS M-A M-B ^C          M-M Mac M-P ^T : delete.c [ ... ]       16  ]sun@sun-virtual-machine:~/exp/e5$ gcc wdelete.c -o delete
+sun@sun-virtual-machine:~/exp/e5$ sudo make
+make -C /lib/modules/5.15.0-86-generic/build M=/home/sun/exp/e5 modules
+make[1]: /usr/src/linux-headers-5.15.0-86-generic
+make[1]: /usr/src/linux-headers-5.15.0-86-generic
+sun@sun-virtual-machine:~/exp/e5$ sudo insmod char.ko
+sun@sun-virtual-machine:~/exp/e5$ sudo insmod char.ko
+insmod: ERROR: could not insert module char.ko: File exists
+sun@sun-virtual-machine:~/exp/e5$ ./write 
+Please input the globar:(input quit go out)
+Please input the globar:(input quit go out)
+Please input the globar:(input quit go out)
+Please input the globar:(input quit go out)
+Please input the globar:(input quit go out)
+sun@sun-virtual-machine:~/exp/e5$ ./read
+Pleaseinputtheglobar:(input
+sun@sun-virtual-machine:~/exp/e5$ ./delete
+
+sun@sun-virtual-machine:~/exp/e5$ 
