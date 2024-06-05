@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd"
+         version="4.0">
+
+    <filter>
+        <filter-name>encodingFilter</filter-name>
+        <filter-class>org.springframework.web.filter.CharacterEncodingFilter</filter-class>
+        <init-param>
+            <param-name>encoding</param-name>
+            <param-value>UTF-8</param-value>
+        </init-param>
+        <init-param>
+            <param-name>forceEncoding</param-name>
+            <param-value>true</param-value>
+        </init-param>
+    </filter>
+    <filter-mapping>
+        <filter-name>encodingFilter</filter-name>
+        <url-pattern>/*</url-pattern>
+    </filter-mapping>
+
+    <servlet>
+        <servlet-name>SpringMVC</servlet-name>
+        <servlet-class>org.springframework.web.servlet.DispatcherServlet</servlet-class>
+        <!--配置springmvc配置文件的位置和名称，
+        不配置的话默认把springmvc配置文件配置在webappWEB-INF中，但maven中都是把配置文件放在main包下的resources中-->
+        <init-param>
+            <param-name>contextConfigLocation</param-name>
+            <!--位置和名称，classpath指位置，指在类路劲下，后面指名称-->
+            <param-value>classpath:springMVC.xml</param-value>
+        </init-param>
+        <!--        将前端控制器DispatcherServlet的初始化时间提前到服务器启动时，这样加载速度更快-->
+        <load-on-startup>1</load-on-startup>
+
+
+    </servlet>
+    <servlet-mapping>
+        <!--        这里的name要与上面name一样-->
+        <servlet-name>SpringMVC</servlet-name>
+        <!--浏览器发送请求，会先看url-pattern能否处理，能处理就会被前端控制器处理
+        /除.jsp请求其他都能处理，/*都能处理-->
+        <url-pattern>/</url-pattern>
+    </servlet-mapping>
+
+
+
+</web-app>

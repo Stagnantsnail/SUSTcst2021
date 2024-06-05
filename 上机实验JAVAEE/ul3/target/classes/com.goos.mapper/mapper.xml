@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.goos.mapper.mapper">
+    <insert id="add">
+        insert into goodsinfo (goodsname,type,createplace,price,createtime,producer) values(
+        #{goods.goodsName},#{goods.type},#{goods.createPlace},#{goods.price},#{goods.createTime},#{goods.producer}
+        )
+    </insert>
+    <update id="update">
+        update goodsinfo set goodsname=#{goods.goodsName},type=#{goods.type},createplace=#{goods.createPlace},price=#{goods.price},createtime=#{goods.createTime},producer=#{goods.producer} where id=#{goods.id}
+    </update>
+    <delete id="delete">
+        delete from goodsinfo where id=#{id}
+    </delete>
+    <select id="query" resultType="com.goos.Entity.Goods">
+        select * from goodsinfo
+        <where>
+            <if test="type!=null">
+                type=#{type}
+            </if>
+            <if test="goodsName!=null">
+                and goodsName=#{goodsName}
+            </if>
+        </where>
+    </select>
+</mapper>

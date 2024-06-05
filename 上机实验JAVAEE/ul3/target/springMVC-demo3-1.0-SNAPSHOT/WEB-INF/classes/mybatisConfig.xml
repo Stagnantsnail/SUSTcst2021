@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE configuration
+        PUBLIC "-//mybatis.org//DTD Config 3.0//EN"
+        "https://mybatis.org/dtd/mybatis-3-config.dtd">
+<configuration>
+
+    <!--    引入properties文件-->
+    <properties resource="jdbc.properties"></properties>
+    <plugins>
+        <!-- com.github.pagehelper为PageHelper类所在包名 -->
+        <plugin interceptor="com.github.pagehelper.PageInterceptor">
+            <!--配置 reasonable 为 true，这时如果 pageNum<=0 会查询第一页，
+            如果 pageNum>总页数 会查询最后一页。-->
+            <property name="reasonable" value="true"/>
+        </plugin>
+    </plugins>
+
+    <!--    配置连接数据库环境,default为默认环境-->
+    <environments default="development">
+        <environment id="development">
+            <transactionManager type="JDBC"/>
+            <!--            pooled使用数据库连接池，表示把当前连接缓存，下次再使用不用重新创建，直接取-->
+            <dataSource type="POOLED">
+                <property name="driver" value="${jdbc.driver}"/>
+                <property name="url" value="${jdbc.url}"/>
+                <property name="username" value="${jdbc.username}"/>
+                <property name="password" value="${jdbc.password}"/>
+            </dataSource>
+        </environment>
+    </environments>
+    <!--    引入映射文件（一个接口要一个映射文件要一个mapper）-->
+    <mappers>
+        <!--        以包为单位引入映射文件,要求：
+        1.mapper接口所在包要和映射文件所在包一致
+        2.mapper接口所在包要和映射文件所在包的名字一致-->
+<!--        <package name="com.goos.mapper"/>-->
+        <mapper resource="com.goos.mapper/mapper.xml"/>
+    </mappers>
+</configuration>
