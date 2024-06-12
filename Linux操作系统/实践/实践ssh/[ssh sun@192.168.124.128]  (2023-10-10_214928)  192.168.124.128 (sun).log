@@ -1,0 +1,139 @@
+=~=~=~=~=~=~=~=~=~=~=~= MobaXterm log 2023.10.10 21:49:28 =~=~=~=~=~=~=~=~=~=~=~=
+    
+                      MobaXterm Personal Edition v23.2                  
+                   (SSH client, X server and network tools)               
+                                                                          
+      SSH session to sun@192.168.124.128                                 
+        Direct SSH      :                                               
+        SSH compression :                                               
+        SSH-browser     :                                               
+        X11-forwarding  :    (remote display is forwarded through SSH)  
+                                                                          
+      For more info, ctrl+click on help or visit our website.            
+    
+
+Welcome to Ubuntu 20.04.3 LTS (GNU/Linux 5.15.0-83-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+163 updates can be applied immediately.
+To see these additional updates run: apt list --upgradable
+
+New release '22.04.3 LTS' available.
+Run 'do-release-upgrade' to upgrade to it.
+
+Your Hardware Enablement Stack (HWE) is supported until April 2025.
+Last login: Tue Oct 10 21:00:11 2023 from 192.168.124.1
+sun@sun-virtual-machine:~$ sudo su
+[sudo] sun  
+root@sun-virtual-machine:/home/sun# cd Linux_for_Tegra/source/public/
+root@sun-virtual-machine:/home/sun/Linux_for_Tegra/source/public# sudo apt install build-essential bc
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+bc  (1.07.1-2build1)
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+
+  binutils binutils-common binutils-x86-64-linux-gnu dpkg-dev fakeroot g++ g++-9 gcc gcc-9
+  libalgorithm-diff-perl libalgorithm-diff-xs-perl libalgorithm-merge-perl libasan5 libbinutils
+  libc-dev-bin libc6 libc6-dbg libc6-dev libcrypt-dev libctf-nobfd0 libctf0 libfakeroot
+  libgcc-9-dev libitm1 liblsan0 libquadmath0 libstdc++-9-dev libtsan0 libubsan1 linux-libc-dev
+  manpages-dev
+
+  binutils-doc debian-keyring g++-multilib g++-9-multilib gcc-9-doc gcc-multilib autoconf
+  automake libtool flex bison gcc-doc gcc-9-multilib gcc-9-locales glibc-doc libstdc++-9-doc
+
+  binutils binutils-common binutils-x86-64-linux-gnu build-essential dpkg-dev fakeroot g++ g++-9
+  gcc gcc-9 libalgorithm-diff-perl libalgorithm-diff-xs-perl libalgorithm-merge-perl libasan5
+  libbinutils libc-dev-bin libc6-dev libcrypt-dev libctf-nobfd0 libctf0 libfakeroot libgcc-9-dev
+  libitm1 liblsan0 libquadmath0 libstdc++-9-dev libtsan0 libubsan1 linux-libc-dev manpages-dev
+
+  libc6 libc6-dbg
+ 2  30  0  158 
+ 26.4 MB/59.4 MB 
+ 124 MB 
+ [Y/n] y
+61% []61% []                        61% []               :1 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 libc6-dbg amd64 2.31-0ubuntu9.9
+  404  Not Found [IP: 101.6.15.130 80]
+61% []61% []61% []                        61% []61% []                        :2 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 libc6 amd64 2.31-0ubuntu9.9
+  404  Not Found [IP: 101.6.15.130 80]
+                        61% []               :3 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 libc-dev-bin amd64 2.31-0ubuntu9.9
+  404  Not Found [IP: 101.6.15.130 80]
+               :4 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 linux-libc-dev amd64 5.4.0-162.179
+61% []                        :5 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 libc6-dev amd64 2.31-0ubuntu9.9
+  404  Not Found [IP: 101.6.15.130 80]
+                        61% []               :4 http://security.ubuntu.com/ubuntu focal-updates/main amd64 linux-libc-dev amd64 5.4.0-162.179
+  404  Not Found [IP: 101.6.15.130 80]
+61% []               E:  http://mirrors.tuna.tsinghua.edu.cn/ubuntu/pool/main/g/glibc/libc6-dbg_2.31-0ubuntu9.9_amd64.deb  404  Not Found [IP: 101.6.15.130 80]
+E:  http://mirrors.tuna.tsinghua.edu.cn/ubuntu/pool/main/g/glibc/libc6_2.31-0ubuntu9.9_amd64.deb  404  Not Found [IP: 101.6.15.130 80]
+E:  http://mirrors.tuna.tsinghua.edu.cn/ubuntu/pool/main/g/glibc/libc-dev-bin_2.31-0ubuntu9.9_amd64.deb  404  Not Found [IP: 101.6.15.130 80]
+E:  http://security.ubuntu.com/ubuntu/pool/main/l/linux/linux-libc-dev_5.4.0-162.179_amd64.deb  404  Not Found [IP: 101.6.15.130 80]
+E:  http://mirrors.tuna.tsinghua.edu.cn/ubuntu/pool/main/g/glibc/libc6-dev_2.31-0ubuntu9.9_amd64.deb  404  Not Found [IP: 101.6.15.130 80]
+E:  apt-get update  --fix-missing 
+root@sun-virtual-machine:/home/sun/Linux_for_Tegra/source/public# cd
+root@sun-virtual-machine:~# wget https://developer.download.nvidia.cn/embedded/L4T/r32_Release_v7.1/Sources/T210/public_sources.tbz2
+--2023-10-10 22:05:36--  https://developer.download.nvidia.cn/embedded/L4T/r32_Release_v7.1/Sources/T210/public_sources.tbz2
+ developer.download.nvidia.cn (developer.download.nvidia.cn)... 175.4.58.178, 180.119.146.99, 180.119.146.98, ...
+ developer.download.nvidia.cn (developer.download.nvidia.cn)|175.4.58.178|:443... 
+ HTTP ... 200 OK
+ 161736766 (154M) [application/octet-stream]
+: public_sources.tbz2
+
+public_sources.tbz2        0%[                                 ]       0  --.-KB/s               public_sources.tbz2        0%[                                 ]   1.41M  4.77MB/s               public_sources.tbz2        3%[>                                ]   4.82M  9.71MB/s               public_sources.tbz2        4%[>                                ]   7.06M  10.1MB/s               public_sources.tbz2        6%[>                                ]   9.32M  10.4MB/s               public_sources.tbz2        7%[=>                               ]  11.58M  10.6MB/s               public_sources.tbz2        8%[=>                               ]  13.85M  10.7MB/s               public_sources.tbz2       10%[==>                              ]  16.10M  10.7MB/s               public_sources.tbz2       11%[==>                              ]  18.35M  10.8MB/s               public_sources.tbz2       13%[===>                             ]  20.65M  10.9MB/s               public_sources.tbz2       14%[===>                             ]  22.91M  10.9MB/s               public_sources.tbz2       16%[====>                            ]  25.18M  10.9MB/s               public_sources.tbz2       17%[====>                            ]  27.44M  11.0MB/s               public_sources.tbz2       19%[=====>                           ]  29.69M  11.0MB/s               public_sources.tbz2       20%[=====>                           ]  31.98M  11.0MB/s               public_sources.tbz2       22%[======>                          ]  34.21M  11.0MB/s     11s   public_sources.tbz2       23%[======>                          ]  36.51M  11.2MB/s     11s   public_sources.tbz2       25%[=======>                         ]  38.77M  11.3MB/s     11s   public_sources.tbz2       26%[=======>                         ]  41.02M  11.3MB/s     11s   public_sources.tbz2       28%[========>                        ]  43.29M  11.3MB/s     11s   public_sources.tbz2       29%[========>                        ]  45.57M  11.3MB/s     10s   public_sources.tbz2       31%[=========>                       ]  47.83M  11.3MB/s     10s   public_sources.tbz2       32%[=========>                       ]  50.10M  11.3MB/s     10s   public_sources.tbz2       33%[==========>                      ]  52.37M  11.3MB/s     10s   public_sources.tbz2       35%[==========>                      ]  54.60M  11.3MB/s     10s   public_sources.tbz2       36%[===========>                     ]  56.87M  11.3MB/s     9s    public_sources.tbz2       37%[===========>                     ]  58.37M  11.0MB/s     9s    public_sources.tbz2       38%[===========>                     ]  59.87M  10.8MB/s     9s    public_sources.tbz2       40%[============>                    ]  62.04M  10.8MB/s     9s    public_sources.tbz2       41%[============>                    ]  64.04M  10.6MB/s     9s    public_sources.tbz2       42%[=============>                   ]  65.79M  10.5MB/s     8s    public_sources.tbz2       44%[=============>                   ]  68.08M  10.5MB/s     8s    public_sources.tbz2       45%[=============>                   ]  70.10M  10.4MB/s     8s    public_sources.tbz2       46%[==============>                  ]  71.83M  10.2MB/s     8s    public_sources.tbz2       46%[==============>                  ]  72.37M  9.56MB/s     8s    public_sources.tbz2       47%[==============>                  ]  73.58M  9.17MB/s     8s    public_sources.tbz2       48%[==============>                  ]  74.29M  8.70MB/s     8s    public_sources.tbz2       48%[===============>                 ]  75.08M  8.27MB/s     8s    public_sources.tbz2       49%[===============>                 ]  75.87M  7.70MB/s     8s    public_sources.tbz2       49%[===============>                 ]  76.49M  7.24MB/s     8s    public_sources.tbz2       50%[===============>                 ]  77.13M  6.80MB/s     8s    public_sources.tbz2       50%[===============>                 ]  77.98M  6.37MB/s     8s    public_sources.tbz2       51%[================>                ]  79.68M  6.56MB/s     8s    public_sources.tbz2       52%[================>                ]  80.63M  6.01MB/s     8s    public_sources.tbz2       52%[================>                ]  81.46M  5.68MB/s     8s    public_sources.tbz2       53%[================>                ]  82.35M  5.44MB/s     8s    public_sources.tbz2       53%[================>                ]  82.51M  4.99MB/s     8s    public_sources.tbz2       53%[================>                ]  82.73M  4.55MB/s     8s    public_sources.tbz2       53%[================>                ]  83.15M  4.12MB/s     8s    public_sources.tbz2       54%[================>                ]  83.88M  3.84MB/s     8s    public_sources.tbz2       54%[================>                ]  84.01M  3.40MB/s     9s    public_sources.tbz2       54%[=================>               ]  84.40M  3.29MB/s     9s    public_sources.tbz2       54%[=================>               ]  84.71M  3.18MB/s     9s    public_sources.tbz2       55%[=================>               ]  84.96M  3.02MB/s     9s    public_sources.tbz2       59%[==================>              ]  91.33M  4.51MB/s     9s    public_sources.tbz2       60%[==================>              ]  93.23M  4.80MB/s     7s    public_sources.tbz2       61%[===================>             ]  94.74M  5.02MB/s     7s    public_sources.tbz2       62%[===================>             ]  95.74M  5.09MB/s     7s    public_sources.tbz2       63%[===================>             ]  97.29M  5.31MB/s     7s    public_sources.tbz2       63%[===================>             ]  97.91M  5.30MB/s     7s    public_sources.tbz2       63%[====================>            ]  98.63M  5.03MB/s     7s    public_sources.tbz2       64%[====================>            ]  99.82M  5.23MB/s     7s    public_sources.tbz2       65%[====================>            ] 100.44M  5.14MB/s     7s    public_sources.tbz2       65%[====================>            ] 101.38M  5.26MB/s     7s    public_sources.tbz2       66%[====================>            ] 102.54M  5.53MB/s     7s    public_sources.tbz2       67%[=====================>           ] 104.44M  6.08MB/s     6s    public_sources.tbz2       69%[=====================>           ] 106.74M  6.72MB/s     6s    public_sources.tbz2       70%[======================>          ] 109.01M  7.35MB/s     6s    public_sources.tbz2       72%[======================>          ] 111.27M  8.29MB/s     6s    public_sources.tbz2       73%[=======================>         ] 113.52M  8.74MB/s     6s    public_sources.tbz2       74%[=======================>         ] 115.51M  7.31MB/s     5s    public_sources.tbz2       75%[=======================>         ] 116.69M  7.00MB/s     5s    public_sources.tbz2       77%[========================>        ] 118.82M  7.27MB/s     5s    public_sources.tbz2       78%[========================>        ] 120.96M  7.52MB/s     5s    public_sources.tbz2       79%[=========================>       ] 123.21M  8.05MB/s     5s    public_sources.tbz2       81%[=========================>       ] 125.15M  8.35MB/s     4s    public_sources.tbz2       82%[==========================>      ] 127.43M  8.97MB/s     4s    public_sources.tbz2       84%[==========================>      ] 129.69M  9.41MB/s     4s    public_sources.tbz2       85%[===========================>     ] 131.91M  9.78MB/s     4s    public_sources.tbz2       86%[===========================>     ] 133.66M  10.1MB/s     4s    public_sources.tbz2       87%[===========================>     ] 135.35M  10.1MB/s     2s    public_sources.tbz2       89%[============================>    ] 137.52M  10.1MB/s     2s    public_sources.tbz2       90%[============================>    ] 139.79M  10.0MB/s     2s    public_sources.tbz2       92%[=============================>   ] 142.05M  10.0MB/s     2s    public_sources.tbz2       93%[=============================>   ] 144.30M  10.0MB/s     2s    public_sources.tbz2       95%[==============================>  ] 146.55M  10.1MB/s     1s    public_sources.tbz2       95%[==============================>  ] 147.87M  9.98MB/s     1s    public_sources.tbz2       96%[==============================>  ] 148.57M  9.76MB/s     1s    public_sources.tbz2       97%[===============================> ] 150.83M  9.84MB/s     1s    public_sources.tbz2       99%[===============================> ] 153.08M  9.88MB/s     1s    public_sources.tbz2      100%[================================>] 154.24M  9.87MB/s     18s   
+
+2023-10-10 22:05:55 (8.37 MB/s) -  public_sources.tbz2 [161736766/161736766])
+
+root@sun-virtual-machine:~# tar -xjf public_sources.tbz2
+root@sun-virtual-machine:~# cd Linux_for_Tegra/source/public/
+root@sun-virtual-machine:~/Linux_for_Tegra/source/public# tar -xjf kernel_src.tbz2
+root@sun-virtual-machine:~/Linux_for_Tegra/source/public# sudo apt install build-essential bc
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+bc  (1.07.1-2build1)
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+
+  binutils binutils-common binutils-x86-64-linux-gnu dpkg-dev fakeroot g++ g++-9 gcc gcc-9
+  libalgorithm-diff-perl libalgorithm-diff-xs-perl libalgorithm-merge-perl libasan5 libbinutils
+  libc-dev-bin libc6 libc6-dbg libc6-dev libcrypt-dev libctf-nobfd0 libctf0 libfakeroot
+  libgcc-9-dev libitm1 liblsan0 libquadmath0 libstdc++-9-dev libtsan0 libubsan1 linux-libc-dev
+  manpages-dev
+
+  binutils-doc debian-keyring g++-multilib g++-9-multilib gcc-9-doc gcc-multilib autoconf
+  automake libtool flex bison gcc-doc gcc-9-multilib gcc-9-locales glibc-doc libstdc++-9-doc
+
+  binutils binutils-common binutils-x86-64-linux-gnu build-essential dpkg-dev fakeroot g++ g++-9
+  gcc gcc-9 libalgorithm-diff-perl libalgorithm-diff-xs-perl libalgorithm-merge-perl libasan5
+  libbinutils libc-dev-bin libc6-dev libcrypt-dev libctf-nobfd0 libctf0 libfakeroot libgcc-9-dev
+  libitm1 liblsan0 libquadmath0 libstdc++-9-dev libtsan0 libubsan1 linux-libc-dev manpages-dev
+
+  libc6 libc6-dbg
+ 2  30  0  158 
+ 26.4 MB/59.4 MB 
+ 124 MB 
+ [Y/n] y
+61% []61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]                         5,461 kB/s 461% [ cn.archive.ubuntu.com (2403:2c80:5::6)]                         5,461 kB/s 461% [ cn.archive.ubuntu.com (2403:2c80:5::6)]                         5,461 kB/s 461% [ cn.archive.ubuntu.com (2403:2c80:5::6)]                         5,461 kB/s 461% [ cn.archive.ubuntu.com (2403:2c80:5::6)]                         5,461 kB/s 461% [ cn.archive.ubuntu.com (2403:2c80:5::6)]                         5,461 kB/s 461% [ cn.archive.ubuntu.com (2403:2c80:5::6)]                         5,461 kB/s 461% [ cn.archive.ubuntu.com (2403:2c80:5::6)]                         5,461 kB/s 461% [ cn.archive.ubuntu.com (2403:2c80:5::6)]                         5,461 kB/s 461% [ cn.archive.ubuntu.com (2403:2c80:5::6)]                         5,461 kB/s 461% [ cn.archive.ubuntu.com (2403:2c80:5::6)]                         5,461 kB/s 461% [ cn.archive.ubuntu.com (2403:2c80:5::6)]                         5,461 kB/s 4                                                                                                 61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]61% [ cn.archive.ubuntu.com (2403:2c80:5::6)]                                                         :1 http://cn.archive.ubuntu.com/ubuntu focal-updates/main amd64 libc6-dbg amd64 2.31-0ubuntu9.9
+   cn.archive.ubuntu.com:80 (2403:2c80:5::6)  - connect (101: )  cn.archive.ubuntu.com:80 (45.125.0.6) - connect (111: )
+                                                         :2 http://cn.archive.ubuntu.com/ubuntu focal-updates/main amd64 libc6 amd64 2.31-0ubuntu9.9
+   cn.archive.ubuntu.com:80 (2403:2c80:5::6)  - connect (101: )
+                                                         :3 http://cn.archive.ubuntu.com/ubuntu focal-updates/main amd64 libc-dev-bin amd64 2.31-0ubuntu9.9
+   cn.archive.ubuntu.com:80 (2403:2c80:5::6)  - connect (101: )
+                                                         :4 http://cn.archive.ubuntu.com/ubuntu focal-updates/main amd64 linux-libc-dev amd64 5.4.0-162.179
+                                                         :5 http://cn.archive.ubuntu.com/ubuntu focal-updates/main amd64 libc6-dev amd64 2.31-0ubuntu9.9
+   cn.archive.ubuntu.com:80 (2403:2c80:5::6)  - connect (101: )
+                                                         61% []               :4 http://security.ubuntu.com/ubuntu focal-updates/main amd64 linux-libc-dev amd64 5.4.0-162.179
+   cn.archive.ubuntu.com:80 (2403:2c80:5::6)  - connect (101: )
+61% []               E:  http://cn.archive.ubuntu.com/ubuntu/pool/main/g/glibc/libc6-dbg_2.31-0ubuntu9.9_amd64.deb   cn.archive.ubuntu.com:80 (2403:2c80:5::6)  - connect (101: )  cn.archive.ubuntu.com:80 (45.125.0.6) - connect (111: )
+E:  http://cn.archive.ubuntu.com/ubuntu/pool/main/g/glibc/libc6_2.31-0ubuntu9.9_amd64.deb   cn.archive.ubuntu.com:80 (2403:2c80:5::6)  - connect (101: )
+E:  http://cn.archive.ubuntu.com/ubuntu/pool/main/g/glibc/libc-dev-bin_2.31-0ubuntu9.9_amd64.deb   cn.archive.ubuntu.com:80 (2403:2c80:5::6)  - connect (101: )
+E:  http://security.ubuntu.com/ubuntu/pool/main/l/linux/linux-libc-dev_5.4.0-162.179_amd64.deb   cn.archive.ubuntu.com:80 (2403:2c80:5::6)  - connect (101: )
+E:  http://cn.archive.ubuntu.com/ubuntu/pool/main/g/glibc/libc6-dev_2.31-0ubuntu9.9_amd64.deb   cn.archive.ubuntu.com:80 (2403:2c80:5::6)  - connect (101: )
+E:  apt-get update  --fix-missing 
+root@sun-virtual-machine:~/Linux_for_Tegra/source/public# ^C
+root@sun-virtual-machine:~/Linux_for_Tegra/source/public# 

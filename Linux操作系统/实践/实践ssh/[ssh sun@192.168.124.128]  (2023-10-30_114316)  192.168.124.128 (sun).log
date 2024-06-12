@@ -1,0 +1,76 @@
+=~=~=~=~=~=~=~=~=~=~=~= MobaXterm log 2023.10.30 11:43:16 =~=~=~=~=~=~=~=~=~=~=~=
+    
+                      MobaXterm Personal Edition v23.2                  
+                   (SSH client, X server and network tools)               
+                                                                          
+      SSH session to sun@192.168.124.128                                 
+        Direct SSH      :                                               
+        SSH compression :                                               
+        SSH-browser     :                                               
+        X11-forwarding  :    (remote display is forwarded through SSH)  
+                                                                          
+      For more info, ctrl+click on help or visit our website.            
+    
+
+Welcome to Ubuntu 20.04.3 LTS (GNU/Linux 5.15.0-86-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+159 updates can be applied immediately.
+To see these additional updates run: apt list --upgradable
+
+Your Hardware Enablement Stack (HWE) is supported until April 2025.
+Last login: Fri Oct 27 13:46:13 2023 from 192.168.124.1
+sun@sun-virtual-machine:~$ ifconfig
+ens33: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 192.168.124.128  netmask 255.255.255.0  broadcast 192.168.124.255
+        inet6 fe80::964e:4bc1:4db0:bf32  prefixlen 64  scopeid 0x20<link>
+        ether 00:0c:29:b8:e5:1f  txqueuelen 1000  ()
+        RX packets 357  bytes 28469 (28.4 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1113  bytes 95500 (95.5 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+        device interrupt 19  base 0x2000  
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  ()
+        RX packets 1292  bytes 109449 (109.4 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1292  bytes 109449 (109.4 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+sun@sun-virtual-machine:~$ shutdown -k
+Failed to call ScheduleShutdown in logind, no action will be taken: Interactive authentication required.
+sun@sun-virtual-machine:~$ 
+Broadcast message from sun@sun-virtual-machine on pts/1 (Mon 2023-10-30 14:29:34 CST):
+
+The system shutdown has been cancelled
+
+
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ sudo su
+[sudo] sun  
+root@sun-virtual-machine:/home/sun# shutdown -k
+Shutdown scheduled for Mon 2023-10-30 14:31:30 CST, use 'shutdown -c' to cancel.
+root@sun-virtual-machine:/home/sun# shutdown -kc
+root@sun-virtual-machine:/home/sun# shu
+root@sun-virtual-machine:/home/sun# 
+root@sun-virtual-machine:/home/sun# shutdown -h 100
+Shutdown scheduled for Mon 2023-10-30 16:13:22 CST, use 'shutdown -c' to cancel.
+root@sun-virtual-machine:/home/sun# shutdown -h 100c
+root@sun-virtual-machine:/home/sun# 
+root@sun-virtual-machine:/home/sun# 
+root@sun-virtual-machine:/home/sun# rebboot
+
+Remote side unexpectedly closed network connection
+
+
+
+Session stopped
+    - Press <Return> to exit tab
+    - Press R to restart session
+    - Press S to save terminal output to file

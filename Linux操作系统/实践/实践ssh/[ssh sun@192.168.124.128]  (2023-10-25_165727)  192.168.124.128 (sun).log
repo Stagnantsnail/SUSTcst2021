@@ -1,0 +1,128 @@
+=~=~=~=~=~=~=~=~=~=~=~= MobaXterm log 2023.10.25 16:57:27 =~=~=~=~=~=~=~=~=~=~=~=
+    
+                      MobaXterm Personal Edition v23.2                  
+                   (SSH client, X server and network tools)               
+                                                                          
+      SSH session to sun@192.168.124.128                                 
+        Direct SSH      :                                               
+        SSH compression :                                               
+        SSH-browser     :                                               
+        X11-forwarding  :    (remote display is forwarded through SSH)  
+                                                                          
+      For more info, ctrl+click on help or visit our website.            
+    
+
+Welcome to Ubuntu 20.04.3 LTS (GNU/Linux 5.15.0-83-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+159 updates can be applied immediately.
+To see these additional updates run: apt list --upgradable
+
+New release '22.04.3 LTS' available.
+Run 'do-release-upgrade' to upgrade to it.
+
+Your Hardware Enablement Stack (HWE) is supported until April 2025.
+*** System restart required ***
+Last login: Wed Oct 25 15:55:50 2023 from 192.168.124.1
+sun@sun-virtual-machine:~$ vim test.c
+E325: 
+ ".test.c.swp"
+: sun    :  10 25 16:56:41 2023
+: ~sun/test.c
+: 
+: sun      : sun-virtual-machine
+ ID: 140567
+ "test.c"
+:  10 25 16:52:35 2023
+
+(1) Another program may be editing the same file.  If this is the case,
+    be careful not to end up with two different instances of the same
+    file when making changes.  Quit, or continue with caution.
+(2) An edit session for this file crashed.
+     ":recover"  "vim -r test.c"
+     ( ":help recovery")
+     ".test.c.swp"
+    
+
+ ".test.c.swp" 
+([O]), ((E)), ((R)), ((D)), ((Q)), ((A)
+): "test.c" 0L, 0C  ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     0,0-1:: 0,0-1i --  --0,1^^V^H     ^H1,2-31  #include <stdio.h>
+int main(){    printf("hello makefile\n");
+    printf("hello makefile\n");    printf("hello makefile\n");
+    return 0;}9:2w3q4321^[  9,0-1::wq"test.c" 9L, 145C 
+sun@sun-virtual-machine:~$ vim test.c
+"test.c" 9L, 145C  #include <stdio.h>
+int main()
+{
+    printf("hello makefile\n");
+    printf("hello makefile\n");
+    printf("hello makefile\n");
+    return 0;
+}
+
+~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     9,0-1::qsun@sun-virtual-machine:~$ test.out:test.c
+test.out:test.c
+sun@sun-virtual-machine:~$ make
+make: ***  
+sun@sun-virtual-machine:~$ makcatll
+ 158180
+drwxr-xr-x 22 sun  sun       4096 10 25 16:59 ./
+drwxr-xr-x  7 root root      4096 10 16 15:55 ../
+drwxrwxr-x  3 sun  sun       4096 9  13 17:12 1/
+drwxrwxr-x  2 sun  sun       4096 10  4 21:24 1/
+drwxrwxr-x  2 sun  sun       4096 10  4 21:24 2/
+drwxrwxr-x  2 sun  sun       4096 10  4 21:24 3/
+-rw-rw-r--  1 sun  sun      10240 10  4 21:26 .tar
+drwxr-xr-x  2 sun  sun       4096 2   3  2022 /
+drwxr-xr-x  2 sun  sun       4096 2   3  2022 /
+drwxr-xr-x  2 sun  sun       4096 2   3  2022 /
+drwxr-xr-x  2 sun  sun       4096 2   3  2022 /
+drwxr-xr-x  2 sun  sun       4096 2   3  2022 /
+drwxr-xr-x  2 sun  sun       4096 10  4 23:21 /
+drwxr-xr-x  2 sun  sun       4096 2   3  2022 /
+drwxr-xr-x  2 sun  sun       4096 2   3  2022 /
+-rwxrwxr-x  1 sun  sun      19152 10 25 15:58 a.out*
+-rw-------  1 sun  sun       8369 10 25 16:57 .bash_history
+-rw-r--r--  1 sun  sun        220 2   3  2022 .bash_logout
+-rw-r--r--  1 sun  sun       3771 2   3  2022 .bashrc
+drwx------ 17 sun  sun       4096 9   6 17:12 .cache/
+drwx------ 18 sun  sun       4096 10 10 19:05 .config/
+drwx------  3 sun  sun       4096 2   3  2022 .gnupg/
+drwxr-xr-x  3 sun  sun       4096 2  20  2022 Linux_for_Tegra/
+drwxr-xr-x  3 sun  sun       4096 2   3  2022 .local/
+-rw-rw-r--  1 sun  sun          0 10 25 16:41 makefile
+drwx------  5 sun  sun       4096 2   3  2022 .mozilla/
+-rw-r--r--  1 sun  sun        807 2   3  2022 .profile
+-rw-rw-r--  1 sun  sun  161736766 2  23  2022 public_sources.tbz2
+drwx------  3 sun  sun       4096 2   3  2022 snap/
+drwx------  2 sun  sun       4096 2   3  2022 .ssh/
+-rw-r--r--  1 sun  sun          0 2   3  2022 .sudo_as_admin_successful
+-rw-------  1 sun  sun      12288 9  27 16:42 .sum1.sh.swp
+-rw-------  1 sun  sun      12288 9  27 16:39 .sum.sh.swo
+-rw-------  1 sun  sun      12288 9  27 16:36 .sum.sh.swp
+-rwxrwxrwx  1 sun  sun         19 10  4 19:36 sunhang.txt*
+-rw-rw-r--  1 sun  sun        449 10  4 21:43 sunhang.zip
+-rw-rw-r--  1 sun  sun        176 9  27 16:48 sunsum.sh
+-rw-rw-r--  1 sun  sun        145 10 25 16:58 test.c
+-rwxr-xr-x  1 root root     16696 10 11 15:56 testgcc*
+-rw-rw-r--  1 sun  sun         78 10 11 15:55 testgcc.c
+-rw-------  1 sun  sun       1242 10 25 16:59 .viminfo
+-rw-rw-r--  1 sun  sun        183 10 10 19:18 .wget-hsts
+-rw-------  1 sun  sun        130 10 25 16:57 .Xauthority
+sun@sun-virtual-machine:~$ makecat makefile
+sun@sun-virtual-machine:~$ testcat makefilellmaketest.out:test.c
+test.out:test.c
+sun@sun-virtual-machine:~$ make
+make: ***  
+sun@sun-virtual-machine:~$ makfile
+makfile
+sun@sun-virtual-machine:~$ makefile
+makefile
+sun@sun-virtual-machine:~$ cat makefile
+sun@sun-virtual-machine:~$ su
+ 
+su: 
+sun@sun-virtual-machine:~$ 

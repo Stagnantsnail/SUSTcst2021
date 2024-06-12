@@ -1,0 +1,50 @@
+=~=~=~=~=~=~=~=~=~=~=~= MobaXterm log 2023.10.16 11:15:34 =~=~=~=~=~=~=~=~=~=~=~=
+    
+                      MobaXterm Personal Edition v23.2                  
+                   (SSH client, X server and network tools)               
+                                                                          
+      SSH session to sun@192.168.124.128                                 
+        Direct SSH      :                                               
+        SSH compression :                                               
+        SSH-browser     :                                               
+        X11-forwarding  :    (remote display is forwarded through SSH)  
+                                                                          
+      For more info, ctrl+click on help or visit our website.            
+    
+
+Welcome to Ubuntu 20.04.3 LTS (GNU/Linux 5.15.0-83-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+219 updates can be applied immediately.
+60 of these updates are standard security updates.
+To see these additional updates run: apt list --upgradable
+
+Your Hardware Enablement Stack (HWE) is supported until April 2025.
+Last login: Sun Oct 15 10:26:51 2023 from 192.168.124.1
+sun@sun-virtual-machine:~$ ps
+    PID TTY          TIME CMD
+   2714 pts/0    00:00:00 bash
+   5853 pts/0    00:00:00 ps
+sun@sun-virtual-machine:~$ ps aux \| greop vim
+sun         6127  0.0  0.0  12000   648 pts/0    S+   11:24   0:00 grep --color=auto vim
+sun@sun-virtual-machine:~$ kill -l
+ 1) SIGHUP 2) SIGINT 3) SIGQUIT 4) SIGILL 5) SIGTRAP
+ 6) SIGABRT 7) SIGBUS 8) SIGFPE 9) SIGKILL10) SIGUSR1
+11) SIGSEGV12) SIGUSR213) SIGPIPE14) SIGALRM15) SIGTERM
+16) SIGSTKFLT17) SIGCHLD18) SIGCONT19) SIGSTOP20) SIGTSTP
+21) SIGTTIN22) SIGTTOU23) SIGURG24) SIGXCPU25) SIGXFSZ
+26) SIGVTALRM27) SIGPROF28) SIGWINCH29) SIGIO30) SIGPWR
+31) SIGSYS34) SIGRTMIN35) SIGRTMIN+136) SIGRTMIN+237) SIGRTMIN+3
+38) SIGRTMIN+439) SIGRTMIN+540) SIGRTMIN+641) SIGRTMIN+742) SIGRTMIN+8
+43) SIGRTMIN+944) SIGRTMIN+1045) SIGRTMIN+1146) SIGRTMIN+1247) SIGRTMIN+13
+48) SIGRTMIN+1449) SIGRTMIN+1550) SIGRTMAX-1451) SIGRTMAX-1352) SIGRTMAX-12
+53) SIGRTMAX-1154) SIGRTMAX-1055) SIGRTMAX-956) SIGRTMAX-857) SIGRTMAX-7
+58) SIGRTMAX-659) SIGRTMAX-560) SIGRTMAX-461) SIGRTMAX-362) SIGRTMAX-2
+63) SIGRTMAX-164) SIGRTMAX
+sun@sun-virtual-machine:~$ who
+sun      :0           2023-10-16 11:10 (:0)
+sun      pts/0        2023-10-16 11:15 (192.168.124.1)
+sun@sun-virtual-machine:~$ 

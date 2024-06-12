@@ -1,0 +1,2147 @@
+=~=~=~=~=~=~=~=~=~=~=~= MobaXterm log 2023.10.15 10:26:51 =~=~=~=~=~=~=~=~=~=~=~=
+    
+                      MobaXterm Personal Edition v23.2                  
+                   (SSH client, X server and network tools)               
+                                                                          
+      SSH session to sun@192.168.124.128                                 
+        Direct SSH      :                                               
+        SSH compression :                                               
+        SSH-browser     :                                               
+        X11-forwarding  :    (remote display is forwarded through SSH)  
+                                                                          
+      For more info, ctrl+click on help or visit our website.            
+    
+
+Welcome to Ubuntu 20.04.3 LTS (GNU/Linux 5.15.0-83-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+217 updates can be applied immediately.
+58 of these updates are standard security updates.
+To see these additional updates run: apt list --upgradable
+
+Your Hardware Enablement Stack (HWE) is supported until April 2025.
+*** System restart required ***
+Last login: Wed Oct 11 15:55:59 2023 from 192.168.124.1
+sun@sun-virtual-machine:~$ ifconfig
+ens33: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 192.168.124.128  netmask 255.255.255.0  broadcast 192.168.124.255
+        inet6 fe80::964e:4bc1:4db0:bf32  prefixlen 64  scopeid 0x20<link>
+        ether 00:0c:29:b8:e5:1f  txqueuelen 1000  ()
+        RX packets 783579  bytes 1111583321 (1.1 GB)
+        RX errors 1139  dropped 1311  overruns 0  frame 0
+        TX packets 264391  bytes 23597229 (23.5 MB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+        device interrupt 19  base 0x2000  
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  ()
+        RX packets 9336  bytes 831229 (831.2 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 9336  bytes 831229 (831.2 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+sun@sun-virtual-machine:~$ make manuconfig
+make: *** manuconfig 
+sun@sun-virtual-machine:~$ ^C
+sun@sun-virtual-machine:~$ cp /boot/config-5.15.0-46-generic .config
+cp: '/boot/config-5.15.0-46-generic' (stat): 
+sun@sun-virtual-machine:~$ su
+ 
+su: 
+sun@sun-virtual-machine:~$ susudo su
+[sudo] sun  
+root@sun-virtual-machine:/home/sun# cd linux-5.19/
+bash: cd: linux-5.19/: 
+root@sun-virtual-machine:/home/sun# ls
+1      3                          snap         sunsum.sh
+1  .tar      Linux_for_Tegra      sunhang.txt  testgcc
+2          public_sources.tbz2  sunhang.zip  testgcc.c
+root@sun-virtual-machine:/home/sun# cd /boot/linux-6.5.5
+root@sun-virtual-machine:/boot/linux-6.5.5# make manuconfig
+make[2]: *** manuconfig 
+make[1]: *** [/boot/linux-6.5.5/Makefile:705manuconfig]  2
+make: *** [Makefile:234__sub-make]  2
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt install make
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+make  (4.2.1-1.2)
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+ 0  0  0  209 
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install gcc
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+gcc  (4:9.3.0-1ubuntu2)
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+ 0  0  0  209 
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install libncurses5-dev
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+libncurses5-dev  (6.2-0ubuntu2.1)
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+ 0  0  0  209 
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install flex
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+
+  libfl-dev libfl2 libsigsegv2 m4
+
+  bison flex-doc m4-doc
+
+  flex libfl-dev libfl2 libsigsegv2 m4
+ 0  5  0  209 
+ 547 kB 
+ 1,530 kB 
+ [Y/n] y
+
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install flexlibncurses5-devflexmake manuconfig
+make[2]: *** manuconfig 
+make[1]: *** [/boot/linux-6.5.5/Makefile:705manuconfig]  2
+make: *** [Makefile:234__sub-make]  2
+root@sun-virtual-machine:/boot/linux-6.5.5# ^C
+root@sun-virtual-machine:/boot/linux-6.5.5# make distclean
+  CLEAN   scripts/basic
+root@sun-virtual-machine:/boot/linux-6.5.5# cp /boot/config-5.15.0-46-generic .config
+cp: '/boot/config-5.15.0-46-generic' (stat): 
+root@sun-virtual-machine:/boot/linux-6.5.5# cp /boot/config-5.15.0-46-generic .config .config. .configunameuname -srm
+Linux 5.15.0-83-generic x86_64
+root@sun-virtual-machine:/boot/linux-6.5.5# uname -srm
+Linux 5.15.0-83-generic x86_64
+root@sun-virtual-machine:/boot/linux-6.5.5# uname -srmcp /boot/config-5.15.0-46-generi. .config683. .configc .config
+root@sun-virtual-machine:/boot/linux-6.5.5# ls -a .config
+.config
+root@sun-virtual-machine:/boot/linux-6.5.5# make manuconfig
+  HOSTCC  scripts/basic/fixdep
+make[2]: *** manuconfig 
+make[1]: *** [/boot/linux-6.5.5/Makefile:705manuconfig]  2
+make: *** [Makefile:234__sub-make]  2
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt install make
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+make  (4.2.1-1.2)
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+ 0  0  0  209 
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install gcc
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+gcc  (4:9.3.0-1ubuntu2)
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+ 0  0  0  209 
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install libncurses5-dev
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+libncurses5-dev  (6.2-0ubuntu2.1)
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+ 0  0  0  209 
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install flex
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+
+  libfl-dev libfl2 libsigsegv2 m4
+
+  bison flex-doc m4-doc
+
+  flex libfl-dev libfl2 libsigsegv2 m4
+ 0  5  0  209 
+ 547 kB 
+ 1,530 kB 
+ [Y/n] y
+
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install flexlibncurses5-devgcc install makemake manuconfig
+make[2]: *** manuconfig 
+make[1]: *** [/boot/linux-6.5.5/Makefile:705manuconfig]  2
+make: *** [Makefile:234__sub-make]  2
+root@sun-virtual-machine:/boot/linux-6.5.5# root@sun-virtual-machine:/boot/linux-6.5.5# make manuconfig
+make[2]: *** manuconfig 
+make[1]: *** [/boot/linux-6.5.5/Makefile:705manuconfig]  2
+make: *** [Makefile:234__sub-make]  2
+root@sun-virtual-machine:/boot/linux-6.5.5# root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get update
+0% []0% [] []0% [] [] []                                                                 :1 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal InRelease
+                                                                 0% [] []                                            :2 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates InRelease [114 kB]
+0% [2 InRelease 5,147 B/114 kB 5%] [] []0% [2 InRelease 25.9 kB/114 kB 23%] [] []                                                                             0% [] []0% [] []                                            :3 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 Packages [2,888 kB]
+0% [3 Packages 2,425 B/2,888 kB 0%] [] []                                                                             0% [3 Packages 758 kB/2,888 kB 26%] []                                                        0% []0% [3 Packages store 0 B] [] []                                                                   :4 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-backports InRelease [108 kB]
+0% [3 Packages store 0 B] [4 InRelease 1,027 B/108 kB 1%] []                                                                              0% [3 Packages store 0 B] []0% [3 Packages store 0 B] [] []                                                                   :5 http://security.ubuntu.com/ubuntu focal-security InRelease [114 kB]
+0% [3 Packages store 0 B] [] [5 InRelease 12.1 kB/114 kB 11%]                                                                               :6 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main i386 Packages [893 kB]
+0% [3 Packages store 0 B] [6 Packages 7,827 B/893 kB 1%] [5 InRelease 13.5 kB/114 kB 12%]                                                                                         0% [3 Packages store 0 B] [5 InRelease 13.5 kB/114 kB 12%]                                                          :7 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 DEP-11 Metadata [275 kB]
+0% [3 Packages store 0 B] [7 Components-amd64 0 B/275 kB 0%] [5 InRelease 13.5 kB/114 kB 12%]                                                                                             0% [7 Components-amd64 76.3 kB/275 kB 28%] [5 InRelease 13.5 kB/114 kB 12%]0% [6 Packages store 0 B] [7 Components-amd64 76.3 kB/275 kB 28%] [5 InRelease 13.5 kB/114 kB 12%                                                                                                 0% [6 Packages store 0 B] [5 InRelease 13.5 kB/114 kB 12%]                                                          :8 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 c-n-f Metadata [17.1 kB]
+0% [6 Packages store 0 B] [8 Commands-amd64 0 B/17.1 kB 0%] [5 InRelease 13.5 kB/114 kB 12%]                                                                                            0% [6 Packages store 0 B] [5 InRelease 13.5 kB/114 kB 12%]                                                          :9 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/universe amd64 Packages [1,123 kB]
+0% [6 Packages store 0 B] [9 Packages 0 B/1,123 kB 0%] [5 InRelease 13.5 kB/114 kB 12%]                                                                                       0% [9 Packages 100 kB/1,123 kB 9%] [5 InRelease 13.5 kB/114 kB 12%]0% [7 Components-amd64 store 0 B] [9 Packages 100 kB/1,123 kB 9%] [5 InRelease 13.5 kB/114 kB 12%                                                                                                 0% [9 Packages 100 kB/1,123 kB 9%] [5 InRelease 21.8 kB/114 kB 19%]0% [8 Commands-amd64 store 0 B] [9 Packages 100 kB/1,123 kB 9%] [5 InRelease 21.8 kB/114 kB 19%]                                                                                                0% [9 Packages 100 kB/1,123 kB 9%] [5 InRelease 21.8 kB/114 kB 19%]                                                                   0% [5 InRelease 24.5 kB/114 kB 22%]0% [9 Packages store 0 B] [] [5 InRelease 24.5 kB/114 kB 22%]                                                                               :10 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/universe i386 Packages [750 kB]
+0% [9 Packages store 0 B] [10 Packages 0 B/750 kB 0%] [5 InRelease 24.5 kB/114 kB 22%]                                                                                      0% [9 Packages store 0 B] [5 InRelease 30.1 kB/114 kB 26%]                                                          :11 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/universe amd64 DEP-11 Metadata [414 kB]
+0% [9 Packages store 0 B] [11 Components-amd64 0 B/414 kB 0%] [5 InRelease 30.1 kB/114 kB 26%]                                                                                              0% [9 Packages store 0 B] [5 InRelease 41.1 kB/114 kB 36%]                                                          :12 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/universe amd64 c-n-f Metadata [25.6 kB]
+0% [9 Packages store 0 B] [12 Commands-amd64 0 B/25.6 kB 0%] [5 InRelease 41.1 kB/114 kB 36%]                                                                                             0% [9 Packages store 0 B] [5 InRelease 41.1 kB/114 kB 36%]                                                          :13 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/multiverse amd64 DEP-11 Metadata [944 B]
+0% [9 Packages store 0 B] [13 Components-amd64 0 B/944 B 0%] [5 InRelease 41.1 kB/114 kB 36%]                                                                                             0% [9 Packages store 0 B] [5 InRelease 41.1 kB/114 kB 36%]                                                          :14 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-backports/main amd64 DEP-11 Metadata [7,980 B]
+0% [9 Packages store 0 B] [14 Components-amd64 0 B/7,980 B 0%] [5 InRelease 41.1 kB/114 kB 36%]                                                                                               0% [9 Packages store 0 B] [5 InRelease 41.1 kB/114 kB 36%]                                                          :15 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-backports/universe amd64 DEP-11 Metadata [30.6 kB]
+0% [9 Packages store 0 B] [15 Components-amd64 0 B/30.6 kB 0%] [5 InRelease 41.1 kB/114 kB 36%]                                                                                               0% [15 Components-amd64 29.2 kB/30.6 kB 96%] [5 InRelease 41.1 kB/114 kB 36%]0% [10 Packages store 0 B] [15 Components-amd64 29.2 kB/30.6 kB 96%] [5 InRelease 41.1 kB/114 kB                                                                                                  0% [10 Packages store 0 B] [5 InRelease 41.1 kB/114 kB 36%]                                                           0% [5 InRelease 52.1 kB/114 kB 46%]0% [11 Components-amd64 store 0 B] [5 InRelease 52.1 kB/114 kB 46%]                                                                   0% [5 InRelease 65.9 kB/114 kB 58%]0% [12 Commands-amd64 store 0 B] [5 InRelease 65.9 kB/114 kB 58%]                                                                 0% [5 InRelease 65.9 kB/114 kB 58%]0% [13 Components-amd64 store 0 B] [5 InRelease 65.9 kB/114 kB 58%]                                                                   0% [5 InRelease 65.9 kB/114 kB 58%]0% [14 Components-amd64 store 0 B] [5 InRelease 65.9 kB/114 kB 58%]                                                                   0% [5 InRelease 65.9 kB/114 kB 58%]0% [15 Components-amd64 store 0 B] [5 InRelease 65.9 kB/114 kB 58%]                                                                   0% [5 InRelease 65.9 kB/114 kB 58%]                                   0% []66% []               :16 http://security.ubuntu.com/ubuntu focal-security/main i386 Packages [660 kB]
+66% [16 Packages 46.5 kB/660 kB 7%]68% [16 Packages 301 kB/660 kB 46%]                                   70% []70% [16 Packages store 0 B] []                                                70% []                        :17 http://security.ubuntu.com/ubuntu focal-security/main amd64 Packages [2,500 kB]
+70% [17 Packages 0 B/2,500 kB 0%]76% [17 Packages 811 kB/2,500 kB 32%]79% [17 Packages 1,312 kB/2,500 kB 52%]                                       88% []               :18 http://security.ubuntu.com/ubuntu focal-security/main amd64 DEP-11 Metadata [59.9 kB]
+88% [18 Components-amd64 0 B/59.9 kB 0%]88% [17 Packages store 0 B] [18 Components-amd64 28.7 kB/59.9 kB 48%]                                                                     88% [17 Packages store 0 B]                           :19 http://security.ubuntu.com/ubuntu focal-security/main amd64 c-n-f Metadata [13.2 kB]
+88% [17 Packages store 0 B] [19 Commands-amd64 0 B/13.2 kB 0%]                                                              88% [17 Packages store 0 B]                           :20 http://security.ubuntu.com/ubuntu focal-security/universe amd64 Packages [891 kB]
+88% [17 Packages store 0 B] [20 Packages 0 B/891 kB 0%]                                                       94% [17 Packages store 0 B]                           :21 http://security.ubuntu.com/ubuntu focal-security/universe i386 Packages [617 kB]
+94% [17 Packages store 0 B] [21 Packages 0 B/617 kB 0%]                                                       95% [21 Packages 31.4 kB/617 kB 5%]95% [18 Components-amd64 store 0 B] [21 Packages 31.4 kB/617 kB 5%]                                                                   95% [21 Packages 31.4 kB/617 kB 5%]95% [19 Commands-amd64 store 0 B] [21 Packages 31.4 kB/617 kB 5%]                                                                 95% [21 Packages 31.4 kB/617 kB 5%]95% [20 Packages store 0 B] [21 Packages 31.4 kB/617 kB 5%]                                                           95% [21 Packages 31.4 kB/617 kB 5%]                                   99% []                        :22 http://security.ubuntu.com/ubuntu focal-security/universe amd64 DEP-11 Metadata [96.7 kB]
+99% [22 Components-amd64 58.7 kB/96.7 kB 61%]99% [21 Packages store 0 B] [22 Components-amd64 58.7 kB/96.7 kB 61%]                                                                     99% [21 Packages store 0 B] []                                                :23 http://security.ubuntu.com/ubuntu focal-security/universe amd64 c-n-f Metadata [19.2 kB]
+100% [21 Packages store 0 B] [23 Commands-amd64 19.2 kB/19.2 kB 100%]                                                                     100% [21 Packages store 0 B] []                                                 :24 http://security.ubuntu.com/ubuntu focal-security/multiverse amd64 DEP-11 Metadata [940 B]
+                                                 100% [21 Packages store 0 B]100% []                                                                  1,927 kB/s 0100% [22 Components-amd64 store 0 B]                                              1,927 kB/s 0100% []                                                                  1,927 kB/s 0100% [23 Commands-amd64 store 0 B]                                                1,927 kB/s 0100% []                                                                  1,927 kB/s 0100% [24 Components-amd64 store 0 B]                                              1,927 kB/s 0100% []                                                                  1,927 kB/s 0                                                                                                  11.6 MB 6 (1,920 kB/s)
+... 0%... 0%... 0%... 2%... 2%... 4%... 4%... 4%... 4%... 5%... 5%... 5%... 5%... 5%... 5%... 5%... 5%... 5%... 5%... 26%... 26%... 36%... 36%... 37%... 37%... 48%... 48%... 48%... 48%... 48%... 48%... 48%... 48%... 49%... 49%... 55%... 55%... 57%... 57%... 61%... 61%... 67%... 67%... 67%... 67%... 70%... 70%... 72%... 72%... 73%... 74%... 74%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 81%... 81%... 82%... 82%... 86%... 86%... 92%... 92%... 92%... 92%... 94%... 94%... 97%... 97%... 98%... 98%... 99%... 99%... 99%... 99%... 99%... 99%... 99%... 99%... 
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt install make
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+make  (4.2.1-1.2)
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+ 0  0  0  211 
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install gcc
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+gcc  (4:9.3.0-1ubuntu2)
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+ 0  0  0  211 
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install libncurses5-dev
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+libncurses5-dev  (6.2-0ubuntu2.1)
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+ 0  0  0  211 
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install flex
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+
+  libfl-dev libfl2 libsigsegv2 m4
+
+  bison flex-doc m4-doc
+
+  flex libfl-dev libfl2 libsigsegv2 m4
+ 0  5  0  211 
+ 547 kB 
+ 1,530 kB 
+ [Y/n] y
+
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install flexlibncurses5-devgcc install make-get updatemake manuconfig
+make[2]: *** manuconfig 
+make[1]: *** [/boot/linux-6.5.5/Makefile:705manuconfig]  2
+make: *** [Makefile:234__sub-make]  2
+root@sun-virtual-machine:/boot/linux-6.5.5# ls
+arch     CREDITS        fs        ipc      lib          mm      samples   tools
+block    crypto         include   Kbuild   LICENSES     net     scripts   usr
+certs    Documentation  init      Kconfig  MAINTAINERS  README  security  virt
+COPYING  drivers        io_uring  kernel   Makefile     rust    sound
+root@sun-virtual-machine:/boot/linux-6.5.5# lsmake manuconfigsudo apt-get install flexlibncurses5-devgcclibncurses5-devsudo apt-get install gcc install make-get updatemake manuconfigsudo apt-get install flex
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+
+  libfl-dev libfl2 libsigsegv2 m4
+
+  bison flex-doc m4-doc
+
+  flex libfl-dev libfl2 libsigsegv2 m4
+ 0  5  0  211 
+ 547 kB 
+ 1,530 kB 
+ [Y/n] y
+0% []0% []0% [] []                                            :1 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal/main amd64 libsigsegv2 amd64 2.12-2 [13.9 kB]
+2% [1 libsigsegv2 13.5 kB/13.9 kB 97%] []                                                           6% []                       :2 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal/main amd64 m4 amd64 1.4.18-4 [199 kB]
+6% [2 m4 2,427 B/199 kB 1%] []                                                39% []39% []39% []39% []39% []39% []39% []39% []                        39% []               :3 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal/main amd64 flex amd64 2.6.4-6.2 [317 kB]
+39% [3 flex 0 B/317 kB 0%]                          89% []               :4 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal/main amd64 libfl2 amd64 2.6.4-6.2 [11.5 kB]
+89% [4 libfl2 0 B/11.5 kB 0%]                             95% []               :5 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal/main amd64 libfl-dev amd64 2.6.4-6.2 [6,316 B]
+95% [5 libfl-dev 0 B/6,316 B 0%]                                100% []                 547 kB 5 (105 kB/s)
+ libsigsegv2:amd64
+( ... ( ... 5%( ... 10%( ... 15%( ... 20%( ... 25%( ... 30%( ... 35%( ... 40%( ... 45%( ... 50%( ... 55%( ... 60%( ... 65%( ... 70%( ... 75%( ... 80%( ... 85%( ... 90%( ... 95%( ... 100%( ...  191855 )
+ .../libsigsegv2_2.12-2_amd64.deb  ...
+ libsigsegv2:amd64 (2.12-2) ...
+ m4
+ .../archives/m4_1.4.18-4_amd64.deb  ...
+ m4 (1.4.18-4) ...
+ flex
+ .../flex_2.6.4-6.2_amd64.deb  ...
+ flex (2.6.4-6.2) ...
+ libfl2:amd64
+ .../libfl2_2.6.4-6.2_amd64.deb  ...
+ libfl2:amd64 (2.6.4-6.2) ...
+ libfl-dev:amd64
+ .../libfl-dev_2.6.4-6.2_amd64.deb  ...
+ libfl-dev:amd64 (2.6.4-6.2) ...
+ libsigsegv2:amd64 (2.12-2) ...
+ libfl2:amd64 (2.6.4-6.2) ...
+ m4 (1.4.18-4) ...
+ flex (2.6.4-6.2) ...
+ libfl-dev:amd64 (2.6.4-6.2) ...
+ libc-bin (2.31-0ubuntu9.7)  ...
+ man-db (2.9.1-1)  ...
+ install-info (6.7.0.dfsg.2-5)  ...
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install bison
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+
+  bison-doc
+
+  bison
+ 0  1  0  211 
+ 657 kB 
+ 2,028 kB 
+0% []0% []              :1 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal/main amd64 bison amd64 2:3.5.1+dfsg-1 [657 kB]
+1% [1 bison 5,187 B/657 kB 1%]                              100% []                 657 kB 1 (606 kB/s)
+ bison
+( ... ( ... 5%( ... 10%( ... 15%( ... 20%( ... 25%( ... 30%( ... 35%( ... 40%( ... 45%( ... 50%( ... 55%( ... 60%( ... 65%( ... 70%( ... 75%( ... 80%( ... 85%( ... 90%( ... 95%( ... 100%( ...  192012 )
+ .../bison_2%3a3.5.1+dfsg-1_amd64.deb  ...
+ bison (2:3.5.1+dfsg-1) ...
+ bison (2:3.5.1+dfsg-1) ...
+update-alternatives:  /usr/bin/bison.yacc  /usr/bin/yacc (yacc)
+ man-db (2.9.1-1)  ...
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install bisonflexlsmake manuconfig
+make[2]: *** manuconfig 
+make[1]: *** [/boot/linux-6.5.5/Makefile:705manuconfig]  2
+make: *** [Makefile:234__sub-make]  2
+root@sun-virtual-machine:/boot/linux-6.5.5# make manuconfig
+make[2]: *** manuconfig 
+make[1]: *** [/boot/linux-6.5.5/Makefile:705manuconfig]  2
+make: *** [Makefile:234__sub-make]  2
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install libncurses5-dev
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+libncurses5-dev  (6.2-0ubuntu2.1)
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+ 0  0  0  211 
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install libncurses5-devmake manuconfigsudo apt-get install bisonflexlsmake manuconfigsudo apt-get install flexsudo apt-get install gcc
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+gcc  (4:9.3.0-1ubuntu2)
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+ 0  0  0  211 
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install gcclibncurses5-devmake manuconfigsudo apt-get install bisonflexlsmake manuconfigsudo apt-get install flexsudo apt-get install gcc install make
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+make  (4.2.1-1.2)
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+ 0  0  0  211 
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt install make-get install gcclibncurses5-devmake manuconfigsudo apt-get install bisonflexlsmake manuconfigsudo apt-get install flexsudo apt-get install gcc install make-get update
+0% []0% [] [ security.ubuntu.com (91.189.91.81)]                                                                         0% [] [] []                                                                 :1 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal InRelease
+                                                                 0% [] []0% [] [] []                                                                 :2 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates InRelease
+                                                                 0% [] []0% [] []                                            :3 http://security.ubuntu.com/ubuntu focal-security InRelease
+                                            0% []0% []0% []0% []                       0% []              :4 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-backports InRelease
+0% []20% []               ... 0%... 0%... 0%... 2%... 2%... 4%... 4%... 4%... 4%... 5%... 5%... 5%... 5%... 5%... 5%... 5%... 5%... 5%... 5%... 26%... 26%... 36%... 36%... 37%... 37%... 48%... 48%... 48%... 48%... 48%... 48%... 48%... 48%... 49%... 49%... 55%... 55%... 55%... 57%... 57%... 61%... 61%... 67%... 67%... 67%... 67%... 70%... 70%... 72%... 72%... 74%... 74%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 75%... 81%... 81%... 82%... 82%... 86%... 86%... 92%... 92%... 92%... 92%... 94%... 94%... 97%... 97%... 98%... 98%... 99%... 99%... 99%... 99%... 99%... 99%... 99%... 99%... 
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get update install make-get update install make-get install gcclibncurses5-devmake manuconfigsudo apt-get install bisonflexlsmake manuconfigsudo apt-get install flexsudo apt-get install gcc install make-get updatemake manuconfigsudo apt-get install flexlibncurses5-devgcc install makemake manuconfigls -a .configcp /boot/config-5.15.0-83-genericuname -srmcp /boot/config-5.15.0-46-generic .configmake distcleanmanuconfigsudo apt-get install flexlibncurses5-devgcc install makemake manuconfigcd /boot/linux-6.5.5lscd linux-5.19/make manuconfigsudo apt-get install flexlibncurses5-devgcc install make-get install flexlibncurses5-devgcc install make-get updateinstall flexlibncurses5-devgcc install make-get updatecd linux-6.5.5tar xvf linux-6.5.5.tar.xzcd /boottar -xvf gcc-linaro-7.3.1-2018.05-x86_64_aarch64-linux-gnu.tar.xzroot@sun-virtual-machine:/boot/linux-6.5.5# wget http://releases.linaro.org/components/toolchain/binaries/7.3-2018.05/aarch64-linux-gnu/gcc-linaro-7.3.1-2018.05-x86_64_aarch64-linux-gnu.tar.xztar -xvf gcc-linaro-7.3.1-2018.05-x86_64_aarch64-linux-gnu.tar.xzroot@sun-virtual-machine:/boot/linux-6.5.5# CSDNCC 4.0 BY-SA
+CSDNCC 4.0 BY-SAtar -xvf gcc-linaro-7.3.1-2018.05-x86_64_aarch64-linux-gnu.tar.xzroot@sun-virtual-machine:/boot/linux-6.5.5# wget http://releases.linaro.org/components/toolchain/binaries/7.3-2018.05/aarch64-linux-gnu/gcc-linaro-7.3.1-2018.05-x86_64_aarch64-linux-gnu.tar.xztar -xvf gcc-linaro-7.3.1-2018.05-x86_64_aarch64-linux-gnu.tar.xzroot@sun-virtual-machine:/boot/linux-6.5.5# cd /boot
+tar xvf linux-6.5.5.tar.xzcd linux-6.5.5sudo apt-get update install make-get install gcclibncurses5-devflexupdate install make-get install gcclibncurses5-devflex install make-get install gcclibncurses5-devflexmake manuconfigcd linux-5.19/lscd /boot/linux-6.5.5make manuconfigsudo apt install make-get install gcclibncurses5-devflexmake manuconfigdistcleancp /boot/config-5.15.0-46-generic .configuname -srmcp /boot/config-5.15.0-83-generic .configls -a .configmake manuconfigsudo apt install make-get install gcclibncurses5-devflexmake manuconfigsudo apt-get update install make-get install gccsudo apt-get install flexmake manuconfiglssudo apt-get install flexbisonmake manuconfigsudo apt-get install libncurses5-devgcc install make-get updatesudo apt-get update install make-get install gcclibncurses5-devmake manuconfig
+make[2]: *** manuconfig 
+make[1]: *** [/boot/linux-6.5.5/Makefile:705manuconfig]  2
+make: *** [Makefile:234__sub-make]  2
+root@sun-virtual-machine:/boot/linux-6.5.5# ^C
+root@sun-virtual-machine:/boot/linux-6.5.5# ls
+arch     CREDITS        fs        ipc      lib          mm      samples   tools
+block    crypto         include   Kbuild   LICENSES     net     scripts   usr
+certs    Documentation  init      Kconfig  MAINTAINERS  README  security  virt
+COPYING  drivers        io_uring  kernel   Makefile     rust    sound
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install  libncurses5-dev   openssl libssl-dev
+sudo apt-get install libc6-dev
+sudo apt-get install bison
+sudo apt-get install flex
+sudo apt-get install libelf-dev
+sudo apt-get install zlibc minizip
+sudo apt-get install libidn11-dev libidn11
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+libncurses5-dev  (6.2-0ubuntu2.1)
+openssl  (1.1.1f-1ubuntu2.19)
+openssl 
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+
+  libssl-doc
+
+  libssl-dev
+ 0  1  0  211 
+ 1,584 kB 
+ 8,010 kB 
+ [Y/n] 
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install bison
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+bison  (2:3.5.1+dfsg-1)
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+ 0  0  0  211 
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install flex
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+flex  (2.6.4-6.2)
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+ 0  0  0  211 
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install libelf-dev
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+
+  zlib1g-dev
+
+  libelf-dev zlib1g-dev
+ 0  2  0  211 
+ 213 kB 
+ 989 kB 
+ [Y/n] 
+root@sun-virtual-machine:/boot/linux-6.5.5# apt-get install libelf-dev
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+
+  zlib1g-dev
+
+  libelf-dev zlib1g-dev
+ 0  2  0  211 
+ 213 kB 
+ 989 kB 
+ [Y/n] y
+0% []0% [ cn.archive.ubuntu.com (2403:2c80:5::6)]0% [ cn.archive.ubuntu.com (2403:2c80:5::6)]0% [ cn.archive.ubuntu.com (2403:2c80:5::6)]0% [ cn.archive.ubuntu.com (2403:2c80:5::6)]0% [ cn.archive.ubuntu.com (2403:2c80:5::6)]0% [ cn.archive.ubuntu.com (2403:2c80:5::6)]                                                        0% []0% []                       0% []0% []                       :1 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 zlib1g-dev amd64 1:1.2.11.dfsg-2ubuntu1.5 [155 kB]
+5% [1 zlib1g-dev 13.5 kB/155 kB 9%]                                   69% []               :2 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 libelf-dev amd64 0.176-1.1ubuntu0.1 [57.1 kB]
+70% [2 libelf-dev 5,189 B/57.1 kB 9%]                                     100% []                 213 kB 5 (45.7 kB/s)
+ zlib1g-dev:amd64
+( ... ( ... 5%( ... 10%( ... 15%( ... 20%( ... 25%( ... 30%( ... 35%( ... 40%( ... 45%( ... 50%( ... 55%( ... 60%( ... 65%( ... 70%( ... 75%( ... 80%( ... 85%( ... 90%( ... 95%( ... 100%( ...  192107 )
+ .../zlib1g-dev_1%3a1.2.11.dfsg-2ubuntu1.5_amd64.deb  ...
+ zlib1g-dev:amd64 (1:1.2.11.dfsg-2ubuntu1.5) ...
+ libelf-dev:amd64
+ .../libelf-dev_0.176-1.1ubuntu0.1_amd64.deb  ...
+ libelf-dev:amd64 (0.176-1.1ubuntu0.1) ...
+ zlib1g-dev:amd64 (1:1.2.11.dfsg-2ubuntu1.5) ...
+ libelf-dev:amd64 (0.176-1.1ubuntu0.1) ...
+ man-db (2.9.1-1)  ...
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install  libncurses5-dev   openssl libssl-dev
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+libncurses5-dev  (6.2-0ubuntu2.1)
+openssl  (1.1.1f-1ubuntu2.19)
+openssl 
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+
+  libssl-doc
+
+  libssl-dev
+ 0  1  0  211 
+ 1,584 kB 
+ 8,010 kB 
+ [Y/n] y
+0% []0% []0% []                       0% []              :1 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 libssl-dev amd64 1.1.1f-1ubuntu2.19 [1,584 kB]
+1% [1 libssl-dev 10.7 kB/1,584 kB 1%]32% [1 libssl-dev 626 kB/1,584 kB 40%]                                      100% []                 1,584 kB 2 (799 kB/s)
+ libssl-dev:amd64
+( ... ( ... 5%( ... 10%( ... 15%( ... 20%( ... 25%( ... 30%( ... 35%( ... 40%( ... 45%( ... 50%( ... 55%( ... 60%( ... 65%( ... 70%( ... 75%( ... 80%( ... 85%( ... 90%( ... 95%( ... 100%( ...  192148 )
+ .../libssl-dev_1.1.1f-1ubuntu2.19_amd64.deb  ...
+ libssl-dev:amd64 (1.1.1f-1ubuntu2.19) ...
+ libssl-dev:amd64 (1.1.1f-1ubuntu2.19) ...
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install build-essential openssl
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+build-essential  (12.8ubuntu1.1)
+openssl  (1.1.1f-1ubuntu2.19)
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+ 0  0  0  211 
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install pkg-config
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+pkg-config  (0.29.1-0ubuntu4)
+pkg-config 
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+ 0  0  0  211 
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install libc6-dev
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+libc6-dev  (2.31-0ubuntu9.12)
+libc6-dev 
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+ 0  0  0  211 
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install bison
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+bison  (2:3.5.1+dfsg-1)
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+ 0  0  0  211 
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install flex
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+flex  (2.6.4-6.2)
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+ 0  0  0  211 
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install libelf-dev
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+libelf-dev  (0.176-1.1ubuntu0.1)
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+ 0  0  0  211 
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install zlibc minizip
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+
+  libminizip1
+
+  libminizip1 minizip zlibc
+ 0  3  0  211 
+ 96.0 kB 
+ 328 kB 
+ [Y/n] y
+
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install zlibc minizip
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+
+  libminizip1
+
+  libminizip1 minizip zlibc
+ 0  3  0  211 
+ 96.0 kB 
+ 328 kB 
+ [Y/n] y
+0% []0% [ cn.archive.ubuntu.com (2403:2c80:5::6)]0% [ cn.archive.ubuntu.com (2403:2c80:5::6)]                                                        0% []0% []0% []0% []0% []0% []0% []                       0% []0% [ mirrors.tuna.tsinghua.edu.cn] []                                                                   0% [ mirrors.tuna.tsinghua.edu.cn]                                              :1 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal/universe amd64 libminizip1 amd64 1.1-8build1 [20.2 kB]
+                                              11% [1 libminizip1 13.5 kB/20.2 kB 67%]                                       24% []               :2 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal/universe amd64 minizip amd64 1.1-8build1 [11.9 kB]
+26% [2 minizip 2,429 B/11.9 kB 20%]                                   40% []                        :3 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal/universe amd64 zlibc amd64 0.9k-4.3 [63.9 kB]
+41% [3 zlibc 1,266 B/63.9 kB 2%]                                100% []                 96.0 kB 5 (18.3 kB/s)
+ libminizip1:amd64
+( ... ( ... 5%( ... 10%( ... 15%( ... 20%( ... 25%( ... 30%( ... 35%( ... 40%( ... 45%( ... 50%( ... 55%( ... 60%( ... 65%( ... 70%( ... 75%( ... 80%( ... 85%( ... 90%( ... 95%( ... 100%( ...  192265 )
+ .../libminizip1_1.1-8build1_amd64.deb  ...
+ libminizip1:amd64 (1.1-8build1) ...
+ minizip
+ .../minizip_1.1-8build1_amd64.deb  ...
+ minizip (1.1-8build1) ...
+ zlibc
+ .../zlibc_0.9k-4.3_amd64.deb  ...
+ zlibc (0.9k-4.3) ...
+ libminizip1:amd64 (1.1-8build1) ...
+ minizip (1.1-8build1) ...
+ zlibc (0.9k-4.3) ...
+ libc-bin (2.31-0ubuntu9.7)  ...
+ man-db (2.9.1-1)  ...
+ install-info (6.7.0.dfsg.2-5)  ...
+root@sun-virtual-machine:/boot/linux-6.5.5# sudo apt-get install zlibc minizipsudo apt-get install libidn11-dev libidn11
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+libidn11  (1.33-2.2ubuntu2)
+libidn11 
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+
+  libidn11-dev
+ 0  1  0  211 
+ 519 kB 
+ 828 kB 
+ [Y/n] y
+0% []0% []              :1 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal/main amd64 libidn11-dev amd64 1.33-2.2ubuntu2 [519 kB]
+0% [1 libidn11-dev 1,027 B/519 kB 0%]                                     100% []                 519 kB 1 (510 kB/s)
+ libidn11-dev:amd64
+( ... ( ... 5%( ... 10%( ... 15%( ... 20%( ... 25%( ... 30%( ... 35%( ... 40%( ... 45%( ... 50%( ... 55%( ... 60%( ... 65%( ... 70%( ... 75%( ... 80%( ... 85%( ... 90%( ... 95%( ... 100%( ...  192289 )
+ .../libidn11-dev_1.33-2.2ubuntu2_amd64.deb  ...
+ libidn11-dev:amd64 (1.33-2.2ubuntu2) ...
+ libidn11-dev:amd64 (1.33-2.2ubuntu2) ...
+ install-info (6.7.0.dfsg.2-5)  ...
+ man-db (2.9.1-1)  ...
+root@sun-virtual-machine:/boot/linux-6.5.5# make menuconfig
+  HOSTCC  scripts/kconfig/mconf.o
+  HOSTCC  scripts/kconfig/lxdialog/checklist.o
+  HOSTCC  scripts/kconfig/lxdialog/inputbox.o
+  HOSTCC  scripts/kconfig/lxdialog/menubox.o
+  HOSTCC  scripts/kconfig/lxdialog/textbox.o
+  HOSTCC  scripts/kconfig/lxdialog/util.o
+  HOSTCC  scripts/kconfig/lxdialog/yesno.o
+  HOSTCC  scripts/kconfig/confdata.o
+  HOSTCC  scripts/kconfig/expr.o
+  LEX     scripts/kconfig/lexer.lex.c
+  YACC    scripts/kconfig/parser.tab.[ch]
+  HOSTCC  scripts/kconfig/lexer.lex.o
+  HOSTCC  scripts/kconfig/menu.o
+  HOSTCC  scripts/kconfig/parser.tab.o
+  HOSTCC  scripts/kconfig/preprocess.o
+  HOSTCC  scripts/kconfig/symbol.o
+  HOSTCC  scripts/kconfig/util.o
+  HOSTLD  scripts/kconfig/mconf
+.config:434:warning: symbol value 'm' invalid for I8K
+.config:2000:warning: symbol value 'm' invalid for MCTP
+.config:7724:warning: symbol value 'm' invalid for USB_FOTG210_HCD
+.config:7957:warning: symbol value 'm' invalid for USB_FOTG210_UDC
+.config:8862:warning: symbol value 'm' invalid for VIDEO_ZORAN_DC30
+.config:8863:warning: symbol value 'm' invalid for VIDEO_ZORAN_ZR36060
+.config:8864:warning: symbol value 'm' invalid for VIDEO_ZORAN_BUZ
+.config:8865:warning: symbol value 'm' invalid for VIDEO_ZORAN_DC10
+.config:8866:warning: symbol value 'm' invalid for VIDEO_ZORAN_LML33
+.config:8867:warning: symbol value 'm' invalid for VIDEO_ZORAN_LML33R10
+.config:8868:warning: symbol value 'm' invalid for VIDEO_ZORAN_AVS6EYES
+.config:9960:warning: symbol value 'm' invalid for ANDROID_BINDER_IPC
+.config:9961:warning: symbol value 'm' invalid for ANDROID_BINDERFS
+ .config - Linux/x86 6.5.5 Kernel Configuration
+ 
+
+   
+   
+   
+   
+   
+             General setup  --->     
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+   
+   
+   
+   
+    
+        [*] 64-bit kernel
+            Processor type and features  --->
+        [*] Mitigations for speculative execution vulnerabilities  --->
+            Power management and ACPI options  --->
+            Bus options (PCI etc.)  --->
+            Binary Emulations  --->
+        [*] Virtualization  --->
+            General architecture-dependent options  --->
+        [*] Enable loadable module support  --->
+        [*] Enable the block layer  --->
+            Executable file formats  --->
+            Memory Management options  --->
+        [*] Networking support  --->
+            Device Drivers  --->
+            File systems  --->
+            Security options  --->
+        -*- Cryptographic API  --->
+            Library routines  --->
+            Kernel hacking  ---> Linux/x86 6.5.5 Kernel Configuration 
+  Arrow keys navigate the menu.  <Enter> selects submenus ---> (or empty submenus ----).   
+  Highlighted letters are hotkeys.  Pressing <Y> includes, <N> excludes, <M> modularizes   
+  features.  Press <Esc><Esc> to exit, <?> for Help, </> for Search.  Legend: [*] built-in 
+  [ ] excluded  <M> module  < > module capable
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+
+<Select>    < Exit >    < Help >    < Save >    < Load ><Select>    < Exit >< Exit >    < Help >< Help >    < Save >< Save >    < Load >    General setup  --->    General setup  --->    General setup  --->
+[*] 64-bit kernel[*] 64-bit kernel    Processor type and features  --->    Processor type and features  --->[*] 64-bit kernel[*] 64-bit kernel    General setup  ---><Select>< Load ><Select>< Load ><Select>< Load ><Select>< Load ><Select>< Load ><Select>< Load ><Select>< Load >    General setup  --->
+[*] 64-bit kernel<Select>    < Exit >[*] 64-bit kernel    Processor type and features  --->< Exit >    < Help >    Processor type and features  --->
+[*] Mitigations for speculative execution vulnerabilities  --->< Exit >    < Help >< Exit >    < Help >< Help >    < Save >< Save >    < Load >
+
+
+
+
+
+
+
+
+
+
+
+    Enter the name of the configuration file you wish       to load.  Accept the name shown to restore the          configuration you last retrieved.  Leave blank to       abort.                      <  Ok  >< Help >         .config.config:434:warning: symbol value 'm' invalid for I8K
+.config:2000:warning: symbol value 'm' invalid for MCTP
+.config:7724:warning: symbol value 'm' invalid for USB_FOTG210_HCD
+.config:7957:warning: symbol value 'm' invalid for USB_FOTG210_UDC
+.config:8862:warning: symbol value 'm' invalid for VIDEO_ZORAN_DC30
+.config:8863:warning: symbol value 'm' invalid for VIDEO_ZORAN_ZR36060
+.config:8864:warning: symbol value 'm' invalid for VIDEO_ZORAN_BUZ
+.config:8865:warning: symbol value 'm' invalid for VIDEO_ZORAN_DC10
+.config:8866:warning: symbol value 'm' invalid for VIDEO_ZORAN_LML33
+.config:8867:warning: symbol value 'm' invalid for VIDEO_ZORAN_LML33R10
+.config:8868:warning: symbol value 'm' invalid for VIDEO_ZORAN_AVS6EYES
+.config:9960:warning: symbol value 'm' invalid for ANDROID_BINDER_IPC
+.config:9961:warning: symbol value 'm' invalid for ANDROID_BINDERFS
+  
+  
+  
+  
+  
+            General setup  --->     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+  
+  
+  
+  
+
+        [*] 64-bit kernel
+            Processor type and features  --->
+        [*] Mitigations for speculative execution vulnerabilities  --->
+            Power management and ACPI options  --->
+            Bus options (PCI etc.)  --->
+            Binary Emulations  --->
+        [*] Virtualization  --->
+            General architecture-dependent options  --->
+        [*] Enable loadable module support  --->
+        [*] Enable the block layer  --->
+            Executable file formats  --->
+            Memory Management options  --->
+        [*] Networking support  --->
+            Device Drivers  --->
+            File systems  --->
+            Security options  --->
+        -*- Cryptographic API  --->
+            Library routines  --->
+            Kernel hacking  ---> Linux/x86 6.5.5 Kernel Configuration 
+  Arrow keys navigate the menu.  <Enter> selects submenus ---> (or empty submenus ----).   
+  Highlighted letters are hotkeys.  Pressing <Y> includes, <N> excludes, <M> modularizes   
+  features.  Press <Esc><Esc> to exit, <?> for Help, </> for Search.  Legend: [*] built-in 
+  [ ] excluded  <M> module  < > module capable
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+
+<Select>    < Exit >    < Help >    < Save >    < Load ><Select>    < Exit >< Exit >    < Help >< Help >    < Save >
+
+
+
+
+
+
+
+
+
+
+
+    Enter a filename to which this configuration      should be saved as an alternate.  Leave blank to        abort.                          <  Ok  >< Help >         .config
+
+
+
+
+ configuration written to .config           (100%)  < Exit >               
+  
+  
+  
+  
+            General setup  --->     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+                  
+                  
+                  
+                  
+                  
+                  
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+  
+  
+  
+  
+
+        [*] 64-bit kernel
+            Processor type and features  --->
+        [*] Mitigations for speculative execution vulnerabilities  --->
+            Power management and ACPI options  --->
+            Bus options (PCI etc.)  --->
+            Binary Emulations  --->
+        [*] Virtualization  --->
+            General architecture-dependent options  --->
+        [*] Enable loadable module support  --->
+        [*] Enable the block layer  --->
+            Executable file formats  --->
+            Memory Management options  --->
+        [*] Networking support  --->
+            Device Drivers  --->
+            File systems  --->
+            Security options  --->
+        -*- Cryptographic API  --->
+            Library routines  --->
+            Kernel hacking  ---> Linux/x86 6.5.5 Kernel Configuration 
+  Arrow keys navigate the menu.  <Enter> selects submenus ---> (or empty submenus ----).   
+  Highlighted letters are hotkeys.  Pressing <Y> includes, <N> excludes, <M> modularizes   
+  features.  Press <Esc><Esc> to exit, <?> for Help, </> for Search.  Legend: [*] built-in 
+  [ ] excluded  <M> module  < > module capable
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+
+<Select>    < Exit >    < Help >    < Save >    < Load ><Select>    < Exit >
+
+
+
+*** End of the configuration.
+*** Execute 'make' to start the build or try 'make help'.
+
+root@sun-virtual-machine:/boot/linux-6.5.5# make bzImage -j4
+  SYNC    include/config/auto.conf.cmd
+  HOSTCC  scripts/kconfig/conf.o
+  HOSTLD  scripts/kconfig/conf
+  UPD     include/config/kernel.release
+  SYSHDR  arch/x86/include/generated/uapi/asm/unistd_32.h
+  WRAP    arch/x86/include/generated/uapi/asm/bpf_perf_event.h
+  WRAP    arch/x86/include/generated/uapi/asm/errno.h
+  WRAP    arch/x86/include/generated/uapi/asm/fcntl.h
+  WRAP    arch/x86/include/generated/uapi/asm/ioctl.h
+  WRAP    arch/x86/include/generated/uapi/asm/ioctls.h
+  WRAP    arch/x86/include/generated/uapi/asm/ipcbuf.h
+  WRAP    arch/x86/include/generated/uapi/asm/param.h
+  WRAP    arch/x86/include/generated/uapi/asm/poll.h
+  WRAP    arch/x86/include/generated/uapi/asm/resource.h
+  WRAP    arch/x86/include/generated/uapi/asm/socket.h
+  WRAP    arch/x86/include/generated/uapi/asm/sockios.h
+  WRAP    arch/x86/include/generated/uapi/asm/termbits.h
+  WRAP    arch/x86/include/generated/uapi/asm/termios.h
+  WRAP    arch/x86/include/generated/uapi/asm/types.h
+  SYSHDR  arch/x86/include/generated/uapi/asm/unistd_64.h
+  SYSHDR  arch/x86/include/generated/uapi/asm/unistd_x32.h
+  UPD     include/generated/uapi/linux/version.h
+  UPD     include/generated/utsrelease.h
+  SYSTBL  arch/x86/include/generated/asm/syscalls_32.h
+  SYSHDR  arch/x86/include/generated/asm/unistd_32_ia32.h
+  SYSHDR  arch/x86/include/generated/asm/unistd_64_x32.h
+  SYSTBL  arch/x86/include/generated/asm/syscalls_64.h
+  UPD     include/generated/compile.h
+  HYPERCALLS arch/x86/include/generated/asm/xen-hypercalls.h
+  HOSTCC  arch/x86/tools/relocs_32.o
+  HOSTCC  arch/x86/tools/relocs_64.o
+  WRAP    arch/x86/include/generated/asm/early_ioremap.h
+  WRAP    arch/x86/include/generated/asm/export.h
+  WRAP    arch/x86/include/generated/asm/mcs_spinlock.h
+  WRAP    arch/x86/include/generated/asm/irq_regs.h
+  WRAP    arch/x86/include/generated/asm/kmap_size.h
+  WRAP    arch/x86/include/generated/asm/local64.h
+  WRAP    arch/x86/include/generated/asm/mmiowb.h
+  WRAP    arch/x86/include/generated/asm/module.lds.h
+  WRAP    arch/x86/include/generated/asm/rwonce.h
+  WRAP    arch/x86/include/generated/asm/unaligned.h
+  DESCEND objtool
+  HOSTCC  /boot/linux-6.5.5/tools/objtool/fixdep.o
+  HOSTLD  /boot/linux-6.5.5/tools/objtool/fixdep-in.o
+  LINK    /boot/linux-6.5.5/tools/objtool/fixdep
+  DESCEND bpf/resolve_btfids
+  HOSTCC  arch/x86/tools/relocs_common.o
+  MKDIR     /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf/
+  HOSTCC  /boot/linux-6.5.5/tools/bpf/resolve_btfids/fixdep.o
+  HOSTCC  scripts/genksyms/genksyms.o
+  HOSTLD  /boot/linux-6.5.5/tools/bpf/resolve_btfids/fixdep-in.o
+  LINK    /boot/linux-6.5.5/tools/bpf/resolve_btfids/fixdep
+  CC      /boot/linux-6.5.5/tools/objtool/libsubcmd/exec-cmd.o
+  MKDIR     /boot/linux-6.5.5/tools/bpf/resolve_btfids//libsubcmd
+  HOSTLD  arch/x86/tools/relocs
+  CC      /boot/linux-6.5.5/tools/objtool/libsubcmd/help.o
+  GEN     /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf/bpf_helper_defs.h
+  INSTALL /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf//include/bpf/bpf.h
+  INSTALL /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf//include/bpf/libbpf.h
+  INSTALL /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf//include/bpf/btf.h
+  INSTALL /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf//include/bpf/libbpf_common.h
+  INSTALL /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf//include/bpf/libbpf_legacy.h
+  INSTALL /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf//include/bpf/bpf_helpers.h
+  INSTALL /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf//include/bpf/bpf_tracing.h
+  INSTALL /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf//include/bpf/bpf_endian.h
+  INSTALL /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf//include/bpf/bpf_core_read.h
+  INSTALL /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf//include/bpf/skel_internal.h
+  INSTALL /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf//include/bpf/libbpf_version.h
+  INSTALL /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf//include/bpf/usdt.bpf.h
+  INSTALL /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf//include/bpf/bpf_helper_defs.h
+  MKDIR   /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf/staticobjs/
+  CC      /boot/linux-6.5.5/tools/objtool/libsubcmd/pager.o
+  CC      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf/staticobjs/libbpf.o
+  YACC    scripts/genksyms/parse.tab.[ch]
+  CC      /boot/linux-6.5.5/tools/objtool/libsubcmd/parse-options.o
+  CC      /boot/linux-6.5.5/tools/objtool/libsubcmd/run-command.o
+  LEX     scripts/genksyms/lex.lex.c
+  HOSTCC  scripts/genksyms/parse.tab.o
+  HOSTCC  scripts/genksyms/lex.lex.o
+  MKDIR   /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf/staticobjs/
+  CC      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf/staticobjs/bpf.o
+  CC      /boot/linux-6.5.5/tools/objtool/libsubcmd/sigchain.o
+  CC      /boot/linux-6.5.5/tools/objtool/libsubcmd/subcmd-config.o
+  LD      /boot/linux-6.5.5/tools/objtool/libsubcmd/libsubcmd-in.o
+  INSTALL /boot/linux-6.5.5/tools/objtool/libsubcmd/include/subcmd/exec-cmd.h
+  HOSTLD  scripts/genksyms/genksyms
+  INSTALL /boot/linux-6.5.5/tools/objtool/libsubcmd/include/subcmd/help.h
+  INSTALL /boot/linux-6.5.5/tools/objtool/libsubcmd/include/subcmd/pager.h
+  INSTALL /boot/linux-6.5.5/tools/objtool/libsubcmd/include/subcmd/parse-options.h
+  INSTALL /boot/linux-6.5.5/tools/objtool/libsubcmd/include/subcmd/run-command.h
+  AR      /boot/linux-6.5.5/tools/objtool/libsubcmd/libsubcmd.a
+  INSTALL libsubcmd_headers
+  HOSTCC  scripts/selinux/genheaders/genheaders
+  HOSTCC  scripts/selinux/mdp/mdp
+  CC      /boot/linux-6.5.5/tools/objtool/arch/x86/special.o
+  CC      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf/staticobjs/nlattr.o
+  MKDIR   /boot/linux-6.5.5/tools/objtool/arch/x86/lib/
+  GEN     /boot/linux-6.5.5/tools/objtool/arch/x86/lib/inat-tables.c
+  CC      /boot/linux-6.5.5/tools/objtool/arch/x86/decode.o
+  HOSTCC  scripts/kallsyms
+  HOSTCC  scripts/sorttable
+  HOSTCC  scripts/asn1_compiler
+  HOSTCC  scripts/sign-file
+  LD      /boot/linux-6.5.5/tools/objtool/arch/x86/objtool-in.o
+  CC      /boot/linux-6.5.5/tools/objtool/weak.o
+  CC      /boot/linux-6.5.5/tools/objtool/check.o
+  HOSTCC  scripts/insert-sys-cert
+  CC      /boot/linux-6.5.5/tools/objtool/special.o
+  CC      scripts/mod/empty.o
+  CC      /boot/linux-6.5.5/tools/objtool/builtin-check.o
+  HOSTCC  scripts/mod/mk_elfconfig
+  CC      scripts/mod/devicetable-offsets.s
+  CC      /boot/linux-6.5.5/tools/objtool/elf.o
+  MKELF   scripts/mod/elfconfig.h
+  HOSTCC  scripts/mod/modpost.o
+  CC      /boot/linux-6.5.5/tools/objtool/objtool.o
+  UPD     scripts/mod/devicetable-offsets.h
+  HOSTCC  scripts/mod/sumversion.o
+  CC      /boot/linux-6.5.5/tools/objtool/orc_gen.o
+  HOSTCC  scripts/mod/file2alias.o
+  CC      /boot/linux-6.5.5/tools/objtool/orc_dump.o
+  CC      /boot/linux-6.5.5/tools/objtool/libstring.o
+  CC      /boot/linux-6.5.5/tools/objtool/libctype.o
+  CC      /boot/linux-6.5.5/tools/objtool/str_error_r.o
+  CC      /boot/linux-6.5.5/tools/objtool/librbtree.o
+  HOSTLD  scripts/mod/modpost
+  UPD     include/generated/timeconst.h
+  CC      kernel/bounds.s
+  CHKSHA1 include/linux/atomic/atomic-arch-fallback.h
+  CHKSHA1 include/linux/atomic/atomic-instrumented.h
+  CHKSHA1 include/linux/atomic/atomic-long.h
+  UPD     include/generated/bounds.h
+  CC      arch/x86/kernel/asm-offsets.s
+  CC      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf/staticobjs/btf.o
+  LD      /boot/linux-6.5.5/tools/objtool/objtool-in.o
+  LINK    /boot/linux-6.5.5/tools/objtool/objtool
+  CC      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf/staticobjs/libbpf_errno.o
+  CC      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf/staticobjs/str_error.o
+  CC      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf/staticobjs/netlink.o
+  CC      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf/staticobjs/bpf_prog_linfo.o
+  CC      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf/staticobjs/libbpf_probes.o
+  CC      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf/staticobjs/hashmap.o
+  CC      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf/staticobjs/btf_dump.o
+  UPD     include/generated/asm-offsets.h
+  CALL    scripts/checksyscalls.sh
+  CC      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf/staticobjs/ringbuf.o
+  CC      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf/staticobjs/strset.o
+  CC      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf/staticobjs/linker.o
+  CC      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf/staticobjs/gen_loader.o
+  CC      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf/staticobjs/relo_core.o
+  CC      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf/staticobjs/usdt.o
+  CC      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf/staticobjs/zip.o
+  INSTALL libbpf_headers
+  INSTALL /boot/linux-6.5.5/tools/bpf/resolve_btfids/libsubcmd//include/subcmd/exec-cmd.h
+  CC      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libsubcmd/exec-cmd.o
+  INSTALL /boot/linux-6.5.5/tools/bpf/resolve_btfids/libsubcmd//include/subcmd/help.h
+  INSTALL /boot/linux-6.5.5/tools/bpf/resolve_btfids/libsubcmd//include/subcmd/pager.h
+  INSTALL /boot/linux-6.5.5/tools/bpf/resolve_btfids/libsubcmd//include/subcmd/parse-options.h
+  INSTALL /boot/linux-6.5.5/tools/bpf/resolve_btfids/libsubcmd//include/subcmd/run-command.h
+  INSTALL libsubcmd_headers
+  CC      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libsubcmd/help.o
+  CC      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libsubcmd/pager.o
+  LD      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf/staticobjs/libbpf-in.o
+  LINK    /boot/linux-6.5.5/tools/bpf/resolve_btfids/libbpf/libbpf.a
+  CC      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libsubcmd/parse-options.o
+  CC      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libsubcmd/run-command.o
+  CC      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libsubcmd/sigchain.o
+  CC      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libsubcmd/subcmd-config.o
+  LD      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libsubcmd/libsubcmd-in.o
+  AR      /boot/linux-6.5.5/tools/bpf/resolve_btfids/libsubcmd/libsubcmd.a
+  HOSTCC  /boot/linux-6.5.5/tools/bpf/resolve_btfids/main.o
+  HOSTCC  /boot/linux-6.5.5/tools/bpf/resolve_btfids/rbtree.o
+  HOSTCC  /boot/linux-6.5.5/tools/bpf/resolve_btfids/zalloc.o
+  HOSTCC  /boot/linux-6.5.5/tools/bpf/resolve_btfids/string.o
+  HOSTCC  /boot/linux-6.5.5/tools/bpf/resolve_btfids/ctype.o
+  HOSTCC  /boot/linux-6.5.5/tools/bpf/resolve_btfids/str_error_r.o
+  HOSTLD  /boot/linux-6.5.5/tools/bpf/resolve_btfids/resolve_btfids-in.o
+  LINK     resolve_btfids
+  CC      init/main.o
+  HOSTCC  usr/gen_init_cpio
+  CC      arch/x86/coco/core.o
+  CC      kernel/sched/core.o
+  GEN     usr/initramfs_data.cpio
+  AR      arch/x86/coco/built-in.a
+  COPY    usr/initramfs_inc_data
+  AS      usr/initramfs_data.o
+  AR      usr/built-in.a
+  CC      arch/x86/entry/vdso/vma.o
+make[3]: *** debian/canonical-certs.pemcerts/x509_certificate_list  
+make[3]: *** ....
+  CC      certs/system_keyring.o
+make[2]: *** [scripts/Makefile.build:480certs]  2
+make[2]: *** ....
+  CC      arch/x86/entry/vsyscall/vsyscall_64.o
+  CC      arch/x86/entry/vdso/extable.o
+  CC      arch/x86/entry/vdso/vdso32-setup.o
+  AS      arch/x86/entry/vsyscall/vsyscall_emu_64.o
+  UPD     init/utsversion-tmp.h
+  AR      arch/x86/entry/vsyscall/built-in.a
+  AS      arch/x86/entry/entry.o
+  CC      init/do_mounts.o
+  LDS     arch/x86/entry/vdso/vdso.lds
+  AS      arch/x86/entry/vdso/vdso-note.o
+  CC      arch/x86/entry/vdso/vclock_gettime.o
+  AS      arch/x86/entry/entry_64.o
+  CC      arch/x86/entry/vdso/vgetcpu.o
+  CC      arch/x86/entry/syscall_64.o
+  AS      arch/x86/entry/vdso/vsgx.o
+  HOSTCC  arch/x86/entry/vdso/vdso2c
+  CC      init/do_mounts_initrd.o
+  LDS     arch/x86/entry/vdso/vdso32/vdso32.lds
+  AS      arch/x86/entry/vdso/vdso32/note.o
+  AS      arch/x86/entry/vdso/vdso32/system_call.o
+  CC      arch/x86/entry/common.o
+  AS      arch/x86/entry/vdso/vdso32/sigreturn.o
+  CC      arch/x86/entry/vdso/vdso32/vclock_gettime.o
+  CC      init/initramfs.o
+  CC      arch/x86/entry/vdso/vdso32/vgetcpu.o
+  AS      arch/x86/entry/thunk_64.o
+  VDSO    arch/x86/entry/vdso/vdso64.so.dbg
+  VDSO    arch/x86/entry/vdso/vdso32.so.dbg
+  OBJCOPY arch/x86/entry/vdso/vdso64.so
+  OBJCOPY arch/x86/entry/vdso/vdso32.so
+  VDSO2C  arch/x86/entry/vdso/vdso-image-64.c
+  VDSO2C  arch/x86/entry/vdso/vdso-image-32.c
+  CC      arch/x86/entry/vdso/vdso-image-64.o
+  AS      arch/x86/entry/entry_64_compat.o
+  CC      arch/x86/entry/vdso/vdso-image-32.o
+  CC      arch/x86/entry/syscall_32.o
+  CC      init/calibrate.o
+  AR      arch/x86/entry/vdso/built-in.a
+  CC      init/init_task.o
+  CC      init/version.o
+  AR      arch/x86/entry/built-in.a
+  CC      arch/x86/events/amd/core.o
+  CC      arch/x86/events/amd/lbr.o
+  AR      init/built-in.a
+  CC      arch/x86/events/amd/ibs.o
+  CC      arch/x86/events/amd/iommu.o
+  CC      arch/x86/events/intel/core.o
+  CC      arch/x86/events/intel/bts.o
+  AR      arch/x86/events/amd/built-in.a
+  CC      arch/x86/events/zhaoxin/core.o
+  CC      arch/x86/events/intel/ds.o
+  CC      kernel/sched/fair.o
+  AR      arch/x86/events/zhaoxin/built-in.a
+  CC      arch/x86/events/core.o
+  CC      arch/x86/events/intel/knc.o
+  CC      arch/x86/events/intel/lbr.o
+  CC      arch/x86/events/intel/p4.o
+  CC      arch/x86/events/probe.o
+  CC      arch/x86/events/intel/p6.o
+  CC      arch/x86/events/utils.o
+  CC      arch/x86/events/msr.o
+  CC      arch/x86/events/intel/pt.o
+  CC      arch/x86/events/intel/uncore.o
+  CC      kernel/sched/build_policy.o
+  CC      arch/x86/events/intel/uncore_nhmex.o
+  CC      kernel/sched/build_utility.o
+  CC      arch/x86/events/intel/uncore_snb.o
+  CC      arch/x86/events/intel/uncore_snbep.o
+  CC      arch/x86/events/intel/uncore_discovery.o
+  CC      arch/x86/xen/enlighten.o
+  AR      arch/x86/events/intel/built-in.a
+  AR      arch/x86/events/built-in.a
+  CC      arch/x86/xen/mmu.o
+  CC      arch/x86/xen/time.o
+  CC      arch/x86/xen/grant-table.o
+  CC      arch/x86/xen/suspend.o
+  CC      arch/x86/xen/enlighten_hvm.o
+  CC      arch/x86/xen/mmu_hvm.o
+  CC      arch/x86/xen/suspend_hvm.o
+  CC      arch/x86/xen/platform-pci-unplug.o
+  CC      arch/x86/platform/pvh/enlighten.o
+  AS      arch/x86/platform/pvh/head.o
+  CC      arch/x86/xen/setup.o
+  AR      arch/x86/platform/pvh/built-in.a
+  CC      arch/x86/xen/apic.o
+  CC      arch/x86/xen/pmu.o
+  AR      kernel/sched/built-in.a
+  CC      kernel/locking/mutex.o
+  CC      arch/x86/xen/suspend_pv.o
+  CC      arch/x86/xen/p2m.o
+  CC      kernel/locking/semaphore.o
+  CC      arch/x86/xen/enlighten_pv.o
+  CC      kernel/locking/rwsem.o
+  CC      arch/x86/xen/mmu_pv.o
+  CC      kernel/locking/percpu-rwsem.o
+  CC      kernel/locking/spinlock.o
+  CC      kernel/locking/osq_lock.o
+  CC      arch/x86/xen/irq.o
+  CC      kernel/locking/qspinlock.o
+  CC      arch/x86/xen/multicalls.o
+  AS      arch/x86/xen/xen-asm.o
+  CC      arch/x86/xen/enlighten_pvh.o
+  CC      arch/x86/xen/trace.o
+  CC      kernel/locking/rtmutex_api.o
+  CC      arch/x86/xen/smp.o
+  CC      kernel/locking/qrwlock.o
+  CC      arch/x86/xen/smp_pv.o
+  CC      arch/x86/xen/smp_hvm.o
+  CC      arch/x86/xen/spinlock.o
+  AR      kernel/locking/built-in.a
+  CC      kernel/power/qos.o
+  CC      arch/x86/xen/vga.o
+  CC      arch/x86/xen/efi.o
+  CC      kernel/printk/printk.o
+  CC      kernel/printk/printk_safe.o
+  AR      arch/x86/xen/built-in.a
+  CC      arch/x86/hyperv/hv_init.o
+  CC      kernel/power/main.o
+  CC      kernel/printk/printk_ringbuffer.o
+  CC      arch/x86/hyperv/mmu.o
+  CC      kernel/power/console.o
+  CC      kernel/printk/sysctl.o
+  CC      kernel/power/process.o
+  AR      kernel/printk/built-in.a
+  CC      kernel/irq/irqdesc.o
+  CC      kernel/power/suspend.o
+  CC      arch/x86/hyperv/nested.o
+  CC      kernel/power/hibernate.o
+  CC      kernel/irq/handle.o
+  CC      arch/x86/hyperv/irqdomain.o
+  CC      kernel/irq/manage.o
+  CC      kernel/irq/spurious.o
+  CC      kernel/power/snapshot.o
+  CC      kernel/irq/resend.o
+  CC      arch/x86/hyperv/ivm.o
+  CC      kernel/irq/chip.o
+  CC      arch/x86/hyperv/hv_apic.o
+  CC      arch/x86/hyperv/hv_proc.o
+  CC      kernel/power/swap.o
+  CC      kernel/irq/dummychip.o
+  CC      arch/x86/hyperv/hv_spinlock.o
+  CC      kernel/irq/devres.o
+  CC      kernel/power/user.o
+  AR      arch/x86/hyperv/built-in.a
+  CC      arch/x86/realmode/init.o
+  CC      kernel/irq/generic-chip.o
+  CC      kernel/power/wakelock.o
+  AS      arch/x86/realmode/rm/header.o
+  AS      arch/x86/realmode/rm/trampoline_64.o
+  AS      arch/x86/realmode/rm/stack.o
+  CC      kernel/power/poweroff.o
+  AS      arch/x86/realmode/rm/reboot.o
+  AS      arch/x86/realmode/rm/wakeup_asm.o
+  CC      kernel/power/energy_model.o
+  CC      arch/x86/realmode/rm/wakemain.o
+  CC      arch/x86/realmode/rm/video-mode.o
+  AS      arch/x86/realmode/rm/copy.o
+  CC      kernel/irq/autoprobe.o
+  AS      arch/x86/realmode/rm/bioscall.o
+  CC      kernel/irq/irqdomain.o
+  CC      arch/x86/realmode/rm/regs.o
+  CC      arch/x86/realmode/rm/video-vga.o
+  CC      arch/x86/realmode/rm/video-vesa.o
+  CC      arch/x86/realmode/rm/video-bios.o
+  PASYMS  arch/x86/realmode/rm/pasyms.h
+  AR      kernel/power/built-in.a
+  LDS     arch/x86/realmode/rm/realmode.lds
+  LD      arch/x86/realmode/rm/realmode.elf
+  CC      kernel/rcu/update.o
+  RELOCS  arch/x86/realmode/rm/realmode.relocs
+  OBJCOPY arch/x86/realmode/rm/realmode.bin
+  AS      arch/x86/realmode/rmpiggy.o
+  CC      kernel/irq/proc.o
+  AR      arch/x86/realmode/built-in.a
+  CC      arch/x86/kernel/fpu/init.o
+  CC      kernel/irq/migration.o
+  CC      arch/x86/kernel/fpu/bugs.o
+  CC      arch/x86/kernel/fpu/core.o
+  CC      arch/x86/kernel/fpu/regset.o
+  CC      kernel/irq/cpuhotplug.o
+  CC      kernel/rcu/sync.o
+  CC      kernel/irq/pm.o
+  CC      kernel/rcu/srcutree.o
+  CC      arch/x86/kernel/fpu/signal.o
+  CC      arch/x86/kernel/fpu/xstate.o
+  CC      kernel/irq/msi.o
+  CC      kernel/irq/affinity.o
+  CC      kernel/rcu/tree.o
+  CC      kernel/irq/matrix.o
+  AR      arch/x86/kernel/fpu/built-in.a
+  CC      kernel/rcu/rcu_segcblist.o
+  CC      arch/x86/kernel/cpu/mce/core.o
+  AR      kernel/irq/built-in.a
+  CC      kernel/livepatch/core.o
+  CC      kernel/livepatch/patch.o
+  CC      kernel/livepatch/shadow.o
+  CC      kernel/livepatch/state.o
+  CC      arch/x86/kernel/cpu/mce/severity.o
+  CC      kernel/livepatch/transition.o
+  CC      arch/x86/kernel/cpu/mce/genpool.o
+  CC      arch/x86/kernel/cpu/mce/intel.o
+  AR      kernel/rcu/built-in.a
+  CC      kernel/dma/mapping.o
+  CC      arch/x86/kernel/cpu/mce/amd.o
+  CC      arch/x86/kernel/cpu/mce/threshold.o
+  AR      kernel/livepatch/built-in.a
+  CC      kernel/entry/common.o
+  CC      arch/x86/kernel/cpu/mce/apei.o
+  CC      kernel/dma/direct.o
+  CC      kernel/entry/syscall_user_dispatch.o
+  CC      arch/x86/kernel/cpu/mce/dev-mcelog.o
+  CC      kernel/entry/kvm.o
+  CC      kernel/dma/ops_helpers.o
+  CC      kernel/dma/dummy.o
+  CC      kernel/dma/swiotlb.o
+  CC      kernel/dma/pool.o
+  AR      arch/x86/kernel/cpu/mce/built-in.a
+  CC      arch/x86/kernel/cpu/mtrr/mtrr.o
+  AR      kernel/entry/built-in.a
+  CC      kernel/module/main.o
+  CC      kernel/module/strict_rwx.o
+  CC      kernel/module/kmod.o
+  CC      arch/x86/kernel/cpu/mtrr/if.o
+  CC      kernel/dma/remap.o
+  CC      arch/x86/kernel/cpu/mtrr/generic.o
+  AR      kernel/dma/built-in.a
+  CC      arch/x86/kernel/cpu/mtrr/cleanup.o
+  CC      kernel/time/time.o
+  CC      kernel/time/timer.o
+  CC      kernel/module/signing.o
+  AR      arch/x86/kernel/cpu/mtrr/built-in.a
+  CC      arch/x86/kernel/cpu/microcode/core.o
+  CC      kernel/module/livepatch.o
+  CC      kernel/time/hrtimer.o
+  CC      arch/x86/kernel/cpu/microcode/intel.o
+  CC      kernel/module/tree_lookup.o
+  CC      arch/x86/kernel/cpu/microcode/amd.o
+  CC      kernel/module/kallsyms.o
+  CC      kernel/module/procfs.o
+  CC      kernel/time/timekeeping.o
+  AR      arch/x86/kernel/cpu/microcode/built-in.a
+  CC      arch/x86/kernel/cpu/resctrl/core.o
+  CC      kernel/module/sysfs.o
+  CC      kernel/module/kdb.o
+  CC      kernel/module/version.o
+  CC      arch/x86/kernel/cpu/sgx/driver.o
+  CC      arch/x86/kernel/cpu/resctrl/rdtgroup.o
+  CC      kernel/time/ntp.o
+  AR      kernel/module/built-in.a
+  CC      kernel/futex/core.o
+  CC      arch/x86/kernel/cpu/sgx/encl.o
+  CC      kernel/time/clocksource.o
+  CC      kernel/futex/syscalls.o
+  CC      arch/x86/kernel/cpu/resctrl/monitor.o
+  CC      arch/x86/kernel/cpu/sgx/ioctl.o
+  CC      kernel/time/jiffies.o
+  CC      arch/x86/kernel/cpu/resctrl/ctrlmondata.o
+  CC      kernel/futex/pi.o
+  CC      kernel/time/timer_list.o
+  CC      arch/x86/kernel/cpu/resctrl/pseudo_lock.o
+  CC      kernel/futex/requeue.o
+  CC      arch/x86/kernel/cpu/sgx/main.o
+  CC      kernel/time/timeconv.o
+  CC      kernel/futex/waitwake.o
+  CC      kernel/time/timecounter.o
+  AR      arch/x86/kernel/cpu/resctrl/built-in.a
+  CC      arch/x86/kernel/cpu/cacheinfo.o
+  CC      kernel/time/alarmtimer.o
+  AR      kernel/futex/built-in.a
+  CC      kernel/cgroup/cgroup.o
+  CC      arch/x86/kernel/cpu/sgx/virt.o
+  CC      kernel/cgroup/rstat.o
+  CC      kernel/time/posix-timers.o
+  AR      arch/x86/kernel/cpu/sgx/built-in.a
+  CC      arch/x86/kernel/cpu/scattered.o
+  CC      kernel/cgroup/namespace.o
+  CC      arch/x86/kernel/cpu/topology.o
+  CC      kernel/time/posix-cpu-timers.o
+  CC      arch/x86/kernel/cpu/common.o
+  CC      kernel/cgroup/cgroup-v1.o
+  CC      kernel/time/posix-clock.o
+  CC      kernel/cgroup/freezer.o
+  CC      arch/x86/kernel/cpu/rdrand.o
+  CC      arch/x86/kernel/cpu/match.o
+  CC      kernel/cgroup/legacy_freezer.o
+  CC      kernel/time/itimer.o
+  CC      kernel/cgroup/pids.o
+  CC      arch/x86/kernel/cpu/bugs.o
+  CC      kernel/cgroup/rdma.o
+  CC      arch/x86/kernel/cpu/aperfmperf.o
+  CC      kernel/time/clockevents.o
+  CC      kernel/cgroup/cpuset.o
+  CC      kernel/cgroup/misc.o
+  CC      kernel/time/tick-common.o
+  CC      arch/x86/kernel/cpu/cpuid-deps.o
+  CC      arch/x86/kernel/cpu/umwait.o
+  CC      arch/x86/kernel/cpu/proc.o
+  CC      kernel/time/tick-broadcast.o
+  MKCAP   arch/x86/kernel/cpu/capflags.c
+  CC      arch/x86/kernel/cpu/powerflags.o
+  CC      arch/x86/kernel/cpu/feat_ctl.o
+  AR      kernel/cgroup/built-in.a
+  CC      arch/x86/kernel/cpu/intel.o
+  CC      kernel/debug/kdb/kdb_io.o
+  CC      kernel/time/tick-broadcast-hrtimer.o
+  CC      kernel/time/tick-oneshot.o
+  CC      kernel/debug/kdb/kdb_main.o
+  CC      arch/x86/kernel/cpu/intel_pconfig.o
+  CC      kernel/time/tick-sched.o
+  CC      kernel/debug/kdb/kdb_support.o
+  CC      kernel/debug/kdb/kdb_bt.o
+  GENKDB  kernel/debug/kdb/gen-kdb_cmds.c
+  CC      kernel/debug/kdb/kdb_bp.o
+  CC      kernel/time/vsyscall.o
+  CC      kernel/debug/kdb/kdb_debugger.o
+  CC      kernel/time/timekeeping_debug.o
+  CC      kernel/debug/kdb/kdb_keyboard.o
+  CC      kernel/time/namespace.o
+  CC      kernel/debug/kdb/gen-kdb_cmds.o
+  CC      arch/x86/kernel/cpu/tsx.o
+  AR      kernel/debug/kdb/built-in.a
+  CC      kernel/debug/debug_core.o
+  AR      kernel/time/built-in.a
+  CC      kernel/debug/gdbstub.o
+  CC      arch/x86/kernel/cpu/intel_epb.o
+  CC      arch/x86/kernel/cpu/amd.o
+  CC      arch/x86/kernel/cpu/hygon.o
+  AR      kernel/debug/built-in.a
+  CC      kernel/trace/trace_clock.o
+  CC      arch/x86/kernel/cpu/centaur.o
+  CC      kernel/trace/ftrace.o
+  CC      arch/x86/kernel/cpu/zhaoxin.o
+  CC      arch/x86/kernel/cpu/perfctr-watchdog.o
+  CC      arch/x86/kernel/cpu/vmware.o
+  CC      arch/x86/kernel/cpu/hypervisor.o
+  CC      kernel/trace/ring_buffer.o
+  CC      kernel/trace/trace.o
+  CC      arch/x86/kernel/cpu/mshyperv.o
+  CC      arch/x86/kernel/cpu/acrn.o
+  CC      kernel/trace/trace_output.o
+  CC      kernel/trace/trace_seq.o
+  CC      kernel/trace/trace_stat.o
+  CC      kernel/trace/trace_printk.o
+  CC      kernel/trace/pid_list.o
+  CC      kernel/trace/tracing_map.o
+  CC      kernel/trace/trace_sched_switch.o
+  CC      kernel/trace/trace_functions.o
+  CC      kernel/trace/trace_sched_wakeup.o
+  CC      kernel/trace/trace_hwlat.o
+  CC      kernel/trace/trace_osnoise.o
+  CC      kernel/trace/trace_nop.o
+  CC      kernel/trace/trace_stack.o
+  CC      kernel/trace/trace_mmiotrace.o
+  CC      kernel/trace/trace_functions_graph.o
+  CC      kernel/trace/blktrace.o
+  CC      kernel/trace/fgraph.o
+  CC      kernel/trace/trace_events.o
+  CC      arch/x86/kernel/cpu/capflags.o
+  AR      arch/x86/kernel/cpu/built-in.a
+  CC      arch/x86/kernel/acpi/boot.o
+  CC      kernel/trace/trace_export.o
+  CC      arch/x86/kernel/acpi/sleep.o
+  CC      kernel/trace/trace_syscalls.o
+  AS      arch/x86/kernel/acpi/wakeup_64.o
+  CC      arch/x86/kernel/acpi/apei.o
+  CC      arch/x86/kernel/acpi/cppc.o
+  CC      kernel/trace/trace_event_perf.o
+  CC      arch/x86/kernel/acpi/cstate.o
+  CC      kernel/trace/trace_events_filter.o
+  CC      kernel/trace/trace_events_trigger.o
+  AR      arch/x86/kernel/acpi/built-in.a
+  CC      arch/x86/kernel/apic/apic.o
+  CC      arch/x86/kernel/apic/apic_common.o
+  CC      arch/x86/kernel/apic/apic_noop.o
+  CC      kernel/trace/trace_eprobe.o
+  CC      arch/x86/kernel/apic/ipi.o
+  CC      arch/x86/kernel/apic/vector.o
+  CC      kernel/trace/trace_events_inject.o
+  CC      arch/x86/kernel/apic/hw_nmi.o
+  CC      arch/x86/kernel/apic/io_apic.o
+  CC      kernel/trace/trace_events_synth.o
+  CC      arch/x86/kernel/apic/msi.o
+  CC      arch/x86/kernel/apic/apic_numachip.o
+  CC      arch/x86/kernel/apic/x2apic_uv_x.o
+  CC      kernel/trace/trace_events_hist.o
+  CC      arch/x86/kernel/apic/x2apic_phys.o
+  CC      arch/x86/kernel/apic/x2apic_cluster.o
+  CC      arch/x86/kernel/apic/apic_flat_64.o
+  CC      kernel/trace/bpf_trace.o
+  CC      kernel/trace/trace_kprobe.o
+  CC      arch/x86/kernel/apic/probe_64.o
+  AR      arch/x86/kernel/apic/built-in.a
+  CC      arch/x86/kernel/kprobes/core.o
+  CC      arch/x86/kernel/kprobes/opt.o
+  CC      kernel/trace/error_report-traces.o
+  CC      arch/x86/kernel/kprobes/ftrace.o
+  CC      kernel/trace/power-traces.o
+  CC      kernel/trace/rpm-traces.o
+  CC      kernel/trace/trace_kdb.o
+  AR      arch/x86/kernel/kprobes/built-in.a
+  LDS     arch/x86/kernel/vmlinux.lds
+  AS      arch/x86/kernel/head_64.o
+  CC      arch/x86/kernel/head64.o
+  CC      kernel/trace/trace_dynevent.o
+  CC      kernel/trace/trace_probe.o
+  CC      kernel/trace/trace_uprobe.o
+  CC      arch/x86/kernel/ebda.o
+  CC      kernel/trace/trace_boot.o
+  CC      arch/x86/kernel/platform-quirks.o
+  CC      kernel/trace/rethook.o
+  CC      arch/x86/kernel/process_64.o
+  CC      arch/x86/kernel/signal.o
+  CC      arch/x86/kernel/signal_64.o
+  AR      kernel/trace/built-in.a
+  CC      kernel/bpf/core.o
+  CC      arch/x86/kernel/traps.o
+  CC      arch/x86/kernel/idt.o
+  CC      arch/x86/kernel/irq.o
+  CC      arch/x86/kernel/irq_64.o
+  CC      arch/x86/kernel/dumpstack_64.o
+  CC      arch/x86/kernel/time.o
+  CC      arch/x86/kernel/ioport.o
+  CC      arch/x86/kernel/dumpstack.o
+  CC      arch/x86/kernel/nmi.o
+  CC      kernel/bpf/syscall.o
+  CC      arch/x86/kernel/ldt.o
+  CC      arch/x86/kernel/setup.o
+  CC      arch/x86/kernel/x86_init.o
+  CC      arch/x86/kernel/i8259.o
+  CC      kernel/bpf/verifier.o
+  CC      arch/x86/kernel/irqinit.o
+  CC      arch/x86/kernel/jump_label.o
+  CC      arch/x86/kernel/irq_work.o
+  CC      arch/x86/kernel/probe_roms.o
+  CC      arch/x86/kernel/sys_ia32.o
+  CC      kernel/bpf/inode.o
+  CC      kernel/bpf/helpers.o
+  CC      arch/x86/kernel/signal_32.o
+  CC      arch/x86/kernel/sys_x86_64.o
+  CC      kernel/bpf/tnum.o
+  CC      arch/x86/kernel/espfix_64.o
+  CC      arch/x86/kernel/ksysfs.o
+  CC      arch/x86/kernel/bootflag.o
+  CC      arch/x86/kernel/e820.o
+  CC      arch/x86/kernel/pci-dma.o
+  CC      arch/x86/kernel/quirks.o
+  CC      arch/x86/kernel/topology.o
+  CC      kernel/bpf/log.o
+  CC      kernel/bpf/bpf_iter.o
+  CC      arch/x86/kernel/kdebugfs.o
+  CC      arch/x86/kernel/alternative.o
+  CC      arch/x86/kernel/i8253.o
+  CC      arch/x86/kernel/hw_breakpoint.o
+  CC      arch/x86/kernel/tsc.o
+  CC      kernel/bpf/map_iter.o
+  CC      arch/x86/kernel/tsc_msr.o
+  CC      arch/x86/kernel/io_delay.o
+  CC      kernel/bpf/task_iter.o
+  CC      arch/x86/kernel/rtc.o
+  CC      kernel/bpf/prog_iter.o
+  CC      arch/x86/kernel/resource.o
+  AS      arch/x86/kernel/irqflags.o
+  CC      arch/x86/kernel/static_call.o
+  CC      kernel/bpf/link_iter.o
+  CC      kernel/bpf/hashtab.o
+  CC      kernel/bpf/arraymap.o
+  CC      arch/x86/kernel/process.o
+  CC      arch/x86/kernel/ptrace.o
+  CC      arch/x86/kernel/tls.o
+  CC      arch/x86/kernel/step.o
+  CC      arch/x86/kernel/tboot.o
+  CC      kernel/bpf/percpu_freelist.o
+  CC      arch/x86/kernel/i8237.o
+  CC      arch/x86/kernel/stacktrace.o
+  CC      kernel/bpf/bpf_lru_list.o
+  CC      arch/x86/kernel/reboot.o
+  CC      kernel/events/core.o
+  CC      kernel/events/ring_buffer.o
+  CC      kernel/bpf/lpm_trie.o
+  CC      arch/x86/kernel/early-quirks.o
+  CC      kernel/bpf/map_in_map.o
+  CC      kernel/events/callchain.o
+  CC      kernel/bpf/bloom_filter.o
+  CC      kernel/events/hw_breakpoint.o
+  CC      arch/x86/kernel/smp.o
+  CC      kernel/bpf/local_storage.o
+  CC      arch/x86/kernel/smpboot.o
+  CC      kernel/events/uprobes.o
+  CC      kernel/bpf/queue_stack_maps.o
+  CC      kernel/bpf/ringbuf.o
+  CC      arch/x86/kernel/tsc_sync.o
+  CC      arch/x86/kernel/setup_percpu.o
+  CC      arch/x86/kernel/mpparse.o
+  CC      kernel/bpf/bpf_local_storage.o
+  CC      arch/x86/kernel/ftrace.o
+  AR      kernel/events/built-in.a
+  CC      kernel/fork.o
+  AS      arch/x86/kernel/ftrace_64.o
+  CC      kernel/bpf/bpf_task_storage.o
+  CC      kernel/exec_domain.o
+  CC      arch/x86/kernel/trace_clock.o
+  CC      arch/x86/kernel/trace.o
+  CC      kernel/panic.o
+  CC      kernel/bpf/bpf_inode_storage.o
+  CC      arch/x86/kernel/rethook.o
+  CC      arch/x86/kernel/crash_core_64.o
+  CC      kernel/cpu.o
+  CC      kernel/bpf/disasm.o
+  CC      arch/x86/kernel/machine_kexec_64.o
+  CC      kernel/bpf/trampoline.o
+  CC      kernel/bpf/btf.o
+  AS      arch/x86/kernel/relocate_kernel_64.o
+  CC      arch/x86/kernel/crash.o
+  CC      kernel/bpf/memalloc.o
+  CC      kernel/exit.o
+  CC      arch/x86/kernel/kexec-bzimage64.o
+  CC      kernel/bpf/dispatcher.o
+  CC      arch/x86/kernel/crash_dump_64.o
+  CC      arch/x86/kernel/module.o
+  CC      kernel/bpf/devmap.o
+  CC      arch/x86/kernel/kgdb.o
+  CC      kernel/bpf/cpumap.o
+  CC      arch/x86/kernel/early_printk.o
+  CC      kernel/bpf/offload.o
+  CC      arch/x86/kernel/hpet.o
+  CC      kernel/bpf/net_namespace.o
+  CC      arch/x86/kernel/amd_nb.o
+  CC      kernel/bpf/stackmap.o
+  CC      arch/x86/kernel/kvm.o
+  CC      arch/x86/kernel/kvmclock.o
+  CC      kernel/bpf/cgroup_iter.o
+  CC      kernel/bpf/bpf_cgrp_storage.o
+  CC      kernel/bpf/cgroup.o
+  CC      kernel/bpf/reuseport_array.o
+  CC      arch/x86/kernel/paravirt.o
+  CC      kernel/bpf/sysfs_btf.o
+  CC      kernel/bpf/bpf_struct_ops.o
+  CC      kernel/bpf/cpumask.o
+  CC      arch/x86/kernel/paravirt-spinlocks.o
+  CC      arch/x86/kernel/pvclock.o
+  CC      arch/x86/kernel/pmem.o
+  CC      kernel/bpf/bpf_lsm.o
+  CC      arch/x86/kernel/jailhouse.o
+  CC      kernel/bpf/relo_core.o
+  CC      arch/x86/kernel/eisa.o
+  CC      arch/x86/kernel/pcspeaker.o
+  CC      arch/x86/kernel/check.o
+  CC      arch/x86/kernel/uprobes.o
+  CC      arch/x86/kernel/perf_regs.o
+  CC      arch/x86/kernel/tracepoint.o
+  AR      kernel/bpf/built-in.a
+  CC      kernel/softirq.o
+  CC      arch/x86/kernel/itmt.o
+  CC      arch/x86/kernel/umip.o
+  CC      arch/x86/kernel/unwind_frame.o
+  CC      arch/x86/kernel/sev.o
+  CC      arch/x86/kernel/callthunks.o
+  CC      arch/x86/kernel/audit_64.o
+  CC      kernel/resource.o
+  CC      arch/x86/kernel/amd_gart_64.o
+  CC      arch/x86/kernel/aperture_64.o
+  CC      arch/x86/kernel/mmconf-fam10h_64.o
+  CC      arch/x86/kernel/vsmp_64.o
+  CC      kernel/sysctl.o
+  CC      kernel/capability.o
+  CC      kernel/ptrace.o
+  AR      arch/x86/kernel/built-in.a
+  CC      arch/x86/mm/pat/set_memory.o
+  CC      kernel/user.o
+  CC      kernel/signal.o
+  CC      kernel/sys.o
+  CC      kernel/umh.o
+  CC      arch/x86/mm/pat/memtype.o
+  CC      kernel/workqueue.o
+  CC      arch/x86/mm/pat/memtype_interval.o
+  AR      arch/x86/mm/pat/built-in.a
+  CC      arch/x86/mm/init.o
+  CC      arch/x86/mm/init_64.o
+  CC      arch/x86/mm/fault.o
+  CC      arch/x86/mm/ioremap.o
+  CC      arch/x86/mm/extable.o
+  CC      kernel/pid.o
+  CC      arch/x86/mm/mmap.o
+  CC      arch/x86/mm/pgtable.o
+  CC      arch/x86/mm/physaddr.o
+  CC      arch/x86/mm/tlb.o
+  CC      arch/x86/mm/cpu_entry_area.o
+  CC      kernel/task_work.o
+  CC      arch/x86/mm/maccess.o
+  CC      arch/x86/mm/pgprot.o
+  CC      kernel/extable.o
+  CC      arch/x86/mm/hugetlbpage.o
+  CC      arch/x86/mm/dump_pagetables.o
+  CC      kernel/params.o
+  CC      arch/x86/mm/kmmio.o
+  CC      arch/x86/mm/pf_in.o
+  CC      arch/x86/mm/mmio-mod.o
+  CC      arch/x86/mm/numa.o
+  CC      arch/x86/mm/numa_64.o
+  CC      kernel/kthread.o
+  CC      kernel/sys_ni.o
+  CC      arch/x86/mm/amdtopology.o
+  CC      arch/x86/mm/srat.o
+  CC      arch/x86/mm/numa_emulation.o
+  CC      arch/x86/mm/pkeys.o
+  CC      arch/x86/mm/kaslr.o
+  CC      kernel/nsproxy.o
+  CC      kernel/notifier.o
+  CC      kernel/ksysfs.o
+  CC      arch/x86/mm/pti.o
+  CC      kernel/cred.o
+  CC      arch/x86/mm/mem_encrypt.o
+  CC      kernel/reboot.o
+  CC      arch/x86/mm/mem_encrypt_amd.o
+  CC      arch/x86/mm/mem_encrypt_identity.o
+  CC      kernel/async.o
+  AS      arch/x86/mm/mem_encrypt_boot.o
+  CC      kernel/range.o
+  AR      arch/x86/mm/built-in.a
+  CC      kernel/smpboot.o
+  AS      arch/x86/crypto/blake2s-core.o
+  CC      kernel/ucount.o
+  CC      arch/x86/crypto/blake2s-glue.o
+  CC      arch/x86/crypto/crc32c-intel_glue.o
+  AS      arch/x86/crypto/crc32c-pcl-intel-asm_64.o
+  CC      kernel/regset.o
+  CC      kernel/ksyms_common.o
+  AR      arch/x86/crypto/built-in.a
+  CC      arch/x86/ia32/audit.o
+  CC      kernel/usermode_driver.o
+  AR      arch/x86/ia32/built-in.a
+  CC      kernel/groups.o
+  AR      arch/x86/platform/atom/built-in.a
+  AR      arch/x86/platform/ce4100/built-in.a
+  CC      arch/x86/platform/efi/memmap.o
+  CC      arch/x86/platform/efi/quirks.o
+  CC      arch/x86/platform/efi/efi.o
+  CC      kernel/vhost_task.o
+  AR      arch/x86/platform/geode/built-in.a
+  AR      arch/x86/platform/iris/built-in.a
+  CC      arch/x86/platform/intel/iosf_mbi.o
+  CC      arch/x86/platform/efi/efi_64.o
+  CC      kernel/kcmp.o
+  AS      arch/x86/platform/efi/efi_stub_64.o
+  AS      arch/x86/platform/efi/efi_thunk_64.o
+  AR      arch/x86/platform/intel-mid/built-in.a
+  AR      arch/x86/platform/intel-quark/built-in.a
+  AR      arch/x86/platform/olpc/built-in.a
+  CC      kernel/freezer.o
+  AR      arch/x86/platform/scx200/built-in.a
+  AR      arch/x86/platform/ts5500/built-in.a
+  CC      arch/x86/platform/uv/bios_uv.o
+  AR      arch/x86/platform/intel/built-in.a
+  CC      kernel/profile.o
+  CC      arch/x86/platform/efi/runtime-map.o
+  CC      arch/x86/platform/uv/uv_irq.o
+  CC      kernel/stacktrace.o
+  CC      arch/x86/platform/uv/uv_time.o
+  AR      arch/x86/platform/efi/built-in.a
+  CC      arch/x86/platform/uv/uv_nmi.o
+  CC      kernel/dma.o
+  CC      kernel/smp.o
+  CC      kernel/uid16.o
+  AR      arch/x86/platform/uv/built-in.a
+  AR      arch/x86/platform/built-in.a
+  CC      kernel/module_signature.o
+  CC      arch/x86/net/bpf_jit_comp.o
+  CC      arch/x86/purgatory/purgatory.o
+  CC      kernel/kallsyms.o
+  AS      arch/x86/purgatory/stack.o
+  AS      arch/x86/purgatory/setup-x86_64.o
+  CC      arch/x86/purgatory/sha256.o
+  CC      kernel/acct.o
+  AS      arch/x86/purgatory/entry64.o
+  CC      arch/x86/purgatory/string.o
+  LD      arch/x86/purgatory/purgatory.ro
+  LD      arch/x86/purgatory/purgatory.chk
+  AS      arch/x86/purgatory/kexec-purgatory.o
+  AR      arch/x86/purgatory/built-in.a
+  CC      kernel/crash_core.o
+  CC      kernel/kexec_core.o
+  CC      kernel/kexec.o
+  AR      arch/x86/net/built-in.a
+  AR      arch/x86/built-in.a
+  CC      kernel/kexec_file.o
+  CC      kernel/compat.o
+  CC      kernel/utsname.o
+  CC      kernel/user_namespace.o
+  CC      kernel/pid_namespace.o
+  CC      kernel/stop_machine.o
+  CC      kernel/audit.o
+  CC      kernel/auditfilter.o
+  CC      kernel/auditsc.o
+  CC      kernel/audit_watch.o
+  CC      kernel/audit_fsnotify.o
+  CC      kernel/audit_tree.o
+  CC      kernel/kprobes.o
+  CC      kernel/hung_task.o
+  CC      kernel/watchdog.o
+  CC      kernel/watchdog_perf.o
+  CC      kernel/seccomp.o
+  CC      kernel/relay.o
+  CC      kernel/utsname_sysctl.o
+  CC      kernel/delayacct.o
+  CC      kernel/taskstats.o
+  CC      kernel/tsacct.o
+  CC      kernel/tracepoint.o
+  CC      kernel/irq_work.o
+  CC      kernel/static_call.o
+  CC      kernel/static_call_inline.o
+  CC      kernel/user-return-notifier.o
+  CC      kernel/padata.o
+  CC      kernel/crash_dump.o
+  CC      kernel/jump_label.o
+  CC      kernel/context_tracking.o
+  CC      kernel/iomem.o
+  CC      kernel/rseq.o
+  CC      kernel/watch_queue.o
+  AR      kernel/built-in.a
+make[1]: *** [/boot/linux-6.5.5/Makefile:2034.]  2
+make: *** [Makefile:234__sub-make]  2
+root@sun-virtual-machine:/boot/linux-6.5.5# ^C
+root@sun-virtual-machine:/boot/linux-6.5.5# make config
+*
+* Linux/x86 6.5.5 Kernel Configuration
+*
+*
+* General setup
+*
+Compile also drivers which will not load (COMPILE_TEST) [N/y/?] n
+Compile the kernel with warnings as errors (WERROR) [N/y/?] n
+Local version - append to kernel release (LOCALVERSION) [] 
+Automatically append version information to the version string (LOCALVERSION_AUTO) [N/y/?] 
+Build ID Salt (BUILD_SALT) [] 
+Kernel compression mode
+  1. Gzip (KERNEL_GZIP)
+  2. Bzip2 (KERNEL_BZIP2)
+  3. LZMA (KERNEL_LZMA)
+  4. XZ (KERNEL_XZ)
+  5. LZO (KERNEL_LZO)
+  6. LZ4 (KERNEL_LZ4)
+> 7. ZSTD (KERNEL_ZSTD)
+choice[1-7?]: 
+Default init path (DEFAULT_INIT) [] 
+Default hostname (DEFAULT_HOSTNAME) [(none)] 
+System V IPC (SYSVIPC) [Y/n/?] 
+POSIX Message Queues (POSIX_MQUEUE) [Y/n/?] 
+General notification queue (WATCH_QUEUE) [Y/n/?] 
+Enable process_vm_readv/writev syscalls (CROSS_MEMORY_ATTACH) [Y/n/?] 
+uselib syscall (for libc5 and earlier) (USELIB) [Y/n/?] 
+Auditing support (AUDIT) [Y/?] y
+*
+* IRQ subsystem
+*
+Expose irq internals in debugfs (GENERIC_IRQ_DEBUGFS) [N/y/?] 
+*
+* Timers subsystem
+*
+Timer tick handling
+  1. Periodic timer ticks (constant rate, no dynticks) (HZ_PERIODIC)
+> 2. Idle dynticks system (tickless idle) (NO_HZ_IDLE)
+  3. Full dynticks system (tickless) (NO_HZ_FULL)
+choice[1-3?]: 
+Old Idle dynticks config (NO_HZ) [Y/n/?] 
+High Resolution Timer Support (HIGH_RES_TIMERS) [Y/n/?] 
+Clocksource watchdog maximum allowable skew (in s) (CLOCKSOURCE_WATCHDOG_MAX_SKEW_US) [125] 
+*
+* BPF subsystem
+*
+Enable bpf() system call (BPF_SYSCALL) [Y/?] y
+Enable BPF Just In Time compiler (BPF_JIT) [Y/n/?] 
+  Permanently enable BPF JIT and remove BPF interpreter (BPF_JIT_ALWAYS_ON) [Y/n/?] 
+Disable unprivileged BPF by default (BPF_UNPRIV_DEFAULT_OFF) [Y/n/?] 
+*
+* Preload BPF file system with kernel specific program and map iterators
+*
+Preload BPF file system with kernel specific program and map iterators (BPF_PRELOAD) [N/y/?] 
+Enable BPF LSM Instrumentation (BPF_LSM) [Y/n/?] 
+Preemption Model
+  1. No Forced Preemption (Server) (PREEMPT_NONE)
+> 2. Voluntary Kernel Preemption (Desktop) (PREEMPT_VOLUNTARY)
+  3. Preemptible Kernel (Low-Latency Desktop) (PREEMPT)
+choice[1-3?]: 
+Preemption behaviour defined on boot (PREEMPT_DYNAMIC) [Y/n/?] y
+Core Scheduling for SMT (SCHED_CORE) [Y/n/?] y
+*
+* CPU/Task time and stats accounting
+*
+Cputime accounting
+> 1. Simple tick based cputime accounting (TICK_CPU_ACCOUNTING)
+  2. Full dynticks CPU time accounting (VIRT_CPU_ACCOUNTING_GEN)
+choice[1-2?]: y 
+Fine granularity task level IRQ time accounting (IRQ_TIME_ACCOUNTING) [N/y/?] n
+BSD Process Accounting (BSD_PROCESS_ACCT) [Y/n/?] y
+  BSD Process Accounting version 3 file format (BSD_PROCESS_ACCT_V3) [Y/n/?] y
+Export task/process statistics through netlink (TASKSTATS) [Y/n/?] y
+  Enable per-task delay accounting (TASK_DELAY_ACCT) [Y/n/?] y
+  Enable extended accounting over taskstats (TASK_XACCT) [Y/n/?] 
+    Enable per-task storage I/O accounting (TASK_IO_ACCOUNTING) [Y/n/?] 
+Pressure stall information tracking (PSI) [Y/n/?] 
+  Require boot parameter to enable pressure stall information tracking (PSI_DEFAULT_DISABLED) [N/y/?] 
+CPU isolation (CPU_ISOLATION) [Y/n/?] 
+*
+* RCU Subsystem
+*
+Make expert-level adjustments to RCU configuration (RCU_EXPERT) [N/y/?] 
+Kernel .config support (IKCONFIG) [N/m/y/?] 
+Enable kernel headers through /sys/kernel/kheaders.tar.xz (IKHEADERS) [M/n/y/?] 
+Kernel log buffer size (16 => 64KB, 17 => 128KB) (LOG_BUF_SHIFT) [18] 
+CPU kernel log buffer size contribution (13 => 8 KB, 17 => 128KB) (LOG_CPU_MAX_BUF_SHIFT) [12] 
+Printk indexing debugfs interface (PRINTK_INDEX) [N/y/?] 
+*
+* Scheduler features
+*
+Enable utilization clamping for RT/FAIR tasks (UCLAMP_TASK) [Y/n/?] 
+  Number of supported utilization clamp buckets (UCLAMP_BUCKETS_COUNT) [5] 
+Memory placement aware NUMA scheduler (NUMA_BALANCING) [Y/n/?] 
+  Automatically enable NUMA aware memory/task placement (NUMA_BALANCING_DEFAULT_ENABLED) [Y/n/?] ^Cmake[2]: *** [scripts/kconfig/Makefile:48: config] 
+make[1]: *** [/boot/linux-6.5.5/Makefile:702: config] 
+make: *** [Makefile:234: __sub-make] 
+
+root@sun-virtual-machine:/boot/linux-6.5.5# make configbzImage -j4menuconfig
+ .config - Linux/x86 6.5.5 Kernel Configuration
+ 
+
+   
+   
+   
+   
+   
+             General setup  --->     
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+   
+   
+   
+   
+    
+        [*] 64-bit kernel
+            Processor type and features  --->
+        [*] Mitigations for speculative execution vulnerabilities  --->
+            Power management and ACPI options  --->
+            Bus options (PCI etc.)  --->
+            Binary Emulations  --->
+        [*] Virtualization  --->
+            General architecture-dependent options  --->
+        [*] Enable loadable module support  --->
+        [*] Enable the block layer  --->
+            Executable file formats  --->
+            Memory Management options  --->
+        [*] Networking support  --->
+            Device Drivers  --->
+            File systems  --->
+            Security options  --->
+        -*- Cryptographic API  --->
+            Library routines  --->
+            Kernel hacking  ---> Linux/x86 6.5.5 Kernel Configuration 
+  Arrow keys navigate the menu.  <Enter> selects submenus ---> (or empty submenus ----).   
+  Highlighted letters are hotkeys.  Pressing <Y> includes, <N> excludes, <M> modularizes   
+  features.  Press <Esc><Esc> to exit, <?> for Help, </> for Search.  Legend: [*] built-in 
+  [ ] excluded  <M> module  < > module capable
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+
+<Select>    < Exit >    < Help >    < Save >    < Load ><Select>    < Exit >
+
+
+
+*** End of the configuration.
+*** Execute 'make' to start the build or try 'make help'.
+
+root@sun-virtual-machine:/boot/linux-6.5.5# make menuconfigconfigmenuconfigmake menuconfigconfigbzImage -j4menuconfigsudo apt-get install libidn11-dev libidn11make menuconfigbzImage -j4config
+*
+* Linux/x86 6.5.5 Kernel Configuration
+*
+*
+* General setup
+*
+Compile also drivers which will not load (COMPILE_TEST) [N/y/?] ^Cmake[2]: *** [scripts/kconfig/Makefile:48: config] 
+make[1]: *** [/boot/linux-6.5.5/Makefile:702: config] 
+make: *** [Makefile:234: __sub-make] 
+
+root@sun-virtual-machine:/boot/linux-6.5.5# cd
+root@sun-virtual-machine:~# sudo usu
+root@sun-virtual-machine:~# cd Linux_for_Tegra/source/public/kernel/kernel-4.9
+root@sun-virtual-machine:~/Linux_for_Tegra/source/public/kernel/kernel-4.9# make ARCH=arm64 O=$TEGRA_KERNEL_OUT
+  HOSTCC  scripts/basic/fixdep
+  HOSTCC  scripts/kconfig/conf.o
+  SHIPPED scripts/kconfig/zconf.tab.c
+  SHIPPED scripts/kconfig/zconf.lex.c
+  SHIPPED scripts/kconfig/zconf.hash.c
+  HOSTCC  scripts/kconfig/zconf.tab.o
+  HOSTLD  scripts/kconfig/conf
+scripts/kconfig/conf  --silentoldconfig Kconfig
+***
+*** Configuration file ".config" not found!
+***
+*** Please run some configurator (e.g. "make oldconfig" or
+*** "make menuconfig" or "make xconfig").
+***
+make[2]: *** [scripts/kconfig/Makefile:39silentoldconfig]  1
+make[1]: *** [Makefile:575silentoldconfig]  2
+make: *** include/config/auto.confinclude/config/kernel.release  
+root@sun-virtual-machine:~/Linux_for_Tegra/source/public/kernel/kernel-4.9# su
+root@sun-virtual-machine:~/Linux_for_Tegra/source/public/kernel/kernel-4.9# sudo su
+root@sun-virtual-machine:~/Linux_for_Tegra/source/public/kernel/kernel-4.9# sudo root
+sudo: root
+root@sun-virtual-machine:~/Linux_for_Tegra/source/public/kernel/kernel-4.9# 

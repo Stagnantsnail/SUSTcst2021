@@ -1,0 +1,390 @@
+=~=~=~=~=~=~=~=~=~=~=~= MobaXterm log 2023.10.25 15:55:50 =~=~=~=~=~=~=~=~=~=~=~=
+    
+                      MobaXterm Personal Edition v23.2                  
+                   (SSH client, X server and network tools)               
+                                                                          
+      SSH session to sun@192.168.124.128                                 
+        Direct SSH      :                                               
+        SSH compression :                                               
+        SSH-browser     :                                               
+        X11-forwarding  :    (remote display is forwarded through SSH)  
+                                                                          
+      For more info, ctrl+click on help or visit our website.            
+    
+
+Welcome to Ubuntu 20.04.3 LTS (GNU/Linux 5.15.0-83-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+159 updates can be applied immediately.
+To see these additional updates run: apt list --upgradable
+
+Your Hardware Enablement Stack (HWE) is supported until April 2025.
+*** System restart required ***
+Last login: Mon Oct 23 10:56:06 2023 from 192.168.124.1
+sun@sun-virtual-machine:~$ sun@sun-virtual-machine:~$ gcc -g testgcc.c -o a.out
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ gdb a.out
+GNU gdb (Ubuntu 9.2-0ubuntu1~20.04) 9.2
+Copyright (C) 2020 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
+Type "show copying" and "show warranty" for details.
+This GDB was configured as "x86_64-linux-gnu".
+Type "show configuration" for configuration details.
+For bug reporting instructions, please see:
+<http://www.gnu.org/software/gdb/bugs/>.
+Find the GDB manual and other documentation resources online at:
+    <http://www.gnu.org/software/gdb/documentation/>.
+
+For help, type "help".
+Type "apropos word" to search for commands related to "word"...
+Reading symbols from a.out...
+(gdb) hello worldbreak main
+Breakpoint 1 at 0x1149: file testgcc.c, line 3.
+(gdb) continue
+The program is not being run.
+(gdb) print printf
+No symbol "printf" in current context.
+(gdb) next
+The program is not being run.
+(gdb) run
+Starting program: /home/sun/a.out 
+
+Breakpoint 1, main () at testgcc.c:3
+3{
+(gdb) next
+4printf("Hello,World!\n");
+(gdb) set *0x50001a=1
+Cannot access memory at address 0x50001a
+(gdb) watch printf
+Cannot watch constant value `printf'.
+(gdb) quit
+A debugging session is active.
+
+Inferior 1 [process 139475] will be killed.
+
+Quit anyway? (y or n) y
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ audosudo apt install make
+[sudo] sun  
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+make  (4.2.1-1.2)
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+ 0  0  0  156 
+sun@sun-virtual-machine:~$ sun@sun-virtual-machine:~$ sun@sun-virtual-machine:~$ sun@sun-virtual-machine:~$ make
+make: ***  makefile 
+sun@sun-virtual-machine:~$ cat makefile
+cat: makefile: 
+sun@sun-virtual-machine:~$ ^C
+sun@sun-virtual-machine:~$ cat tseestgcc.c
+#include <stdio.h>
+int main(void)
+{
+printf("Hello,World!\n");
+return 0;
+}
+
+sun@sun-virtual-machine:~$ cat testgcc.c
+ELF>`@x9@8@@@@   ``-==X`-==888  XXXDDStd888  Ptd   DDQtdRtd-==HH/lib64/ld-linux-x86-64.so.2GNUGNU[8EL%W{GNUem= Y h "libc.so.6puts__cxa_finalize__libc_start_mainGLIBC_2.2.5_ITM_deregisterTMCloneTable__gmon_start___ITM_registerTMCloneTableui1=@=@@??????HH/HtH5/%/h%/D%u/D1I^HHPTLfHH=R/H=y/Hr/H9tH./HtH=I/H5B/H)HH?HHHtH/HtfD=/u+UH=.HtH=.d.]wUHH=]f.fAWL=;,AVIAUIATAUH-,,SL)H_Ht1LLDAHH9uH[]A\A]A^A_ff.HHHello,World!@t,<L\5\4zRx/D$4 FJw?:*3$"\taCRDheFIE E(D0H8G@n8A0A(B BBB@==op
+? ooooo=0@GCC: (Ubuntu 9.4.0-1ubuntu1~20.04.2) 9.4.08X|p
+  @P`  X ===?@@!7@F=m@y=\!=== ? l @2D@Kj@w @ pe@p`/@I@ "crtstuff.cderegister_tm_clones__do_global_dtors_auxcompleted.8061__do_global_dtors_aux_fini_array_entryframe_dummy__frame_dummy_init_array_entrytestgcc.c__FRAME_END____init_array_end_DYNAMIC__init_array_start__GNU_EH_FRAME_HDR_GLOBAL_OFFSET_TABLE___libc_csu_fini_ITM_deregisterTMCloneTableputs@@GLIBC_2.2.5_edata__libc_start_main@@GLIBC_2.2.5__data_start__gmon_start____dso_handle_IO_stdin_used__libc_csu_init__bss_startmain__TMC_END___ITM_registerTMCloneTable__cxa_finalize@@GLIBC_2.2.5.symtab.strtab.shstrtab.interp.note.gnu.property.note.gnu.build-id.note.ABI-tag.gnu.hash.dynsym.dynstr.gnu.version.gnu.version_r.rela.dyn.rela.plt.init.plt.got.plt.sec.text.fini.rodata.eh_frame_hdr.eh_frame.init_array.fini_array.dynamic.data.bss.comment8 6XX$I|| Wo$aippqo~o   B   @@PP``    DX X =-=-=-?/H@0@000+@0.X6]8sun@sun-virtual-machine:~$ xterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256color
+xterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256colorxterm-256color
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ su
+ 
+su: 
+sun@sun-virtual-machine:~$ su
+ 
+su: 
+sun@sun-virtual-machine:~$ sudo su
+root@sun-virtual-machine:/home/sun# cd
+root@sun-virtual-machine:~# sudo
+usage: sudo -h | -K | -k | -V
+usage: sudo -v [-AknS] [-g group] [-h host] [-p prompt] [-u user]
+usage: sudo -l [-AknS] [-g group] [-h host] [-p prompt] [-U user] [-u user] [command]
+usage: sudo [-AbEHknPS] [-r role] [-t type] [-C num] [-g group] [-h host] [-p prompt]
+            [-T timeout] [-u user] [VAR=value] [-i|-s] [<command>]
+usage: sudo -e [-AknS] [-r role] [-t type] [-C num] [-g group] [-h host] [-p prompt]
+            [-T timeout] [-u user] file ...
+root@sun-virtual-machine:~# sudo sunh
+sudo: sun
+root@sun-virtual-machine:~# exit
+exit
+sun@sun-virtual-machine:~$ touch makefielle
+sun@sun-virtual-machine:~$ ll
+ 158168
+drwxr-xr-x 22 sun  sun       4096 10 25 16:41 ./
+drwxr-xr-x  7 root root      4096 10 16 15:55 ../
+drwxrwxr-x  3 sun  sun       4096 9  13 17:12 1/
+drwxrwxr-x  2 sun  sun       4096 10  4 21:24 1/
+drwxrwxr-x  2 sun  sun       4096 10  4 21:24 2/
+drwxrwxr-x  2 sun  sun       4096 10  4 21:24 3/
+-rw-rw-r--  1 sun  sun      10240 10  4 21:26 .tar
+drwxr-xr-x  2 sun  sun       4096 2   3  2022 /
+drwxr-xr-x  2 sun  sun       4096 2   3  2022 /
+drwxr-xr-x  2 sun  sun       4096 2   3  2022 /
+drwxr-xr-x  2 sun  sun       4096 2   3  2022 /
+drwxr-xr-x  2 sun  sun       4096 2   3  2022 /
+drwxr-xr-x  2 sun  sun       4096 10  4 23:21 /
+drwxr-xr-x  2 sun  sun       4096 2   3  2022 /
+drwxr-xr-x  2 sun  sun       4096 2   3  2022 /
+-rwxrwxr-x  1 sun  sun      19152 10 25 15:58 a.out*
+-rw-------  1 sun  sun       7716 10 16 17:35 .bash_history
+-rw-r--r--  1 sun  sun        220 2   3  2022 .bash_logout
+-rw-r--r--  1 sun  sun       3771 2   3  2022 .bashrc
+drwx------ 17 sun  sun       4096 9   6 17:12 .cache/
+drwx------ 18 sun  sun       4096 10 10 19:05 .config/
+drwx------  3 sun  sun       4096 2   3  2022 .gnupg/
+drwxr-xr-x  3 sun  sun       4096 2  20  2022 Linux_for_Tegra/
+drwxr-xr-x  3 sun  sun       4096 2   3  2022 .local/
+-rw-rw-r--  1 sun  sun          0 10 25 16:41 makefile
+drwx------  5 sun  sun       4096 2   3  2022 .mozilla/
+-rw-r--r--  1 sun  sun        807 2   3  2022 .profile
+-rw-rw-r--  1 sun  sun  161736766 2  23  2022 public_sources.tbz2
+drwx------  3 sun  sun       4096 2   3  2022 snap/
+drwx------  2 sun  sun       4096 2   3  2022 .ssh/
+-rw-r--r--  1 sun  sun          0 2   3  2022 .sudo_as_admin_successful
+-rw-------  1 sun  sun      12288 9  27 16:42 .sum1.sh.swp
+-rw-------  1 sun  sun      12288 9  27 16:39 .sum.sh.swo
+-rw-------  1 sun  sun      12288 9  27 16:36 .sum.sh.swp
+-rwxrwxrwx  1 sun  sun         19 10  4 19:36 sunhang.txt*
+-rw-rw-r--  1 sun  sun        449 10  4 21:43 sunhang.zip
+-rw-rw-r--  1 sun  sun        176 9  27 16:48 sunsum.sh
+-rwxr-xr-x  1 root root     16696 10 11 15:56 testgcc*
+-rw-rw-r--  1 sun  sun         78 10 11 15:55 testgcc.c
+-rw-rw-r--  1 sun  sun        183 10 10 19:18 .wget-hsts
+-rw-------  1 sun  sun        130 10 25 15:55 .Xauthority
+sun@sun-virtual-machine:~$ cat makefoile
+sun@sun-virtual-machine:~$ sun@sun-virtual-machine:~$ sun@sun-virtual-machine:~$ sun@sun-virtual-machine:~$ sun@sun-virtual-machine:~$ sun@sun-virtual-machine:~$ sun@sun-virtual-machine:~$ make
+make: ***  
+sun@sun-virtual-machine:~$ catch amkemaketest.c
+
+Command 'catch' not found, did you mean:
+
+  command 'latch' from snap latch (0.0.27-0)
+  command 'batch' from deb at (3.1.23-1ubuntu1)
+  command 'patch' from deb patch (2.7.6-6)
+  command 'watch' from deb procps (2:3.3.16-1ubuntu2.3)
+  command 'match' from deb mailavenger (0.8.5-2build1)
+
+See 'snap info <snapname>' for additional versions.
+
+sun@sun-virtual-machine:~$ touch test.c
+sun@sun-virtual-machine:~$ vim test.c
+
+Command 'vim' not found, but can be installed with:
+
+sudo apt install vim         # version 2:8.1.2269-1ubuntu5.18, or
+sudo apt install vim-tiny    # version 2:8.1.2269-1ubuntu5.18
+sudo apt install vim-athena  # version 2:8.1.2269-1ubuntu5.18
+sudo apt install vim-gtk3    # version 2:8.1.2269-1ubuntu5.18
+sudo apt install vim-nox     # version 2:8.1.2269-1ubuntu5.18
+sudo apt install neovim      # version 0.4.3-3
+
+sun@sun-virtual-machine:~$ ^C
+sun@sun-virtual-machine:~$ sudo apt install vim
+[sudo] sun  
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+
+  libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+
+  vim-runtime
+
+  ctags vim-doc vim-scripts
+
+  vim vim-runtime
+ 0  2  0  156 
+ 7,116 kB 
+ 34.6 MB 
+ [Y/n] y
+0% []0% [ cn.archive.ubuntu.com (2403:2c80:5::6)]0% [ cn.archive.ubuntu.com (2403:2c80:5::6)]                                                        0% []0% []0% []                       0% []              :1 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 vim-runtime all 2:8.1.2269-1ubuntu5.18 [5,875 kB]
+0% [1 vim-runtime 0 B/5,875 kB 0%] []6% [1 vim-runtime 540 kB/5,875 kB 9%] []16% [1 vim-runtime 1,448 kB/5,875 kB 25%] []24% [1 vim-runtime 2,170 kB/5,875 kB 37%] []30% [1 vim-runtime 2,642 kB/5,875 kB 45%] []37% [1 vim-runtime 3,290 kB/5,875 kB 56%] []45% [1 vim-runtime 4,007 kB/5,875 kB 68%] []                                                              45% [1 vim-runtime 4,007 kB/5,875 kB 68%]51% [1 vim-runtime 4,540 kB/5,875 kB 77%]                               708 kB/s 355% [1 vim-runtime 4,937 kB/5,875 kB 84%]                               708 kB/s 361% [1 vim-runtime 5,423 kB/5,875 kB 92%]                               708 kB/s 266% [1 vim-runtime 5,841 kB/5,875 kB 99%]                               708 kB/s 176% []                                                         708 kB/s 1                                                                                     :2 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 vim amd64 2:8.1.2269-1ubuntu5.18 [1,242 kB]
+76% [2 vim 0 B/1,242 kB 0%]                                             708 kB/s 185% [2 vim 809 kB/1,242 kB 65%]                                         708 kB/s 090% [2 vim 1,230 kB/1,242 kB 99%]                                       708 kB/s 0100% []                                                        708 kB/s 0                                                                                      7,116 kB 9 (779 kB/s)
+
+ vim-runtime
+( ... ( ... 5%( ... 10%( ... 15%( ... 20%( ... 25%( ... 30%( ... 35%( ... 40%( ... 45%( ... 50%( ... 55%( ... 60%( ... 65%( ... 70%( ... 75%( ... 80%( ... 85%( ... 90%( ... 95%( ... 100%( ...  196920 )
+ .../vim-runtime_2%3a8.1.2269-1ubuntu5.18_all.deb  ...
+[  0%] [....................................................................] [ 11%] [#######.............................................................]   vim-runtime  /usr/share/vim/vim81/doc/help.txt  /usr/share/vim/vim81/doc/help.txt.vim-tiny 
+  vim-runtime  /usr/share/vim/vim81/doc/tags  /usr/share/vim/vim81/doc/tags.vim-tiny 
+ vim-runtime (2:8.1.2269-1ubuntu5.18) ...
+[ 22%] [###############.....................................................]  vim
+ .../vim_2%3a8.1.2269-1ubuntu5.18_amd64.deb  ...
+[ 33%] [######################..............................................]  vim (2:8.1.2269-1ubuntu5.18) ...
+[ 44%] [##############################......................................]  vim-runtime (2:8.1.2269-1ubuntu5.18) ...
+[ 56%] [#####################################...............................] [ 67%] [#############################################.......................]  vim (2:8.1.2269-1ubuntu5.18) ...
+[ 78%] [####################################################................] update-alternatives:  /usr/bin/vim.basic  /usr/bin/vim (vim)
+update-alternatives:  /usr/bin/vim.basic  /usr/bin/vimdiff (vimdiff)
+update-alternatives:  /usr/bin/vim.basic  /usr/bin/rvim (rvim)
+update-alternatives:  /usr/bin/vim.basic  /usr/bin/rview (rview)
+update-alternatives:  /usr/bin/vim.basic  /usr/bin/vi (vi)
+update-alternatives:  /usr/bin/vim.basic  /usr/bin/view (view)
+update-alternatives:  /usr/bin/vim.basic  /usr/bin/ex (ex)
+[ 89%] [############################################################........]  man-db (2.9.1-1)  ...
+
+sun@sun-virtual-machine:~$ vim test.c
+"test.c" 0L, 0C  ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     ~                                                                                     0,0-111i   --  --0,111,21#include <stdio.h>
+int main(){    printf("hello makefile\n");
+    printf("hello makefile\n");    printf("hello makefile\n");
+    return 0;}9^[  {            printf("hello makefile\n");
+ printf("hello makefile\n");
+                    printf("hello makefile\n");
+                        return 0;
+}#include <stdio.h>
+int main()
+{
+            printf("hello makefile\n");                printf("hello makefile\n");                    printf("hello makefile\n");                        return 0;}#include <stdio.h>int main(){            printf("hello makefile\n");                printf("hello makefile\n");                    printf("hello makefile\n");                        return 0;}89,0-1{}8,1  {}7,1-8~@k   67{}8,1  ~@k   {}9,0-1~@k   {}8,1  {}7,1-8~@k   654~@k   {}3,1  {}21~@k   {}0{}79,1-88~@k   76{}5,1  ~@k   
+{}43{}2~@k   int main()
+{}71,1-898%#include <stdio.h>70,1-896%}69,1-895%~@k   return 0;68,1-893%printf("hello makefile\n");{}67,192%printf("hello makefile\n");{}66,190%~@k   printf("hello makefile\n");65,189%{printf("hello makefil\n");printf("hello makefil\n");printf("hello makefile\n");
+ return 0;
+}64,187%int main()
+{}63,1-886%~@k   #include <stdio.h>62,1-884%}61,1-883%return 0;60,1-881%~@k   printf("hello makefile\n");{}59,180%printf("hello makefile\n");{}58,178%printf("hello makefile\n");57,177%~@k   {printf("hello makefil\n");printf("hello makefil\n");printf("hello makefile\n");
+ return 0;
+}56,175%int main()
+{}55,1-874%#include <stdio.h>54,1-872%~@k   }53,1-871%return 0;52,1-869%printf("hello makefile\n");{}51,168%~@k   printf("hello makefile\n");{}50,166%printf("hello makefile\n");49,165%{printf("hello makefil\n");printf("hello makefil\n");printf("hello makefile\n");
+ return 0;
+}48,163%~@k   int main()
+{}47,1-862%#include <stdio.h>46,1-860%}45,1-859%~@k   return 0;44,1-857%printf("hello makefile\n");{}43,156%printf("hello makefile\n");{}42,154%~@k   printf("hello makefile\n");41,153%{printf("hello makefil\n");printf("hello makefil\n");printf("hello makefile\n");
+ return 0;
+}40,151%int main()
+{}39,1-850%~@k   #include <stdio.h>38,1-848%}37,1-846%return 0;36,1-845%~@k   printf("hello makefile\n");{}35,143%printf("hello makefile\n");{}34,142%printf("hello makefile\n");33,140%~@k   {printf("hello makefil\n");printf("hello makefil\n");printf("hello makefile\n");
+ return 0;
+}32,139%int main()
+{}31,1-837%#include <stdio.h>30,1-836%~@k   }29,1-834%return 0;28,1-833%printf("hello makefile\n");{}27,131%~@k   printf("hello makefile\n");{}26,130%printf("hello makefile\n");25,128%{printf("hello makefil\n");printf("hello makefil\n");printf("hello makefile\n");
+ return 0;
+}24,127%~@k   int main()
+{}23,1-825%#include <stdio.h>22,1-824%}21,1-822%~@k   return 0;20,1-821%printf("hello makefile\n");{}19,119%printf("hello makefile\n");{}18,118%~@k   printf("hello makefile\n");17,116%{printf("hello makefil\n");printf("hello makefil\n");printf("hello makefile\n");
+ return 0;
+}16,115%int main()
+{}15,1-813%~@k   #include <stdio.h>14,1-812%}13,1-810%return 0;12,1-89%~@k   printf("hello makefile\n");{}11,17%printf("hello makefile\n");{}10,16%printf("hello makefile\n");9,14%~@k   {printf("hello makefile\n");
+    return 0;
+}8,13%int main()
+{}7,11%#include <stdio.h>6,1~@k   54{}3~@k   
+{}21~@k   ~@k   ~@k   ~@k   ~@k   ~@k   ~@k   ~@k   ~@k   2
+{}3~@k   {}456~@k   7{}8{}9~@k   10,1
+{}1{}2,1-8~@k   345~@k   {}6,1  {}78~@k   
+{}19,11%
+{}
+#include <stdio.h>20,1-83%
+int main()21,1-84%~@k   
+{22,1-86%
+printf("hello makefile\n");23,1-87%
+{}printf("hello makefile\n");24,19%~@k   
+{}printf("hello makefile\n");25,110%
+return 0;26,112%
+{}27,113%~@k   
+{}
+#include <stdio.h>28,1-815%
+int main()29,1-816%
+{30,1-818%~@k   
+printf("hello makefile\n");31,1-819%
+{}printf("hello makefile\n");32,121%
+{}printf("hello makefile\n");33,122%~@k   
+return 0;34,124%
+{}35,125%
+{}
+#include <stdio.h>36,1-827%~@k   
+int main()37,1-828%
+{38,1-830%
+printf("hello makefile\n");39,1-831%~@k   
+{}printf("hello makefile\n");40,133%
+{}printf("hello makefile\n");41,134%
+return 0;42,136%~@k   
+{}43,137%
+{}
+#include <stdio.h>44,1-839%
+int main()45,1-840%~@k   
+{46,1-842%
+printf("hello makefile\n");47,1-843%
+{}printf("hello makefile\n");48,145%~@k   
+{}printf("hello makefile\n");49,146%
+return 0;50,148%
+{}51,150%~@k   
+{}
+#include <stdio.h>52,1-851%
+int main()53,1-853%
+{54,1-854%~@k   
+printf("hello makefile\n");55,1-856%
+{}printf("hello makefile\n");56,157%
+{}printf("hello makefile\n");57,159%~@k   
+return 0;58,160%
+{}59,162%
+{}
+#include <stdio.h>60,1-863%~@k   
+int main()61,1-865%
+{62,1-866%
+printf("hello makefile\n");63,1-868%~@k   
+{}printf("hello makefile\n");64,169%
+{}printf("hello makefile\n");65,171%
+return 0;66,172%~@k   
+{}67,174%
+{}
+#include <stdio.h>68,1-875%
+int main()69,1-877%~@k   
+{70,1-878%
+printf("hello makefile\n");71,1-880%
+{}printf("hello makefile\n");72,181%~@k   
+{}printf("hello makefile\n");73,183%
+return 0;74,184%
+{}75,186%~@k   
+{}
+#include <stdio.h>76,1-887%
+int main()77,1-889%
+{78,1-890%~@k   
+printf("hello makefile\n");79,1-892%
+{}printf("hello makefile\n");80,193%
+{}printf("hello makefile\n");81,195%~@k   
+return 0;82,196%
+{}83,198%
+{}84,1-8~@k   567~@k   {}8,1  {}9,0-1~@k   ~@k   ~@k   ~@k   ~@k   ~@k   ~@k   ~@k   {}8,1  ~@k   {}7,19-338-32~@k   7-31~@k   6-30~@k   5-29~@k   4-28~@k   3-27~@k   2-26~@k   1-25~@k   0-24~@k   9-23 ~@k   8-22~@k   7-21~@k   6-20~@k   5-19~@k   4-18~@k   3-17~@k   2-16~@k   1-8 ~@k   6,33-47~@k   ()2-46~@k   ()1-45~@k   0-44~@k   29-43~@k   8-42~@k   7-41~@k   6-40~@k   5-39~@k   4-38~@k   3-37~@k   2-36~@k   1-35~@k   0-34~@k   19-33~@k   8-32~@k   7-31~@k   6-30~@k   5-29~@k   4-28~@k   ()3-27~@k   f()2-26~@k   1-25~@k   0-249-23 ~@k   8-22~@k   7-21~@k   6-20~@k   5-19~@k   4-18~@k   3-17^M  7,11-25^M  {}8,1    ^M  {}9,0-1^M  ::wqqE37:  ( ! )89,0-1^M  ":qq
+ @q89,0-1q89,0-1q~@k    ~@k   {}8,1  ~@k   {}7,19-3365,26~@k   4{}3,1    ()
+{}2,10~@k   ()1,18{}0,1 {}79,19-33~@k   87,266~@k   {}5,1    ()
+{}4,10()3,18~@k   {}2,1 int main()
+{}71,19-33      98%#include <stdio.h>70,19-33      96%~@k   }69,26-33      95%return 0;68,26-33      93%printf("hello makefile\n");{}67,192%~@k   printf("hello makefile\n");()
+{}66,1090%printf("hello makefile\n");()65,1889%{printf("hello makefil\n");printf("hello makefil\n");printf("hello makefile\n");
+ return 0;
+}64,187%~@k   int main()
+{}63,19-33      86%#include <stdio.h>62,19-33      84%}61,26-33      83%~@k   return 0;60,26-33      81%printf("hello makefile\n");{}59,180%printf("hello makefile\n");()
+{}58,1078%~@k   printf("hello makefile\n");()57,1877%{printf("hello makefil\n");printf("hello makefil\n");printf("hello makefile\n");
+ return 0;
+}56,175%int main()
+{}55,19-33      74%~@k   #include <stdio.h>54,19-33      72%}53,26-33      71%return 0;52,26-33      69%~@k   printf("hello makefile\n");{}51,168%printf("hello makefile\n");()
+{}50,1066%printf("hello makefile\n");()49,1865%~@k   {printf("hello makefil\n");printf("hello makefil\n");printf("hello makefile\n");
+ return 0;
+}48,163%int main()
+{}47,19-33      62%#include <stdio.h>46,19-33      60%~@k   }45,26-33      59%return 0;44,26-33      57%printf("hello makefile\n");{}43,156%~@k   printf("hello makefile\n");()
+{}42,1054%printf("hello makefile\n");()41,1853%{printf("hello makefil\n");printf("hello makefil\n");printf("hello makefile\n");
+ return 0;
+}40,151%~@k   int main()
+{}39,19-33      50%#include <stdio.h>38,19-33      48%}37,26-33      46%~@k   return 0;36,26-33      45%printf("hello makefile\n");{}35,143%printf("hello makefile\n");()
+{}34,1042%~@k   printf("hello makefile\n");()33,1840%{printf("hello makefil\n");printf("hello makefil\n");printf("hello makefile\n");
+ return 0;
+}32,139%int main()
+{}31,19-33      37%~@k   #include <stdio.h>30,19-33      36%}29,26-33      34%return 0;28,26-33      33%~@k   printf("hello makefile\n");{}27,131%printf("hello makefile\n");()
+{}26,1030%printf("hello makefile\n");()25,1828%~@k   {printf("hello makefil\n");printf("hello makefil\n");printf("hello makefile\n");
+ return 0;
+}24,127%int main()
+{}23,19-33      25%#include <stdio.h>22,19-33      24%~@k   }21,26-33      22%return 0;20,26-33      21%printf("hello makefile\n");{}19,119%~@k   printf("hello makefile\n");()
+{}18,1018%printf("hello makefile\n");()17,1816%{printf("hello makefil\n");printf("hello makefil\n");printf("hello makefile\n");
+ return 0;
+}16,115%~@k   int main()
+{}15,19-33      13%#include <stdio.h>14,19-33      12%}13,26-33      10%~@k   return 0;12,26-339%printf("hello makefile\n");{}11,17%printf("hello makefile\n");()
+{}10,106%~@k   printf("hello makefile\n");()9,184%{printf("hello makefile\n");
+    return 0;
+}8,13%int main()
+{}7,131%~@k   #include <stdio.h>6,3154~@k   {}3,1 ()
+{}2,10()1,18~@k   ~@k   ~@k   ~@k   ~@k   ~@k   ~@k   ~@k   ~@k   ~@k   

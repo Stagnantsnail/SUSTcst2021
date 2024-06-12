@@ -1,0 +1,46 @@
+=~=~=~=~=~=~=~=~=~=~=~= MobaXterm log 2023.09.27 16:39:02 =~=~=~=~=~=~=~=~=~=~=~=
+    
+                      MobaXterm Personal Edition v23.2                  
+                   (SSH client, X server and network tools)               
+                                                                          
+      SSH session to sun@192.168.124.128                                 
+        Direct SSH      :                                               
+        SSH compression :                                               
+        SSH-browser     :                                               
+        X11-forwarding  :    (remote display is forwarded through SSH)  
+                                                                          
+      For more info, ctrl+click on help or visit our website.            
+    
+
+Welcome to Ubuntu 20.04.3 LTS (GNU/Linux 5.15.0-83-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+163 updates can be applied immediately.
+To see these additional updates run: apt list --upgradable
+
+
+Last login: Wed Sep 27 16:38:34 2023 from 192.168.124.1
+sun@sun-virtual-machine:~$ vi sum.sh
+E325: ATTENTION
+Found a swap file by the name ".sum.sh.swp"
+owned by: sun   dated:  9 27 16:36:28 2023
+file name: ~sun/sum.sh
+modified: YES
+user name: sun   host name: sun-virtual-machine
+process ID: 5811
+While opening file "sum.sh"
+      CANNOT BE FOUND
+(1) Another program may be editing the same file.  If this is the case,
+    be careful not to end up with two different instances of the same
+    file when making changes.  Quit, or continue with caution.
+(2) An edit session for this file crashed.
+    If this is the case, use ":recover" or "vim -r sum.sh"
+    to recover the changes (see ":help recovery").
+    If you did this already, delete the swap file ".sum.sh.swp"
+    to avoid this message.
+
+"sum.sh" [New File]
+Press ENTER or type command to continue~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                ~                                                                                

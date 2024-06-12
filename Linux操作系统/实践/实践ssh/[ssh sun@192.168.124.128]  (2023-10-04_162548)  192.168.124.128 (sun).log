@@ -1,0 +1,1018 @@
+=~=~=~=~=~=~=~=~=~=~=~= MobaXterm log 2023.10.04 16:25:48 =~=~=~=~=~=~=~=~=~=~=~=
+    
+                      MobaXterm Personal Edition v23.2                  
+                   (SSH client, X server and network tools)               
+                                                                          
+      SSH session to sun@192.168.124.128                                 
+        Direct SSH      :                                               
+        SSH compression :                                               
+        SSH-browser     :                                               
+        X11-forwarding  :    (remote display is forwarded through SSH)  
+                                                                          
+      For more info, ctrl+click on help or visit our website.            
+    
+
+Welcome to Ubuntu 20.04.3 LTS (GNU/Linux 5.15.0-83-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+163 updates can be applied immediately.
+To see these additional updates run: apt list --upgradable
+
+Last login: Wed Sep 27 17:11:16 2023 from 192.168.124.1
+sun@sun-virtual-machine:~$ ls
+1                  robocode-1.9.4.5-setup.jar  snap  sum2.sh  sunhang.txt  sunsum.sh
+sun@sun-virtual-machine:~$ sun@sun-virtual-machine:~$ sun@sun-virtual-machine:~$ sun@sun-virtual-machine:~$ cp sunhang.txt /1/s.txt
+cp: '/1/s.txt': 
+sun@sun-virtual-machine:~$ cpls
+1                  robocode-1.9.4.5-setup.jar  snap  sum2.sh  sunhang.txt  sunsum.sh
+sun@sun-virtual-machine:~$ lscp sunhang.txt /1/s.txt
+cp: '/1': 
+sun@sun-virtual-machine:~$ cp sunhang.txt /1/home/user/file2.txt
+cp: '/home/user/file2.txt': 
+sun@sun-virtual-machine:~$ man cp
+CP(1)                                                                              User Commands                                                                             CP(1)
+
+NAME
+       cp - copy files and directories
+
+SYNOPSIS
+       cp [OPTION]... [-T] SOURCE DEST
+       cp [OPTION]... SOURCE... DIRECTORY
+       cp [OPTION]... -t DIRECTORY SOURCE...
+
+DESCRIPTION
+       Copy SOURCE to DEST, or multiple SOURCE(s) to DIRECTORY.
+
+       Mandatory arguments to long options are mandatory for short options too.
+
+       -a, --archive
+              same as -dR --preserve=all
+
+       --attributes-only
+              don't copy the file data, just the attributes
+
+       --backup[=CONTROL]
+              make a backup of each existing destination file
+
+       -b     like --backup but does not accept an argument
+
+       --copy-contents
+              copy contents of special files when recursive
+
+       -d     same as --no-dereference --preserve=links
+
+       -f, --force
+              if an existing destination file cannot be opened, remove it and try again (this option is ignored when the -n option is also used)
+
+       -i, --interactive
+              prompt before overwrite (overrides a previous -n option)
+
+       -H     follow command-line symbolic links in SOURCE
+
+       -l, --link
+              hard link files instead of copying
+
+       -L, --dereference
+              always follow symbolic links in SOURCE
+
+       -n, --no-clobber
+              do not overwrite an existing file (overrides a previous -i option)
+ Manual page cp(1) line 1 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 2 (press h for help or q to quit) ESCESCOOBB       -P, --no-dereference
+ Manual page cp(1) line 3 (press h for help or q to quit) ESCESCOOBB              never follow symbolic links in SOURCE
+ Manual page cp(1) line 4 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 5 (press h for help or q to quit) ESCESCOOBB       -p     same as --preserve=mode,ownership,timestamps
+ Manual page cp(1) line 6 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 7 (press h for help or q to quit) ESCESCOOBB       --preserve[=ATTR_LIST]
+ Manual page cp(1) line 8 (press h for help or q to quit) ESCESCOOBB              preserve the specified attributes (default: mode,ownership,timestamps), if possible additional attributes: context, links, xattr, all
+ Manual page cp(1) line 9 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 10 (press h for help or q to quit) ESCESCOOBB       --no-preserve=ATTR_LIST
+ Manual page cp(1) line 11 (press h for help or q to quit) ESCESCOOBB              don't preserve the specified attributes
+ Manual page cp(1) line 12 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 13 (press h for help or q to quit) ESCESCOOBB       --parents
+ Manual page cp(1) line 14 (press h for help or q to quit) ESCESCOOBB              use full source file name under DIRECTORY
+ Manual page cp(1) line 15 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 16 (press h for help or q to quit) ESCESCOOBB       -R, -r, --recursive
+ Manual page cp(1) line 17 (press h for help or q to quit) ESCESCOOBB              copy directories recursively
+ Manual page cp(1) line 18 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 19 (press h for help or q to quit) ESCESCOOBB       --reflink[=WHEN]
+ Manual page cp(1) line 20 (press h for help or q to quit) ESCESCOOBB              control clone/CoW copies. See below
+ Manual page cp(1) line 21 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 22 (press h for help or q to quit) ESCESCOOBB       --remove-destination
+ Manual page cp(1) line 23 (press h for help or q to quit) ESCESCOOBB              remove each existing destination file before attempting to open it (contrast with --force)
+ Manual page cp(1) line 24 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 25 (press h for help or q to quit) ESCESCOOBB       --sparse=WHEN
+ Manual page cp(1) line 26 (press h for help or q to quit) ESCESCOOBB              control creation of sparse files. See below
+ Manual page cp(1) line 27 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 28 (press h for help or q to quit) ESCESCOOBB       --strip-trailing-slashes
+ Manual page cp(1) line 29 (press h for help or q to quit) ESCESCOOBB              remove any trailing slashes from each SOURCE argument
+ Manual page cp(1) line 30 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 31 (press h for help or q to quit) ESCESCOOBB       -s, --symbolic-link
+ Manual page cp(1) line 32 (press h for help or q to quit) ESCESCOOBB              make symbolic links instead of copying
+ Manual page cp(1) line 33 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 34 (press h for help or q to quit) ESCESCOOBB       -S, --suffix=SUFFIX
+ Manual page cp(1) line 35 (press h for help or q to quit) ESCESCOOBB              override the usual backup suffix
+ Manual page cp(1) line 36 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 37 (press h for help or q to quit) ESCESCOOBB       -t, --target-directory=DIRECTORY
+ Manual page cp(1) line 38 (press h for help or q to quit) ESCESCOOBB              copy all SOURCE arguments into DIRECTORY
+ Manual page cp(1) line 39 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 40 (press h for help or q to quit) ESCESCOOBB       -T, --no-target-directory
+ Manual page cp(1) line 41 (press h for help or q to quit) ESCESCOOBB              treat DEST as a normal file
+ Manual page cp(1) line 42 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 43 (press h for help or q to quit) ESCESCOOBB       -u, --update
+ Manual page cp(1) line 44 (press h for help or q to quit) ESCESCOOBB              copy only when the SOURCE file is newer than the destination file or when the destination file is missing
+ Manual page cp(1) line 45 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 46 (press h for help or q to quit) ESCESCOOBB       -v, --verbose
+ Manual page cp(1) line 47 (press h for help or q to quit) ESCESCOOBB              explain what is being done
+ Manual page cp(1) line 48 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 49 (press h for help or q to quit) ESCESCOOBB       -x, --one-file-system
+ Manual page cp(1) line 50 (press h for help or q to quit) ESCESCOOBB              stay on this file system
+ Manual page cp(1) line 51 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 52 (press h for help or q to quit) ESCESCOOBB       -Z     set SELinux security context of destination file to default type
+ Manual page cp(1) line 53 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 54 (press h for help or q to quit) ESCESCOOBB       --context[=CTX]
+ Manual page cp(1) line 55 (press h for help or q to quit) ESCESCOOBB              like -Z, or if CTX is specified then set the SELinux or SMACK security context to CTX
+ Manual page cp(1) line 56 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 57 (press h for help or q to quit) ESCESCOOBB       --help display this help and exit
+ Manual page cp(1) line 58 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 59 (press h for help or q to quit) ESCESCOOBB       --version
+ Manual page cp(1) line 60 (press h for help or q to quit) ESCESCOOBB              output version information and exit
+ Manual page cp(1) line 61 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 62 (press h for help or q to quit) ESCESCOOBB       By  default, sparse SOURCE files are detected by a crude heuristic and the corresponding DEST file is made sparse as well.  That is the behavior selected by --sparse=auto.
+ Manual page cp(1) line 63 (press h for help or q to quit) ESCESCOOBB       Specify --sparse=always to create a sparse DEST file whenever the SOURCE file contains a long enough sequence of zero bytes.  Use --sparse=never  to  inhibit  creation  of
+ Manual page cp(1) line 64 (press h for help or q to quit) ESCESCOOBB       sparse files.
+ Manual page cp(1) line 65 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 66 (press h for help or q to quit) ESCESCOOBB       When --reflink[=always] is specified, perform a lightweight copy, where the data blocks are copied only when modified.  If this is not possible the copy fails, or if --re
+ Manual page cp(1) line 67 (press h for help or q to quit) ESCESCOOBB       flink=auto is specified, fall back to a standard copy.  Use --reflink=never to ensure a standard copy is performed.
+ Manual page cp(1) line 68 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 69 (press h for help or q to quit) ESCESCOOBB       The backup suffix is '~', unless set with --suffix or SIMPLE_BACKUP_SUFFIX.  The version control method may be selected via the --backup option or through the VERSION_CON
+ Manual page cp(1) line 70 (press h for help or q to quit) ESCESCOOBB       TROL environment variable.  Here are the values:
+ Manual page cp(1) line 71 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 72 (press h for help or q to quit) ESCESCOOBB       none, off
+ Manual page cp(1) line 73 (press h for help or q to quit) ESCESCOOBB              never make backups (even if --backup is given)
+ Manual page cp(1) line 74 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 75 (press h for help or q to quit) ESCESCOOBB       numbered, t
+ Manual page cp(1) line 76 (press h for help or q to quit) ESCESCOOBB              make numbered backups
+ Manual page cp(1) line 77 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 78 (press h for help or q to quit) ESCESCOOBB       existing, nil
+ Manual page cp(1) line 79 (press h for help or q to quit) ESCESCOOBB              numbered if numbered backups exist, simple otherwise
+ Manual page cp(1) line 80 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 81 (press h for help or q to quit) ESCESCOOBB       simple, never
+ Manual page cp(1) line 82 (press h for help or q to quit) ESCESCOOBB              always make simple backups
+ Manual page cp(1) line 83 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 84 (press h for help or q to quit) ESCESCOOBB       As a special case, cp makes a backup of SOURCE when the force and backup options are given and SOURCE and DEST are the same name for an existing, regular file.
+ Manual page cp(1) line 85 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 86 (press h for help or q to quit) ESCESCOOBBAUTHOR
+ Manual page cp(1) line 87 (press h for help or q to quit) ESCESCOOBB       Written by Torbjorn Granlund, David MacKenzie, and Jim Meyering.
+ Manual page cp(1) line 88 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 89 (press h for help or q to quit) ESCESCOOBBREPORTING BUGS
+ Manual page cp(1) line 90 (press h for help or q to quit) ESCESCOOBB       GNU coreutils online help: <https://www.gnu.org/software/coreutils/>
+ Manual page cp(1) line 91 (press h for help or q to quit) ESCESCOOBB       Report cp translation bugs to <https://translationproject.org/team/>
+ Manual page cp(1) line 92 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 93 (press h for help or q to quit) ESCESCOOBBCOPYRIGHT
+ Manual page cp(1) line 94 (press h for help or q to quit) ESCESCOOBB       Copyright © 2018 Free Software Foundation, Inc.  License GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>.
+ Manual page cp(1) line 95 (press h for help or q to quit) ESCESCOOBB       This is free software: you are free to change and redistribute it.  There is NO WARRANTY, to the extent permitted by law.
+ Manual page cp(1) line 96 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 97 (press h for help or q to quit) ESCESCOOBBSEE ALSO
+ Manual page cp(1) line 98 (press h for help or q to quit) ESCESCOOBB       Full documentation at: <https://www.gnu.org/software/coreutils/cp>
+ Manual page cp(1) line 99 (press h for help or q to quit) ESCESCOOBB       or available locally via: info '(coreutils) cp invocation'
+ Manual page cp(1) line 100 (press h for help or q to quit) ESCESCOOBB
+ Manual page cp(1) line 101 (press h for help or q to quit) ESCESCOOBBGNU coreutils 8.30                                                                September 2019                                                                             CP(1)
+ Manual page cp(1) line 102 (press h for help or q to quit) ESCESCOOBB Manual page cp(1) line 102/148 (END) (press h for help or q to quit) ESCESCOOBB Manual page cp(1) line 102/148 (END) (press h for help or q to quit) ESCESCOOBB Manual page cp(1) line 102/148 (END) (press h for help or q to quit) ESCESCOOBB Manual page cp(1) line 102/148 (END) (press h for help or q to quit) ESCESCOOBB Manual page cp(1) line 102/148 (END) (press h for help or q to quit) ESCESCOOBB Manual page cp(1) line 102/148 (END) (press h for help or q to quit) ESCESCOOBB Manual page cp(1) line 102/148 (END) (press h for help or q to quit) ESCESCOOBB Manual page cp(1) line 102/148 (END) (press h for help or q to quit) ESCESCOOBB Manual page cp(1) line 102/148 (END) (press h for help or q to quit) ESCESCOOBB Manual page cp(1) line 102/148 (END) (press h for help or q to quit) ESCESCOOBB Manual page cp(1) line 102/148 (END) (press h for help or q to quit) ESCESCOOBB Manual page cp(1) line 102/148 (END) (press h for help or q to quit) ESCESCOOBB Manual page cp(1) line 102/148 (END) (press h for help or q to quit) ESCESCOOBB Manual page cp(1) line 102/148 (END) (press h for help or q to quit) ESCESCOOBB Manual page cp(1) line 102/148 (END) (press h for help or q to quit) ESCESCOOBB Manual page cp(1) line 102/148 (END) (press h for help or q to quit) ESCESCOOBB Manual page cp(1) line 102/148 (END) (press h for help or q to quit) ESCESCOOBB Manual page cp(1) line 102/148 (END) (press h for help or q to quit) ESCESCOOBB Manual page cp(1) line 102/148 (END) (press h for help or q to quit) ESCESCOOBB Manual page cp(1) line 102/148 (END) (press h for help or q to quit) ESCESCOOBB Manual page cp(1) line 102/148 (END) (press h for help or q to quit) ESCESCOOBB Manual page cp(1) line 102/148 (END) (press h for help or q to quit) ESCESCOOAA       --context[=CTX]
+ Manual page cp(1) line 101/148 97% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 100/148 97% (press h for help or q to quit) ESCESCOOAA       -Z     set SELinux security context of destination file to default type
+ Manual page cp(1) line 99/148 97% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 98/148 96% (press h for help or q to quit) ESCESCOOAA              stay on this file system
+ Manual page cp(1) line 97/148 95% (press h for help or q to quit) ESCESCOOAA       -x, --one-file-system
+ Manual page cp(1) line 96/148 95% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 95/148 93% (press h for help or q to quit) ESCESCOOAA              explain what is being done
+ Manual page cp(1) line 94/148 91% (press h for help or q to quit) ESCESCOOAA       -v, --verbose
+ Manual page cp(1) line 93/148 91% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 92/148 91% (press h for help or q to quit) ESCESCOOAA              copy only when the SOURCE file is newer than the destination file or when the destination file is missing
+ Manual page cp(1) line 91/148 90% (press h for help or q to quit) ESCESCOOAA       -u, --update
+ Manual page cp(1) line 90/148 89% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 89/148 88% (press h for help or q to quit) ESCESCOOAA              treat DEST as a normal file
+ Manual page cp(1) line 88/148 88% (press h for help or q to quit) ESCESCOOAA       -T, --no-target-directory
+ Manual page cp(1) line 87/148 87% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 86/148 87% (press h for help or q to quit) ESCESCOOAA              copy all SOURCE arguments into DIRECTORY
+ Manual page cp(1) line 85/148 87% (press h for help or q to quit) ESCESCOOAA       -t, --target-directory=DIRECTORY
+ Manual page cp(1) line 84/148 85% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 83/148 85% (press h for help or q to quit) ESCESCOOAA              override the usual backup suffix
+ Manual page cp(1) line 82/148 84% (press h for help or q to quit) ESCESCOOAA       -S, --suffix=SUFFIX
+ Manual page cp(1) line 81/148 84% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 80/148 84% (press h for help or q to quit) ESCESCOOAA              make symbolic links instead of copying
+ Manual page cp(1) line 79/148 83% (press h for help or q to quit) ESCESCOOAA       -s, --symbolic-link
+ Manual page cp(1) line 78/148 83% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 77/148 83% (press h for help or q to quit) ESCESCOOAA              remove any trailing slashes from each SOURCE argument
+ Manual page cp(1) line 76/148 82% (press h for help or q to quit) ESCESCOOAA       --strip-trailing-slashes
+ Manual page cp(1) line 75/148 82% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 74/148 82% (press h for help or q to quit) ESCESCOOAA              control creation of sparse files. See below
+ Manual page cp(1) line 73/148 81% (press h for help or q to quit) ESCESCOOAA       --sparse=WHEN
+ Manual page cp(1) line 72/148 80% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 71/148 80% (press h for help or q to quit) ESCESCOOAA              remove each existing destination file before attempting to open it (contrast with --force)
+ Manual page cp(1) line 70/148 80% (press h for help or q to quit) ESCESCOOAA       --remove-destination
+ Manual page cp(1) line 69/148 77% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 68/148 77% (press h for help or q to quit) ESCESCOOAA              control clone/CoW copies. See below
+ Manual page cp(1) line 67/148 74% (press h for help or q to quit) ESCESCOOAA       --reflink[=WHEN]
+ Manual page cp(1) line 66/148 71% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 65/148 71% (press h for help or q to quit) ESCESCOOAA              copy directories recursively
+ Manual page cp(1) line 64/148 71% (press h for help or q to quit) ESCESCOOAA       -R, -r, --recursive
+ Manual page cp(1) line 63/148 68% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 62/148 65% (press h for help or q to quit) ESCESCOOAA              use full source file name under DIRECTORY
+ Manual page cp(1) line 61/148 65% (press h for help or q to quit) ESCESCOOAA       --parents
+ Manual page cp(1) line 60/148 64% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 59/148 63% (press h for help or q to quit) ESCESCOOAA              don't preserve the specified attributes
+ Manual page cp(1) line 58/148 63% (press h for help or q to quit) ESCESCOOAA       --no-preserve=ATTR_LIST
+ Manual page cp(1) line 57/148 63% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 56/148 63% (press h for help or q to quit) ESCESCOOAA              preserve the specified attributes (default: mode,ownership,timestamps), if possible additional attributes: context, links, xattr, all
+ Manual page cp(1) line 55/148 61% (press h for help or q to quit) ESCESCOOAA       --preserve[=ATTR_LIST]
+ Manual page cp(1) line 54/148 61% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 53/148 61% (press h for help or q to quit) ESCESCOOAA       -p     same as --preserve=mode,ownership,timestamps
+ Manual page cp(1) line 52/148 59% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 51/148 59% (press h for help or q to quit) ESCESCOOAA              never follow symbolic links in SOURCE
+ Manual page cp(1) line 50/148 59% (press h for help or q to quit) ESCESCOOAA       -P, --no-dereference
+ Manual page cp(1) line 49/148 58% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 48/148 58% (press h for help or q to quit) ESCESCOOAA              do not overwrite an existing file (overrides a previous -i option)
+ Manual page cp(1) line 47/148 57% (press h for help or q to quit) ESCESCOOAA       -n, --no-clobber
+ Manual page cp(1) line 46/148 57% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 45/148 57% (press h for help or q to quit) ESCESCOOAA              always follow symbolic links in SOURCE
+ Manual page cp(1) line 44/148 55% (press h for help or q to quit) ESCESCOOAA       -L, --dereference
+ Manual page cp(1) line 43/148 54% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 42/148 54% (press h for help or q to quit) ESCESCOOAA              hard link files instead of copying
+ Manual page cp(1) line 41/148 54% (press h for help or q to quit) ESCESCOOAA       -l, --link
+ Manual page cp(1) line 40/148 53% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 39/148 53% (press h for help or q to quit) ESCESCOOAA       -H     follow command-line symbolic links in SOURCE
+ Manual page cp(1) line 38/148 52% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 37/148 51% (press h for help or q to quit) ESCESCOOAA              prompt before overwrite (overrides a previous -n option)
+ Manual page cp(1) line 36/148 51% (press h for help or q to quit) ESCESCOOAA       -i, --interactive
+ Manual page cp(1) line 35/148 50% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 34/148 49% (press h for help or q to quit) ESCESCOOAA              if an existing destination file cannot be opened, remove it and try again (this option is ignored when the -n option is also used)
+ Manual page cp(1) line 33/148 49% (press h for help or q to quit) ESCESCOOAA       -f, --force
+ Manual page cp(1) line 32/148 48% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 31/148 47% (press h for help or q to quit) ESCESCOOAA       -d     same as --no-dereference --preserve=links
+ Manual page cp(1) line 30/148 47% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 29/148 46% (press h for help or q to quit) ESCESCOOAA              copy contents of special files when recursive
+ Manual page cp(1) line 28/148 45% (press h for help or q to quit) ESCESCOOAA       --copy-contents
+ Manual page cp(1) line 27/148 45% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 26/148 45% (press h for help or q to quit) ESCESCOOAA       -b     like --backup but does not accept an argument
+ Manual page cp(1) line 25/148 44% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 24/148 44% (press h for help or q to quit) ESCESCOOAA              make a backup of each existing destination file
+ Manual page cp(1) line 23/148 42% (press h for help or q to quit) ESCESCOOAA       --backup[=CONTROL]
+ Manual page cp(1) line 22/148 41% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 21/148 41% (press h for help or q to quit) ESCESCOOAA              don't copy the file data, just the attributes
+ Manual page cp(1) line 20/148 41% (press h for help or q to quit) ESCESCOOAA       --attributes-only
+ Manual page cp(1) line 19/148 40% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 18/148 40% (press h for help or q to quit) ESCESCOOAA              same as -dR --preserve=all
+ Manual page cp(1) line 17/148 39% (press h for help or q to quit) ESCESCOOAA       -a, --archive
+ Manual page cp(1) line 16/148 38% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 15/148 38% (press h for help or q to quit) ESCESCOOAA       Mandatory arguments to long options are mandatory for short options too.
+ Manual page cp(1) line 14/148 38% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 13/148 37% (press h for help or q to quit) ESCESCOOAA       Copy SOURCE to DEST, or multiple SOURCE(s) to DIRECTORY.
+ Manual page cp(1) line 12/148 37% (press h for help or q to quit) ESCESCOOAADESCRIPTION
+ Manual page cp(1) line 11/148 36% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 10/148 35% (press h for help or q to quit) ESCESCOOAA       cp [OPTION]... -t DIRECTORY SOURCE...
+ Manual page cp(1) line 9/148 35% (press h for help or q to quit) ESCESCOOAA       cp [OPTION]... SOURCE... DIRECTORY
+ Manual page cp(1) line 8/148 33% (press h for help or q to quit) ESCESCOOAA       cp [OPTION]... [-T] SOURCE DEST
+ Manual page cp(1) line 7/148 32% (press h for help or q to quit) ESCESCOOAASYNOPSIS
+ Manual page cp(1) line 6/148 32% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 5/148 31% (press h for help or q to quit) ESCESCOOAA       cp - copy files and directories
+ Manual page cp(1) line 4/148 31% (press h for help or q to quit) ESCESCOOAANAME
+ Manual page cp(1) line 3/148 30% (press h for help or q to quit) ESCESCOOAA
+ Manual page cp(1) line 2/148 29% (press h for help or q to quit) ESCESCOOAACP(1)                                                                              User Commands                                                                             CP(1)
+ Manual page cp(1) line 1/148 29% (press h for help or q to quit) ESCESCOOAA Manual page cp(1) line 1/148 29% (press h for help or q to quit) ESCESCOOAA Manual page cp(1) line 1/148 29% (press h for help or q to quit) ESCESCOOAA Manual page cp(1) line 1/148 29% (press h for help or q to quit) ESCESCOOAA Manual page cp(1) line 1/148 29% (press h for help or q to quit) ESCESCOOAA Manual page cp(1) line 1/148 29% (press h for help or q to quit) ESCESCOOAA Manual page cp(1) line 1/148 29% (press h for help or q to quit) ESCESCOOAA Manual page cp(1) line 1/148 29% (press h for help or q to quit) ESCESCOOAA Manual page cp(1) line 1/148 29% (press h for help or q to quit) ESCESCOOAA Manual page cp(1) line 1/148 29% (press h for help or q to quit) ESCESCOOAA Manual page cp(1) line 1/148 29% (press h for help or q to quit)sun@sun-virtual-machine:~$ pwdls
+1                  robocode-1.9.4.5-setup.jar  snap  sum2.sh  sunhang.txt  sunsum.sh
+sun@sun-virtual-machine:~$ pwd
+/home/sun
+sun@sun-virtual-machine:~$ rwmls
+1                  robocode-1.9.4.5-setup.jar  snap  sum2.sh  sunhang.txt  sunsum.sh
+sun@sun-virtual-machine:~$ rmdir
+rmdir: 
+ "rmdir --help" 
+sun@sun-virtual-machine:~$ ls
+1                  kon  robocode-1.9.4.5-setup.jar  snap  sum2.sh  sunhang.txt  sunsum.sh
+sun@sun-virtual-machine:~$ rmdir kon
+sun@sun-virtual-machine:~$ ls
+1                  robocode-1.9.4.5-setup.jar  snap  sum2.sh  sunhang.txt  sunsum.sh
+sun@sun-virtual-machine:~$ cat sunhang.txt
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+
+sun@sun-virtual-machine:~$ less sunhang.txt
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+sunhang.txt ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOBB48
+: ESCESCOOBB49
+: ESCESCOOBB50
+: ESCESCOOBB
+(END) ESCESCOOBB(END) ESCESCOOBB(END) ESCESCOOBB(END) ESCESCOOBB(END) ESCESCOOBB(END) ESCESCOOAA4
+: ESCESCOOAA3
+: ESCESCOOAA2
+: ESCESCOOAA1
+: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOBB48
+: ESCESCOOBB49
+: ESCESCOOBB50
+: ESCESCOOBB
+(END) ESCESCOOBB(END) ESCESCOOBB(END) ESCESCOOAA4
+: ESCESCOOAA3
+: ESCESCOOAA2
+: ESCESCOOAA1
+: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOBB48
+: ESCESCOOBB49
+: ESCESCOOBB50
+: ESCESCOOBB
+(END) ESCESCOOBB(END) ESCESCOOBB(END) ESCESCOOAA4
+: ESCESCOOAA3
+: ESCESCOOAA2
+: ESCESCOOAA1
+: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA:48
+49
+50
+
+(END)(END) ESCESCOOAA4
+: ESCESCOOBB
+(END) ESCESCOOAA4
+: ESCESCOOAA3
+: ESCESCOOAA2
+: ESCESCOOAA1
+: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOBB48
+: ESCESCOOBB49
+: ESCESCOOBB50
+: ESCESCOOBB
+(END) ESCESCOOAA4
+: ESCESCOOAA3
+: ESCESCOOAA2
+: ESCESCOOAA1
+: ESCESCOOAA: ESCESCOOAA:1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+: ESCESCOOBB25
+: ESCESCOOAA1
+: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOAA: ESCESCOOCC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+: ESCESCOODD1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+: ESCESCOOCC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+: ESCESCOODD1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+:sun@sun-virtual-machine:~$ more sunhang.txt
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+----(47%)25
+----(49%)26
+----(51%)27
+----(53%)28
+----(55%)29
+----(57%)30
+----(59%)31
+----(61%)32
+----(63%)33
+----(65%)34
+----(67%)35
+----(69%)36
+----(71%)37
+----(73%)38
+----(75%)39
+----(77%)40
+----(79%)41
+----(81%)42
+----(83%)43
+----(85%)44
+----(87%)45
+----(89%)46
+----(91%)47
+----(93%)48
+----(95%)49
+----(97%)50
+----(99%)
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ 
+sun@sun-virtual-machine:~$ cat sunhang.txt
+
+sun@sun-virtual-machine:~$ echo ""2"1"2"0"0"1"0"7"1"3"8" > sunhang.txt
+sun@sun-virtual-machine:~$ echo "21200107138" > sunhang.txtcat
+21200107138
+sun@sun-virtual-machine:~$ cat sunhang.txtecho "21200107138" >> sunhang.txtsunh
+sun@sun-virtual-machine:~$ echo "" >> sunhang.txtcat
+21200107138
+
+sun@sun-virtual-machine:~$ cat <<sun
+> 
+> 
+> 
+> 
+> 
+
+
+
+
+sun@sun-virtual-machine:~$ cat << sunhan1test
+> 21200107138
+> 
+> test
+21200107138
+
+sun@sun-virtual-machine:~$ sort sunhang.txt
+21200107138
+
+sun@sun-virtual-machine:~$ ls -l | grep ".txt$"
+-rwxrwxrwx 1 sun sun       19 10  4 19:36 sunhang.txt
+sun@sun-virtual-machine:~$ find . -name "*.txt"
+./.mozilla/firefox/c9kd1g4q.default-release/SiteSecurityServiceState.txt
+./.mozilla/firefox/c9kd1g4q.default-release/serviceworker.txt
+./.mozilla/firefox/c9kd1g4q.default-release/pkcs11.txt
+./.mozilla/firefox/c9kd1g4q.default-release/AlternateServices.txt
+./sunhang.txt
+./1/test.txt
+./.local/share/Trash/files/test.txt
+./.cache/tracker/locale-for-miner-apps.txt
+./.cache/tracker/first-index.txt
+./.cache/tracker/parser-version.txt
+./.cache/tracker/db-version.txt
+./.cache/tracker/last-crawl.txt
+./.cache/tracker/db-locale.txt
+sun@sun-virtual-machine:~$ grep "hello" example.txt212001e.txte.txte.txte.txte.txt.txt.txts.txtu.txtn.txth.txta.txtn.txtg.txt
+21200107138
+sun@sun-virtual-machine:~$ sun@sun-virtual-machine:~$ ps aux
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.3 105388 13164 ?        Ss   14:26   0:05 /sbin/init splash
+root           2  0.0  0.0      0     0 ?        S    14:26   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        I<   14:26   0:00 [rcu_gp]
+root           4  0.0  0.0      0     0 ?        I<   14:26   0:00 [rcu_par_gp]
+root           5  0.0  0.0      0     0 ?        I<   14:26   0:00 [slub_flushwq]
+root           6  0.0  0.0      0     0 ?        I<   14:26   0:00 [netns]
+root           8  0.0  0.0      0     0 ?        I<   14:26   0:00 [kworker/0:0H-events_
+root          10  0.0  0.0      0     0 ?        I<   14:26   0:00 [mm_percpu_wq]
+root          11  0.0  0.0      0     0 ?        S    14:26   0:00 [rcu_tasks_rude_]
+root          12  0.0  0.0      0     0 ?        S    14:26   0:00 [rcu_tasks_trace]
+root          13  0.0  0.0      0     0 ?        S    14:26   0:00 [ksoftirqd/0]
+root          14  0.0  0.0      0     0 ?        I    14:26   0:00 [rcu_sched]
+root          15  0.0  0.0      0     0 ?        S    14:26   0:00 [migration/0]
+root          16  0.0  0.0      0     0 ?        S    14:26   0:00 [idle_inject/0]
+root          18  0.0  0.0      0     0 ?        S    14:26   0:00 [cpuhp/0]
+root          19  0.0  0.0      0     0 ?        S    14:26   0:00 [cpuhp/1]
+root          20  0.0  0.0      0     0 ?        S    14:26   0:00 [idle_inject/1]
+root          21  0.0  0.0      0     0 ?        S    14:26   0:00 [migration/1]
+root          22  0.0  0.0      0     0 ?        S    14:26   0:00 [ksoftirqd/1]
+root          24  0.0  0.0      0     0 ?        I<   14:26   0:00 [kworker/1:0H-events_
+root          25  0.0  0.0      0     0 ?        S    14:26   0:00 [kdevtmpfs]
+root          26  0.0  0.0      0     0 ?        I<   14:26   0:00 [inet_frag_wq]
+root          27  0.0  0.0      0     0 ?        S    14:26   0:00 [kauditd]
+root          29  0.0  0.0      0     0 ?        S    14:26   0:00 [khungtaskd]
+root          30  0.0  0.0      0     0 ?        S    14:26   0:00 [oom_reaper]
+root          31  0.0  0.0      0     0 ?        I<   14:26   0:00 [writeback]
+root          32  0.0  0.0      0     0 ?        S    14:26   0:00 [kcompactd0]
+root          33  0.0  0.0      0     0 ?        SN   14:26   0:00 [ksmd]
+root          34  0.0  0.0      0     0 ?        SN   14:26   0:00 [khugepaged]
+root          81  0.0  0.0      0     0 ?        I<   14:26   0:00 [kintegrityd]
+root          82  0.0  0.0      0     0 ?        I<   14:26   0:00 [kblockd]
+root          83  0.0  0.0      0     0 ?        I<   14:26   0:00 [blkcg_punt_bio]
+root          84  0.0  0.0      0     0 ?        I<   14:26   0:00 [tpm_dev_wq]
+root          85  0.0  0.0      0     0 ?        I<   14:26   0:00 [ata_sff]
+root          86  0.0  0.0      0     0 ?        I<   14:26   0:00 [md]
+root          87  0.0  0.0      0     0 ?        I<   14:26   0:00 [edac-poller]
+root          88  0.0  0.0      0     0 ?        I<   14:26   0:00 [devfreq_wq]
+root          89  0.0  0.0      0     0 ?        S    14:26   0:00 [watchdogd]
+root          91  0.0  0.0      0     0 ?        I<   14:26   0:00 [kworker/0:1H-kblockd
+root          93  0.0  0.0      0     0 ?        S    14:26   0:00 [kswapd0]
+root          94  0.0  0.0      0     0 ?        S    14:26   0:00 [ecryptfs-kthrea]
+root          96  0.0  0.0      0     0 ?        I<   14:26   0:00 [kthrotld]
+root          97  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/24-pciehp]
+root          98  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/25-pciehp]
+root          99  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/26-pciehp]
+root         100  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/27-pciehp]
+root         101  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/28-pciehp]
+root         102  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/29-pciehp]
+root         103  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/30-pciehp]
+root         104  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/31-pciehp]
+root         105  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/32-pciehp]
+root         106  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/33-pciehp]
+root         107  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/34-pciehp]
+root         108  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/35-pciehp]
+root         109  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/36-pciehp]
+root         110  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/37-pciehp]
+root         111  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/38-pciehp]
+root         112  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/39-pciehp]
+root         113  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/40-pciehp]
+root         114  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/41-pciehp]
+root         115  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/42-pciehp]
+root         116  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/43-pciehp]
+root         117  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/44-pciehp]
+root         118  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/45-pciehp]
+root         119  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/46-pciehp]
+root         120  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/47-pciehp]
+root         121  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/48-pciehp]
+root         122  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/49-pciehp]
+root         123  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/50-pciehp]
+root         124  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/51-pciehp]
+root         125  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/52-pciehp]
+root         126  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/53-pciehp]
+root         127  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/54-pciehp]
+root         128  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/55-pciehp]
+root         129  0.0  0.0      0     0 ?        I<   14:26   0:00 [acpi_thermal_pm]
+root         131  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_0]
+root         132  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_0]
+root         133  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_1]
+root         134  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_1]
+root         136  0.0  0.0      0     0 ?        I<   14:26   0:00 [vfio-irqfd-clea]
+root         137  0.0  0.0      0     0 ?        I<   14:26   0:00 [mld]
+root         138  0.0  0.0      0     0 ?        I<   14:26   0:00 [kworker/1:1H-kblockd
+root         139  0.0  0.0      0     0 ?        I<   14:26   0:00 [ipv6_addrconf]
+root         150  0.0  0.0      0     0 ?        I<   14:26   0:00 [kstrp]
+root         153  0.0  0.0      0     0 ?        I<   14:26   0:00 [zswap-shrink]
+root         156  0.0  0.0      0     0 ?        I<   14:26   0:00 [kworker/u257:0]
+root         161  0.0  0.0      0     0 ?        I<   14:26   0:00 [charger_manager]
+root         205  0.0  0.0      0     0 ?        I<   14:26   0:00 [mpt_poll_0]
+root         206  0.0  0.0      0     0 ?        I<   14:26   0:00 [mpt/0]
+root         207  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_2]
+root         208  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_2]
+root         209  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_3]
+root         210  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_3]
+root         211  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_4]
+root         212  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_4]
+root         214  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_5]
+root         215  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_5]
+root         216  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_6]
+root         217  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_6]
+root         218  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_7]
+root         219  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_7]
+root         220  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_8]
+root         221  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_8]
+root         222  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_9]
+root         223  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_9]
+root         224  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_10]
+root         225  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_10]
+root         226  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_11]
+root         227  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_11]
+root         228  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_12]
+root         229  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_12]
+root         230  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_13]
+root         231  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_13]
+root         232  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_14]
+root         233  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_14]
+root         234  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_15]
+root         235  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_15]
+root         236  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_16]
+root         237  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_16]
+root         238  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_17]
+root         239  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_17]
+root         240  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_18]
+root         241  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_18]
+root         242  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_19]
+root         243  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_19]
+root         244  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_20]
+root         245  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_20]
+root         246  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_21]
+root         247  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_21]
+root         248  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_22]
+root         249  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_22]
+root         250  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_23]
+root         251  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_23]
+root         252  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_24]
+root         253  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_24]
+root         254  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_25]
+root         255  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_25]
+root         256  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_26]
+root         257  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_26]
+root         258  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_27]
+root         259  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_27]
+root         260  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_28]
+root         261  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_28]
+root         262  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_29]
+root         263  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_29]
+root         264  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_30]
+root         265  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_30]
+root         266  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_31]
+root         267  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_31]
+root         294  0.0  0.0      0     0 ?        S    14:26   0:00 [scsi_eh_32]
+root         295  0.0  0.0      0     0 ?        I<   14:26   0:00 [scsi_tmf_32]
+root         317  0.0  0.0      0     0 ?        S    14:26   0:00 [jbd2/sda5-8]
+root         318  0.0  0.0      0     0 ?        I<   14:26   0:00 [ext4-rsv-conver]
+root         358  0.0  0.5  51892 20876 ?        S<s  14:26   0:02 /lib/systemd/systemd-
+root         396  0.0  0.0      0     0 ?        I<   14:26   0:00 [ttm_swap]
+root         397  0.0  0.0      0     0 ?        S    14:26   0:00 [irq/16-vmwgfx]
+root         398  0.0  0.0      0     0 ?        S    14:26   0:00 [card0-crtc0]
+root         399  0.0  0.0      0     0 ?        S    14:26   0:00 [card0-crtc1]
+root         400  0.0  0.0      0     0 ?        S    14:26   0:00 [card0-crtc2]
+root         401  0.0  0.0      0     0 ?        S    14:26   0:00 [card0-crtc3]
+root         402  0.0  0.0      0     0 ?        S    14:26   0:00 [card0-crtc4]
+root         403  0.0  0.0      0     0 ?        S    14:26   0:00 [card0-crtc5]
+root         404  0.0  0.0      0     0 ?        S    14:26   0:00 [card0-crtc6]
+root         405  0.0  0.0      0     0 ?        S    14:26   0:00 [card0-crtc7]
+root         415  0.0  0.2  25524  8688 ?        Ss   14:26   0:00 /lib/systemd/systemd-
+root         422  0.0  0.0 150668   288 ?        Ssl  14:26   0:00 vmware-vmblock-fuse /
+root         560  0.0  0.0      0     0 ?        I<   14:26   0:00 [cryptd]
+systemd+     678  0.0  0.3  25588 14716 ?        Ss   14:26   0:00 /lib/systemd/systemd-
+systemd+     679  0.0  0.1  90224  6056 ?        Ssl  14:26   0:00 /lib/systemd/systemd-
+root         699  0.0  0.2  53496 10608 ?        Ss   14:26   0:00 /usr/bin/VGAuthServic
+root         701  0.0  0.2 316580  8008 ?        Ssl  14:26   0:11 /usr/bin/vmtoolsd
+root         728  0.0  0.1 241712  7844 ?        Ssl  14:26   0:00 /usr/lib/accountsserv
+root         729  0.0  0.0   2548   772 ?        Ss   14:26   0:00 /usr/sbin/acpid
+avahi        732  0.0  0.0   8528  3180 ?        Ss   14:26   0:02 avahi-daemon: running
+root         733  0.0  0.0  12500  3032 ?        Ss   14:26   0:00 /usr/sbin/cron -f
+message+     735  0.0  0.1   9848  6060 ?        Ss   14:26   0:01 /usr/bin/dbus-daemon 
+root         736  0.0  0.5 1011428 19876 ?       Ssl  14:26   0:08 /usr/sbin/NetworkMana
+root         743  0.0  0.0  81936  3680 ?        Ssl  14:26   0:00 /usr/sbin/irqbalance 
+root         744  0.0  0.5  42764 20264 ?        Ss   14:26   0:00 /usr/bin/python3 /usr
+root         763  0.0  0.2 244596 11148 ?        Ssl  14:26   0:03 /usr/lib/policykit-1/
+syslog       765  0.0  0.1 224352  5328 ?        Ssl  14:26   0:00 /usr/sbin/rsyslogd -n
+root         766  0.0  1.1 949440 45408 ?        Ssl  14:26   0:08 /usr/lib/snapd/snapd
+root         767  0.0  0.1 238912  6632 ?        Ssl  14:26   0:00 /usr/libexec/switcher
+root         768  0.0  0.2  16892  8100 ?        Ss   14:26   0:00 /lib/systemd/systemd-
+root         769  0.0  0.3 393144 12744 ?        Ssl  14:26   0:00 /usr/lib/udisks2/udis
+root         770  0.0  0.1  13684  4940 ?        Ss   14:26   0:00 /sbin/wpa_supplicant 
+avahi        776  0.0  0.0   8348   320 ?        S    14:26   0:00 avahi-daemon: chroot 
+root         840  0.0  0.2 240032 10624 ?        Ssl  14:26   0:00 /usr/sbin/ModemManage
+root         888  0.0  0.5 121200 22748 ?        Ssl  14:26   0:00 /usr/bin/python3 /usr
+root         935  0.0  0.1  12192  6852 ?        Ss   14:26   0:00 sshd: /usr/sbin/sshd 
+root         937  0.0  0.2 242848  8564 ?        Ssl  14:26   0:00 /usr/sbin/gdm3
+whoopsie     966  0.0  0.3 400612 15208 ?        Ssl  14:26   0:00 /usr/bin/whoopsie -f
+kernoops     972  0.0  0.0  11268   416 ?        Ss   14:26   0:00 /usr/sbin/kerneloops 
+kernoops     974  0.0  0.0  11268   440 ?        Ss   14:26   0:00 /usr/sbin/kerneloops
+rtkit       1007  0.0  0.0 152936  2900 ?        SNsl 14:26   0:00 /usr/libexec/rtkit-da
+root        1159  0.0  0.2 255296  9812 ?        Ssl  14:26   0:00 /usr/lib/upower/upowe
+colord      1382  0.0  0.3 249632 14164 ?        Ssl  14:26   0:00 /usr/libexec/colord
+root        1400  0.0  0.2 317876 10076 ?        Sl   14:26   0:00 gdm-session-worker [p
+sun         1440  0.0  0.3  21064 12152 ?        Ss   14:27   0:01 /lib/systemd/systemd 
+sun         1441  0.0  0.0 103528  2768 ?        S    14:27   0:00 (sd-pam)
+sun         1447  0.0  0.5 1486120 19872 ?       S<sl 14:27   0:02 /usr/bin/pulseaudio -
+sun         1449  0.0  0.6 514888 24580 ?        SNsl 14:27   0:00 /usr/libexec/tracker-
+sun         1451  0.0  0.2  11852  8672 ?        Ss   14:27   0:00 /usr/bin/dbus-daemon 
+sun         1468  0.0  0.1 243572  7836 ?        Sl   14:27   0:00 /usr/bin/gnome-keyrin
+sun         1471  0.0  0.2 243076  8204 ?        Ssl  14:27   0:00 /usr/libexec/gvfsd
+sun         1476  0.0  0.1 378352  6588 ?        Sl   14:27   0:00 /usr/libexec/gvfsd-fu
+sun         1477  0.0  0.2 317324  9472 ?        Ssl  14:27   0:00 /usr/libexec/gvfs-udi
+sun         1490  0.0  0.1 238932  6368 ?        Ssl  14:27   0:00 /usr/libexec/gvfs-mtp
+sun         1494  0.0  0.2 319984  9132 ?        Ssl  14:27   0:00 /usr/libexec/gvfs-afc
+sun         1500  0.0  0.1 239136  6160 ?        Ssl  14:27   0:00 /usr/libexec/gvfs-goa
+sun         1505  0.0  0.8 556680 34432 ?        Sl   14:27   0:00 /usr/libexec/goa-daem
+sun         1512  0.0  0.2 391864  8452 ?        Sl   14:27   0:00 /usr/libexec/goa-iden
+sun         1518  0.0  0.1 241340  6776 ?        Ssl  14:27   0:00 /usr/libexec/gvfs-gph
+sun         1527  0.0  0.1 167252  6740 tty2     Ssl+ 14:27   0:00 /usr/lib/gdm3/gdm-x-s
+sun         1529  0.1  2.0 317208 83224 tty2     Sl+  14:27   0:22 /usr/lib/xorg/Xorg vt
+sun         1544  0.0  0.3 191320 13796 tty2     Sl+  14:27   0:00 /usr/libexec/gnome-se
+sun         1611  0.0  0.0   6040   452 ?        Ss   14:27   0:00 /usr/bin/ssh-agent /u
+sun         1628  0.0  0.1 305428  6612 ?        Ssl  14:27   0:00 /usr/libexec/at-spi-b
+sun         1633  0.0  0.1   7248  4092 ?        S    14:27   0:00 /usr/bin/dbus-daemon 
+sun         1639  0.0  0.1  93308  4408 ?        Ssl  14:27   0:00 /usr/libexec/gnome-se
+sun         1646  0.0  0.4 561788 16340 ?        Ssl  14:27   0:00 /usr/libexec/gnome-se
+sun         1661  0.2  8.6 4309792 343868 ?      Ssl  14:27   0:50 /usr/bin/gnome-shell
+sun         1679  0.0  0.4 393904 16060 ?        Sl   14:27   0:02 ibus-daemon --panel d
+sun         1683  0.0  0.1 166068  7324 ?        Sl   14:27   0:00 /usr/libexec/ibus-mem
+sun         1684  0.0  0.7 276460 31432 ?        Sl   14:27   0:01 /usr/libexec/ibus-ext
+sun         1688  0.0  0.6 197288 24416 ?        Sl   14:27   0:00 /usr/libexec/ibus-x11
+sun         1691  0.0  0.1 239840  7348 ?        Sl   14:27   0:00 /usr/libexec/ibus-por
+sun         1701  0.0  0.1 162840  7808 ?        Sl   14:27   0:00 /usr/libexec/at-spi2-
+sun         1705  0.0  0.1 238956  6476 ?        Ssl  14:27   0:00 /usr/libexec/xdg-perm
+sun         1710  0.0  0.4 581116 19500 ?        Sl   14:27   0:00 /usr/libexec/gnome-sh
+sun         1718  0.0  0.6 1073700 25988 ?       Ssl  14:27   0:00 /usr/libexec/evolutio
+sun         1720  0.0  0.1 156368  5848 ?        Sl   14:27   0:00 /usr/libexec/dconf-se
+sun         1729  0.0  0.7 1120712 30804 ?       Ssl  14:27   0:00 /usr/libexec/evolutio
+sun         1735  0.0  0.6 2601908 26588 ?       Sl   14:27   0:00 /usr/bin/gjs /usr/sha
+sun         1744  0.0  0.1 313076  6768 ?        Ssl  14:27   0:00 /usr/libexec/gsd-a11y
+sun         1746  0.0  0.6 567356 25584 ?        Ssl  14:27   0:00 /usr/libexec/gsd-colo
+sun         1747  0.0  0.4 377032 16000 ?        Ssl  14:27   0:00 /usr/libexec/gsd-date
+sun         1749  0.0  0.2 315140  7944 ?        Ssl  14:27   0:00 /usr/libexec/gsd-hous
+sun         1750  0.0  0.6 345328 24776 ?        Ssl  14:27   0:00 /usr/libexec/gsd-keyb
+sun         1751  0.0  0.6 900560 27204 ?        Ssl  14:27   0:00 /usr/libexec/gsd-medi
+sun         1752  0.0  0.6 493172 25364 ?        Ssl  14:27   0:00 /usr/libexec/gsd-powe
+sun         1761  0.0  0.2 251496 10280 ?        Ssl  14:27   0:00 /usr/libexec/gsd-prin
+sun         1764  0.0  0.1 460380  6076 ?        Ssl  14:27   0:00 /usr/libexec/gsd-rfki
+sun         1769  0.0  0.1 238788  5872 ?        Ssl  14:27   0:00 /usr/libexec/gsd-scre
+sun         1772  0.0  0.2 468200 10148 ?        Ssl  14:27   0:00 /usr/libexec/gsd-shar
+sun         1780  0.0  0.2 392312  8628 ?        Ssl  14:27   0:00 /usr/libexec/gsd-smar
+sun         1785  0.0  0.2 322772  9116 ?        Ssl  14:27   0:00 /usr/libexec/gsd-soun
+sun         1789  0.0  0.1 462120  7620 ?        Ssl  14:27   0:00 /usr/libexec/gsd-usb-
+sun         1790  0.0  0.1 231808  5996 ?        Sl   14:27   0:00 /usr/libexec/gsd-disk
+sun         1800  0.0  0.6 344720 24264 ?        Ssl  14:27   0:00 /usr/libexec/gsd-waco
+sun         1801  0.0  0.2 317412  8120 ?        Ssl  14:27   0:00 /usr/libexec/gsd-wwan
+sun         1802  0.0  1.0 294428 41012 ?        Sl   14:27   0:11 /usr/bin/vmtoolsd -n 
+sun         1808  0.0  0.6 346136 26524 ?        Ssl  14:27   0:00 /usr/libexec/gsd-xset
+sun         1825  0.0  0.8 890116 33724 ?        Ssl  14:27   0:00 /usr/libexec/evolutio
+sun         1830  0.0  1.4 647824 57576 ?        Sl   14:27   0:00 /usr/libexec/evolutio
+sun         1870  0.0  0.2 317340  8120 ?        Sl   14:27   0:00 /usr/libexec/gvfsd-tr
+sun         1871  0.0  0.1 166060  7100 ?        Sl   14:27   0:00 /usr/libexec/ibus-eng
+sun         1873  0.0  0.3 345460 14236 ?        Sl   14:27   0:00 /usr/libexec/gsd-prin
+sun         2011  0.0  0.2 613380 10352 ?        Ssl  14:27   0:00 /usr/libexec/xdg-desk
+sun         2015  0.0  0.1 608484  6884 ?        Ssl  14:27   0:00 /usr/libexec/xdg-docu
+sun         2024  0.0  0.6 494360 26616 ?        Ssl  14:27   0:00 /usr/libexec/xdg-desk
+sun         2272  0.0  0.6 267976 24052 ?        Sl   14:28   0:00 /usr/lib/ibus/ibus-en
+sun         2292  0.0  0.1 165548  6592 ?        Ssl  14:28   0:00 /usr/libexec/gvfsd-me
+sun         2311  0.0  0.8 462980 35516 ?        Sl   14:28   0:00 update-notifier
+sun         2576  0.0  0.1  43996  6624 ?        Ss   14:30   0:00 /usr/lib/bluetooth/ob
+sun         2585  0.0  0.2 604360  9184 ?        Sl   14:30   0:00 /usr/libexec/gvfsd-ne
+sun         2600  0.0  0.2 318244  8392 ?        Sl   14:30   0:00 /usr/libexec/gvfsd-dn
+root        5109  0.0  0.0      0     0 ?        I<   15:21   0:00 [xfsalloc]
+root        5110  0.0  0.0      0     0 ?        I<   15:21   0:00 [xfs_mru_cache]
+root        5113  0.0  0.0      0     0 ?        S    15:21   0:00 [jfsIO]
+root        5114  0.0  0.0      0     0 ?        S    15:21   0:00 [jfsCommit]
+root        5115  0.0  0.0      0     0 ?        S    15:21   0:00 [jfsCommit]
+root        5116  0.0  0.0      0     0 ?        S    15:21   0:00 [jfsSync]
+root        7373  0.0  0.1   6540  4944 ?        Ss   15:46   0:00 /usr/sbin/apache2 -k 
+www-data    8607  0.0  0.1 1211420 4344 ?        Sl   16:00   0:00 /usr/sbin/apache2 -k 
+www-data    8608  0.0  0.1 1211500 5300 ?        Sl   16:00   0:00 /usr/sbin/apache2 -k 
+root        9308  0.0  0.2  31248  8580 ?        Ss   16:23   0:00 /usr/sbin/cupsd -l
+root        9309  0.0  0.3 176492 12520 ?        Ssl  16:23   0:00 /usr/sbin/cups-browse
+systemd+    9347  0.0  0.1  18388  7496 ?        Ss   16:23   0:00 /lib/systemd/systemd-
+root        9476  0.0  0.2  13996  8880 ?        Ss   16:25   0:00 sshd: sun [priv]
+root        9478  0.0  0.2  13996  9056 ?        Ss   16:25   0:00 sshd: sun [priv]
+sun         9572  0.0  0.1  14128  6208 ?        R    16:25   0:00 sshd: sun@pts/0
+sun         9573  0.0  0.1  13712  4908 pts/0    Ss   16:25   0:00 -bash
+sun         9619  0.0  0.1  13996  6096 ?        S    16:25   0:00 sshd: sun@notty
+sun         9622  0.0  0.1   5892  4304 ?        Ss   16:25   0:00 /usr/lib/openssh/sftp
+sun         9820  0.0  2.2 1082600 87896 ?       Sl   17:01   0:03 /usr/bin/nautilus --g
+root        9993  0.0  0.0      0     0 ?        I    18:09   0:01 [kworker/0:0-events]
+root       10286  0.0  0.0      0     0 ?        I    19:33   0:00 [kworker/1:2-events]
+root       10453  0.0  0.0      0     0 ?        I    20:07   0:00 [kworker/u256:1-event
+root       10473  0.0  0.0      0     0 ?        I    20:22   0:00 [kworker/u256:2-event
+root       10478  0.0  0.0      0     0 ?        I    20:24   0:00 [kworker/1:1-cgroup_d
+root       10479  0.0  0.0      0     0 ?        I    20:24   0:00 [kworker/0:2-events]
+root       10481  0.0  0.0      0     0 ?        I    20:28   0:00 [kworker/u256:0-event
+root       10486  0.0  0.0      0     0 ?        I    20:31   0:00 [kworker/1:0-events]
+sun        10488  0.0  0.0  14588  3300 pts/0    R+   20:35   0:00 ps aux
+sun@sun-virtual-machine:~$ sun@sun-virtual-machine:~$ sun@sun-virtual-machine:~$ sun@sun-virtual-machine:~$ `tar -cvf archive.tar file1 file2 file3`dab33333ls
+1  1  2  3                  robocode-1.9.4.5-setup.jar  snap  sunhang.txt  sunsum.sh
+sun@sun-virtual-machine:~$ lsps aux`tar -cvf archive.tar file1 file2 file3`33333
+1/
+2/
+3/
+sun@sun-virtual-machine:~$ ls
+1  1  2  3  .tar                  robocode-1.9.4.5-setup.jar  snap  sunhang.txt  sunsum.sh
+sun@sun-virtual-machine:~$ gzip sunhang.txt
+sun@sun-virtual-machine:~$ ls
+1  1  2  3  .tar                  robocode-1.9.4.5-setup.jar  snap  sunhang.txt.gz  sunsum.sh
+sun@sun-virtual-machine:~$ gzip -d sunhang.txt.gz
+sun@sun-virtual-machine:~$ ls
+1  1  2  3  .tar                  robocode-1.9.4.5-setup.jar  snap  sunhang.txt  sunsum.sh
+sun@sun-virtual-machine:~$ unzip da.tar
+Archive:  .tar
+  End-of-central-directory signature not found.  Either this file is not
+  a zipfile, or it constitutes one disk of a multi-part archive.  In the
+  latter case the central directory and zipfile comment will be found on
+  the last disk(s) of this archive.
+unzip:  cannot find zipfile directory in one of .tar or
+        .tar.zip, and cannot find .tar.ZIP, period.
+sun@sun-virtual-machine:~$ zip siunhang.txt
+zip warning: missing end signature--probably not a zip file (did you
+zip warning: remember to use binary mode when you transferred it?)
+zip warning: (if you are trying to read a damaged archive try -F)
+
+zip error: Zip file structure invalid (sunhang.txt)
+sun@sun-virtual-machine:~$ zipls
+1  1  2  3  .tar                  robocode-1.9.4.5-setup.jar  snap  sunhang.txt  sunsum.sh
+sun@sun-virtual-machine:~$ zip sunhang.zip sunhang.ttxt sunsum.sh
+  adding: sunhang.txt (stored 0%)
+  adding: sunsum.sh (deflated 36%)
+sun@sun-virtual-machine:~$ ls
+1  1  2  3  .tar                  robocode-1.9.4.5-setup.jar  snap  sunhang.txt  sunhang.zip  sunsum.sh
+sun@sun-virtual-machine:~$ unzoip sunhang.zip
+Archive:  sunhang.zip
+replace sunhang.txt? [y]es, [n]o, [A]ll, [N]one, [r]ename: y
+ extracting: sunhang.txt             
+replace sunsum.sh? [y]es, [n]o, [A]ll, [N]one, [r]ename: y
+  inflating: sunsum.sh               
+sun@sun-virtual-machine:~$ sun@sun-virtual-machine:~$ sun@sun-virtual-machine:~$ 
