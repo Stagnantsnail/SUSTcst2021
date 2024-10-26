@@ -1,0 +1,67 @@
+这是我的数据库设计create table TB_SCENARIO(SCENARIO_GROUP VARCHAR2(8) primary key,SCENARIO_NO varchar2(8),SCENARIO_ILLUSTRATE varchar2(30),CREATE_DATE DATE,UPDATE_DATE DATE);这是我的jdbc设计，jdbcpackage util;
+
+import java.sql.Connection; import java.sql.DriverManager; import java.sql.SQLException;
+
+public class JDBCutils { private static final String URL = "jdbc:oracle:thin:@localhost:1521/XE"; private static final String USER = "system"; private static final String PASSWORD = "123";
+
+static {
+    try {
+        Class.forName("oracle.jdbc.driver.OracleDriver");
+    } catch (ClassNotFoundException e) {
+        e.printStackTrace();
+    }
+}
+
+public static Connection getConnection() throws SQLException {
+    return DriverManager.getConnection(URL, USER, PASSWORD);
+}
+
+public static void close(Connection conn) {
+    if (conn != null) {
+        try {
+            conn.close();
+        } catch (SQLException e) {
+            e.printStackTrace();
+        }
+    }
+}
+}.
+下面是我的jsp设计<%@ page contentType="text/html;charset=UTF-8" language="java" %>
+<html>
+<head>
+  <title>シナリオ管理</title>
+</head>
+<body>
+<div style="align-content: center;border: black solid 1px;width: 100%;">
+  <div style="margin-left: 5%;margin-top: 5%;">シナリオ管理</div>
+  <div style="width: 90%;margin: 5%;background-color: darkgray">
+    <div style="align-content: center;margin-left: 25%;margin-top: 5%">
+      <form>
+        シナリオグループ
+        <input type="text" id="scenario_group" name="scenario_group">
+        <input type="button" id="but" name="but" value="検索">
+        <div style="align-content: center;width: 50%;background-color: gainsboro;margin-bottom: 2%">
+          <div>
+            <span>シナリオ</span>
+            <input type="text" id="scenario_no" name="scenario_no" readonly>
+          </div>
+          <div>
+            <textarea id="scenario_illustrate" style="width: 96%;margin: 2%;height: 200px" placeholder="文字説明"></textarea>
+          </div>
+        </div>
+        <div style="margin-left: 25%">
+          <input type="reset" value="削除">
+          <input type="submit" value="登録">
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+</body>
+</html>
+我需要你帮我完成这个案例的设计，只有一个画面，输入SCENARIO_GROUP进行检索，检索内容输入大于8位或者检索不到，会有alert的警告，如果成功检索会在下面的文本框里面提示SCENARIO_NO以及文本域中提示SCENARIO_ILLUSTRATE的说明，点击“削除”按钮，会在数据库中删除检索出SCENARIO_GROUP这个字段的人，并且会有确认是否删除的弹窗。点击"登録"就是保存相关内容，并且在数据库中更新SCENARIO_ILLUSTRATE以及update_date。要求不使用pom，js等内容以及外部插件，并且web.xml不可变化只可以为<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd"
+         version="4.0">
+</web-app>

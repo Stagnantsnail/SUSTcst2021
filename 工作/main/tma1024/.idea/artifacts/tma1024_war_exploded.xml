@@ -1,0 +1,13 @@
+<component name="ArtifactManager">
+  <artifact type="exploded-war" name="tma1024:war exploded">
+    <output-path>$PROJECT_DIR$/out/artifacts/tma1024_war_exploded</output-path>
+    <root id="root">
+      <element id="javaee-facet-resources" facet="tma1024/web/Web" />
+      <element id="directory" name="WEB-INF">
+        <element id="directory" name="classes">
+          <element id="module-output" name="tma1024" />
+        </element>
+      </element>
+    </root>
+  </artifact>
+</component>

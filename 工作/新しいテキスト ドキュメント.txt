@@ -1,0 +1,39 @@
+<%--
+  Created by IntelliJ IDEA.
+  User: shixi2501
+  Date: 2024/10/24
+  Time: 13:18
+  To change this template use File | Settings | File Templates.
+--%>
+<%@ page contentType="text/html;charset=UTF-8" language="java" %>
+<html>
+  <head>
+    <title>$Title$</title>
+  </head>
+  <body>
+    <div style="align-content: center;border: black solid 1px;width: 100%;">
+      <div style="margin-left: 5%;margin-top: 5%;">シナリオ管理</div>
+      <div style="width: 90%;margin: 5%;background-color: darkgray">
+        <div style="align-content: center;margin-left: 25%;margin-top: 5%">
+          <form action="#" method="get">
+            シナリオグループ
+            <input type="text" id="scenario_no" name="scenario_no">
+            <input type="button" id="but" name="but" value="検索">
+
+          <div style="align-content: center;width: 50%;background-color: gainsboro;margin-bottom: 2%">
+            <div>
+              <span>シナリオ<%=request%></span>
+              <textarea style="width: 96%;margin: 2%;height: 200px" placeholder="文字説明"></textarea>
+            </div>
+          </div>
+            <div style="margin-left: 25%">
+              <input type="reset" value="削除">
+              <input type="submit" value="登録">
+            </div>
+          </form>
+        </div>
+      </div>
+      </div>
+    </div>
+  </body>
+</html>

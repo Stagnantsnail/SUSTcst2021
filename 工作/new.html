@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>野村证券系统</title>
+    <style>
+        table {
+            width: 300px;
+            border-collapse: collapse;
+        }
+
+        th {
+            text-align: left;
+        }
+
+        td {
+            padding: 5px;
+        }
+
+        .left-aligned {
+            text-align: left;
+        }
+
+        #remark {
+            display: none;
+        }
+
+        /* 新增的样式 */
+        .button-container {
+            text-align: center;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<script>
+    function check2pwd() {
+        var pw1 = document.getElementById("pwd1");
+        var pw2 = document.getElementById("pwd2");
+        if (pw1.value != pw2.value) {
+            alert("两次输入密码不一致！");
+            pwd1.value = "";
+            pwd2.value = "";
+            return false;
+        }
+
+        var o1 = document.getElementById("name");
+        var o2 = document.getElementById("date");
+        var o3 = document.getElementById("pwd1");
+        if (o1.value == null || o1.value == "") {
+            alert("名字不为空");
+            return false;
+        }
+        if (o2.value == null || o2.value == "") {
+            alert("日期不为空");
+            return false;
+        }
+        if (o3.value == null || o3.value == "") {
+            alert("密码不为空");
+            return false;
+        }
+    }
+
+    function checkStatus() {
+        var statusSelect = document.getElementById("zt1");
+        var remarkInput = document.getElementById("remark");
+        var status = statusSelect.value;
+
+        if (status === "1") { // 出差
+            remarkInput.placeholder = "出差目的地";
+            remarkInput.style.display = "block";
+        } else if (status === "2") { // 离职
+            remarkInput.placeholder = "离职备注信息";
+            remarkInput.style.display = "block";
+        } else {
+            remarkInput.style.display = "none";
+        }
+    }
+
+    function toggleOtherHobbies() {
+        var checkboxes = document.querySelectorAll('input[type="checkbox"][name^="h"]');
+        var wuCheckbox = document.getElementById('wu');
+
+        checkboxes.forEach(function (checkbox) {
+            checkbox.addEventListener('change', function () {
+                if (this.checked && this.id !== 'wu') {
+                    wuCheckbox.checked = false;
+                } else if (this.id === 'wu' && this.checked) {
+                    checkboxes.forEach(function (otherCheckbox) {
+                        if (otherCheckbox.id !== 'wu') {
+                            otherCheckbox.checked = false;
+                        }
+                    });
+                }
+            });
+        });
+    }
+    window.onload = toggleOtherHobbies;
+</script>
+
+<body>
+    <form onsubmit="return check2pwd()">
+        <table width="300" border="2">
+            <th>
+                <h1 style="text-align: center;">野村证券系统</h1>
+                <ul type="square" class="left-aligned">
+                    <li>个人信息（注：<span style="color: red;">*</span>为必填项）</li>
+                </ul>
+                <table>
+                    <!-- 表格内容省略 -->
+                </table>
+                <div class="button-container">
+                    <input type="reset" value="清空">
+                    <input type="submit" value="提交" style="background-color: rgb(216, 170, 17);">
+                </div>
+            </th>
+        </table>
+    </form>
+</body>
+
+</html>

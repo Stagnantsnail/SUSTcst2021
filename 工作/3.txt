@@ -1,0 +1,96 @@
+<!DOCTYPE html>  
+<html lang="en">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<title>Div Generator</title>  
+<script>
+    var colors = ['red', 'orange', 'yellow', 'green', 'cyan', 'blue', 'purple'];  
+var currentIndex = 0;  
+  
+function generateDivs() {  
+    const totalDivs = parseInt(document.getElementById('totalDivs').value, 10);  
+    const divsPerRow = parseInt(document.getElementById('divsPerRow').value, 10);  
+    const container = document.getElementById('container');  
+    container.innerHTML = ''; // 清空容器  
+    container.style.setProperty('--cols', divsPerRow);  
+  
+    for (let i = 0; i < totalDivs; i++) {  
+        const div = document.createElement('div');  
+        div.classList.add('div-item');  
+        div.style.backgroundColor = colors[i % colors.length]; // 彩虹色循环  
+        div.onclick = function() {  
+            startColorCycle();  
+        };  
+        container.appendChild(div);  
+    }  
+}  
+function resetPage() {  
+    document.getElementById('container').innerHTML = '';  
+}  
+  
+function startColorCycle() {  
+    const divs = document.querySelectorAll('.div-item');  
+    let interval = setInterval(function() {  
+        divs.forEach((div, index) => {  
+            div.style.backgroundColor = colors[(currentIndex + index) % colors.length];  
+        });  
+        currentIndex = (currentIndex + 1) % colors.length;  
+        if (currentIndex === 0) { // 重置currentIndex
+            clearInterval(interval);  
+            interval = setInterval(arguments.callee, 8000); // 重置定时器  
+        }  
+    }, 8000);  
+}
+
+function toggleButtonsAndGenerate() {  
+    const generateBtn = document.getElementById('generateBtn');  
+    const resetBtn = document.getElementById('resetBtn');  
+  
+    // 隐藏“生成效果”按钮  
+    generateBtn.style.display = 'none';  
+    // 显示“还原页面”按钮  
+    resetBtn.style.display = 'inline-block'; // 或者使用 'block' 取决于你的布局需求  
+  
+    // 现在调用生成div的函数  
+    generateDivs();  
+}  
+  
+function toggleButtonsAndReset() {  
+    const generateBtn = document.getElementById('generateBtn');  
+    const resetBtn = document.getElementById('resetBtn');  
+  
+    // 隐藏“还原页面”按钮  
+    resetBtn.style.display = 'none';  
+    // 显示“生成效果”按钮  
+    generateBtn.style.display = 'inline-block'; // 或者使用 'block'  
+
+    resetPage();  
+}  
+  
+</script>
+<style>  
+    .container {  
+        display: flex;  
+        flex-wrap: wrap;  
+    }  
+    .div-item {  
+        width: calc(100% / var(--cols));  
+        height: 100px;
+        margin: 0px;  
+        background-color: red; /* 初始颜色 */  
+        display: flex;  
+        justify-content: center;  
+        align-items: center;  
+        cursor: pointer;  
+    }  
+</style>  
+</head>  
+<body>  
+    <input type="number" id="totalDivs" placeholder="页面中一共生成多少个div">  
+    <input type="number" id="divsPerRow" placeholder="每行放多少个div">  
+    <button id="generateBtn" onclick="toggleButtonsAndGenerate()">生成效果</button>  
+    <button id="resetBtn" style="display: none;" onclick="toggleButtonsAndReset()">还原页面</button>
+    <div class="container" id="container"></div>  
+</body>  
+</html>

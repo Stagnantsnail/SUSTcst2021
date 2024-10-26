@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.example.demo.mapper.activityListMapper">
+    <select id="queryNeedingHandle" resultType="com.example.demo.Entity.actDetail">
+        SELECT DISTINCT ad.* from act_detail ad
+        JOIN act_register ar on ad.act_id=ar.act_id
+        WHERE ar.state=2 and ad.create_id=#{userId}
+    </select>
+    <select id="queryNeedingpay" resultType="com.example.demo.Entity.actDetail">
+        SELECT DISTINCT ad.* from act_detail ad
+        JOIN payment p on ad.act_id=p.act_id
+        WHERE p.user_id=#{userId} and p.state=1
+    </select>
+
+
+</mapper>

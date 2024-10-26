@@ -1,0 +1,190 @@
+@charset "utf-8";
+
+body {
+    /* margin: 0 0 0 834px; */
+    /* 避免微信二维码加载时抖动，特意将扫码 iframe 的宽度设大，这里当页面加载完毕重新拉回来 834 = 1200 - 366 */
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei";
+}
+
+#wx_default_tip p:nth-child(2) {
+    display: none;
+}
+
+#wx_default_tip p:nth-child(1) {
+    line-height: 18px;
+    color: #000 !important;
+    font-size: 13px !important;
+}
+
+#wx_default_tip::before {
+    content: '请使用微信扫描二维码登录';
+    position: absolute;
+    top: 224px;
+    font-size: 12px;
+    line-height: 20px;
+    color: #000;
+    left: 0;
+    right: 0;
+    text-align: center;
+    background: #fff;
+}
+
+.impowerBox .title {
+    display: none;
+}
+
+.impowerBox .qrcode {
+    width: 200px;
+    height: 200px;
+    margin: 25px auto 0;
+    vertical-align: top;
+    border-radius: 2px;
+    border: none;
+}
+
+/* .impowerBox .info {
+  font-size: 14px;
+  color: #959DA6;
+  background:#F1F1F1;
+  border-radius: 27px;
+  line-height: 20px;
+  margin: 0 auto;
+  -webkit-transform: scale(0.8);
+  -ms-transform: scale(0.8);
+  transform: scale(0.8);
+  width: 286px;
+  height: 54px;
+} */
+
+.impowerBox {
+    position: relative;
+}
+
+.impowerBox .status {
+    padding: 0;
+}
+
+.impowerBox::before {
+    content: '微信与QQ账号的邮箱数据不互通';
+    position: absolute;
+    top: 284px;
+    font-size: 12px;
+    line-height: 20px;
+    color: #959DA6;
+    left: 0;
+    right: 0;
+    text-align: center;
+}
+
+.impowerBox #wx_default_tip p {
+    color: #959DA6;
+    font-size: 12px;
+}
+
+.impowerBox #wx_after_scan,
+.impowerBox #wx_after_cancel {
+    text-align: center;
+    font-size: 13px;
+}
+
+.status_txt::before {
+    background: #000;
+    opacity: .7;
+    content: '';
+    position: absolute;
+    left: 260px;
+    width: 180px;
+    height: 180px;
+    top: 35px;
+    z-index: 0;
+}
+
+.impowerBox #wx_after_scan .status_icon::after {
+    content: '';
+    background: url('~@base/style/images/login/wx_login_scan_succ.png') no-repeat;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 40px;
+    height: 40px;
+    transform: translateX(-50%);
+    z-index: 1;
+    background-size: cover;
+}
+
+.impowerBox #wx_after_cancel .status_icon::after {
+    content: '';
+    background: url('~@base/style/images/login/wx_login_scan_cancel.png') no-repeat;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 40px;
+    height: 40px;
+    transform: translateX(-50%);
+    z-index: 1;
+    background-size: cover;
+}
+
+.impowerBox #wx_after_scan .status_txt::after {
+    content: '微信扫码成功';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 70px;
+    font-size: 12px;
+    line-height: 20px;
+    color: #fff;
+    text-align: center;
+    z-index: 1;
+}
+
+.impowerBox #wx_after_cancel .status_txt::after {
+    content: '微信扫码失败';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 70px;
+    font-size: 12px;
+    line-height: 20px;
+    color: #fff;
+    text-align: center;
+    z-index: 1;
+}
+
+.impowerBox #wx_after_scan .status_icon,
+.impowerBox #wx_after_cancel .status_icon {
+    position: absolute;
+    bottom: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1;
+    /* background: none; */
+}
+
+.impowerBox #wx_after_scan .status_txt>h4,
+.impowerBox #wx_after_cancel .status_txt>h4 {
+    display: none;
+}
+
+.impowerBox #wx_after_scan .status_txt>p {
+    color: #000;
+}
+
+.impowerBox #wx_after_cancel .status_txt>p {
+    display: none;
+}
+
+.impowerBox #wx_after_cancel .status_icon::before {
+    content: '你可以刷新页面再次扫码登录';
+    position: absolute;
+    bottom: -100px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1;
+    font-size: 13px;
+    line-height: 18px;
+    color: #000;
+    width: 200px;
+    font-style: normal;
+}

@@ -1,0 +1,67 @@
+<%--
+  Created by IntelliJ IDEA.
+  User: shixi2501
+  Date: 2024/10/25
+  Time: 14:13
+  To change this template use File | Settings | File Templates.
+--%>
+<%@ page contentType="text/html;charset=UTF-8" language="java" %>
+<html>
+<head>
+  <title>シナリオ管理</title>
+  <script type="text/javascript">
+    function searchScenario() {
+      var scenarioGroup = document.getElementById('scenario_group').value;
+      if (scenarioGroup.length > 8) {
+        alert('シナリオグループは正確入力くだい');
+        return false;
+      }
+      // 提交表单进行搜索
+      document.forms[0].action = 'SearchServlet';
+      document.forms[0].method = 'POST';
+      document.forms[0].submit();
+    }
+
+    function confirmDelete() {
+      if (confirm('シナリオグループ：を削除しますか？')) {
+        document.forms[0].action = 'DeleteServlet';
+        document.forms[0].method = 'POST';
+        document.forms[0].submit();
+      }
+    }
+
+    function registerScenario() {
+      document.forms[0].action = 'RegisterServlet';
+      document.forms[0].method = 'POST';
+      document.forms[0].submit();
+    }
+  </script>
+</head>
+<body>
+<div style="align-content: center;border: black solid 1px;width: 100%;">
+  <div style="margin-left: 5%;margin-top: 5%;">シナリオ管理</div>
+  <div style="width: 90%;margin: 5%;background-color: darkgray">
+    <div style="align-content: center;margin-left: 25%;margin-top: 5%">
+      <form>
+        シナリオグループ
+        <input type="text" id="scenario_group" name="scenario_group" value="${param.scenario_group}">
+        <input type="button" id="but" name="but" value="検索" onclick="searchScenario()">
+        <div style="align-content: center;width: 50%;background-color: gainsboro;margin-bottom: 2%">
+          <div>
+            <span>シナリオ</span>
+            <input type="text" id="scenario_no" name="scenario_no" readonly value="${scenario_no}">
+          </div>
+          <div>
+            <textarea id="scenario_illustrate" style="width: 96%;margin: 2%;height: 200px" placeholder="文字説明">${scenario_illustrate}</textarea>
+          </div>
+        </div>
+        <div style="margin-left: 25%">
+          <input type="button" value="削除" onclick="confirmDelete()">
+          <input type="button" value="登録" onclick="registerScenario()">
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+</body>
+</html>

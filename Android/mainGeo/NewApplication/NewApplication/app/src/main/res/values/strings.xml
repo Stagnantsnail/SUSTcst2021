@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">NewApplication</string>
+    <string name="question_australia">Canberra is the capital of Australia</string>
+    <string name="question_oceans">The Pacific Ocean is larger than the Atlantic Ocean</string>
+    <string name="question_mideast">The Suez Cannal connects the Red Sea and the Indian Oceans</string>
+    <string name="question_africa">The source of the Nile River is in Egypt</string>
+    <string name="question_america">The Amazon River is the longest river in the America</string>
+    <string name="question_asia">Lake Baikal is the world\'s oldest and deepest freshwater lake</string>
+
+    <string-array name="questions">
+        <item>Canberra is the capital of Australia</item>
+        <item>The Pacific Ocean is larger than the Atlantic Ocean</item>
+        <item>The Suez Canal connects the Red Sea and the Indian Oceans</item>
+        <item>The source of the Nile River is in Egypt</item>
+        <item>The Amazon River is the longest river in the America</item>
+        <item>Lake Baikal is the world\'s oldest and deepest freshwater lake</item>
+    </string-array>
+
+    <string-array name="answers">
+        <item>true</item>
+        <item>true</item>
+        <item>false</item>
+        <item>false</item>
+        <item>true</item>
+        <item>true</item>
+    </string-array>
+</resources>

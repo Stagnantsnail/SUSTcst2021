@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.example.demo.mapper.activityRegisterMapper">
+    <update id="setDisAgree">
+        update act_register set state=1 where act_id=#{actId} and state=2
+    </update>
+
+    <!--<resultMap id="registerPeoples" type="com.example.demo.Entity.registerPeoples">-->
+<!--    <result column="name" property="name"></result>-->
+<!--    <result column="phone" property="phone"></result>-->
+<!--    <result column="act_id" property="actId"></result>-->
+<!--    <result column="state" property="state"></result>-->
+<!--    <result column="user_id" property="userId"></result>-->
+<!--    <result column="t_time" property="rTime"></result>-->
+<!--</resultMap>-->
+    <select id="queryRegisterPeople" resultType="com.example.demo.Entity.registerPeoples">
+        SELECT ar.act_id,ar.state,ar.user_id,u.`name`,u.phone,ar.r_time from act_register ar
+        JOIN user u on ar.user_id=u.user_id
+        where ar.act_id=#{actId}
+    </select>
+    <select id="queryWaitingStart" resultType="com.example.demo.Entity.actDetail">
+        SELECT ad.* from act_detail ad
+        JOIN act_register ar on ar.act_id=ad.act_id
+        where ar.user_id=#{userId} and ar.state=0 and NOW() &lt; ad.act_startTime
+    </select>
+    <select id="queryWaitingHandle" resultType="com.example.demo.Entity.actDetail">
+        SELECT ad.* from act_detail ad
+        JOIN act_register ar on ar.act_id=ad.act_id
+        where ar.user_id=#{userId} and ar.state=2
+    </select>
+    <select id="queryEndAct" resultType="com.example.demo.Entity.actDetail">
+        SELECT ad.* from act_detail ad
+        JOIN act_register ar on ar.act_id=ad.act_id
+        where ar.user_id=#{userId} and ar.state=0 and NOW() &gt; ad.act_endTime
+    </select>
+    <select id="queryMyCreated" resultType="com.example.demo.Entity.actDetail">
+        SELECT * from act_detail
+        WHERE create_id=#{userId}
+    </select>
+</mapper>

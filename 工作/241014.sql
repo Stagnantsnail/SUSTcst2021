@@ -1,0 +1,58 @@
+﻿CREATE TABLE T1014(SID varchar2(50),PSW VARCHAR2(50),MES VARCHAR2(50))
+insert into T1014 values (absc,def,e789)
+select * from t1014
+select count(*) from T1014 where sid='123' and psw='456'
+
+SELECT mes FROM T1014 WHERE sid=123
+SELECT * FROM TB_CLASS
+DROP TABLE TB_SCORE
+CREATE TABLE TB_CLASS(CLASS_ID NUMBER(8) PRIMARY KEY,CLASS_NAME VARCHAR2(20))
+CREATE TABLE TB_STUDENT(STU_ID NUMBER(8) PRIMARY KEY,STU_NAME VARCHAR2(10),CLASS_ID NUMBER(8))
+CREATE TABLE TB_SCORE(SCORE_ID NUMBER(8) PRIMARY KEY,STU_ID NUMBER(8),GRADE NUMBER(8,2))
+INSERT INTO TB_CLASS VALUES('1','JAVA班'）
+INSERT INTO TB_CLASS VALUES('2','C#班'）
+INSERT INTO TB_CLASS VALUES('3','PHP班'）
+INSERT INTO TB_STUDENT VALUES('1','张三','1')
+INSERT INTO TB_STUDENT VALUES('2','李四','1')
+INSERT INTO TB_STUDENT VALUES('3','王五','2')
+INSERT INTO TB_STUDENT VALUES('4','赵六','2')
+INSERT INTO TB_STUDENT VALUES('5','秦飞','3')
+INSERT INTO TB_SCORE VALUES('1','1','95')
+INSERT INTO TB_SCORE VALUES('2','2','90')
+INSERT INTO TB_SCORE VALUES('3','3','85')
+INSERT INTO TB_SCORE VALUES('4','4','70')
+INSERT INTO TB_SCORE VALUES('5','5','50')
+SELECT * FROM TB_SCORE
+
+SELECT * FROM TB_student
+SELECT 
+    ROW_NUMBER() OVER (ORDER BY s.STU_ID) AS 序号,
+    c.CLASS_NAME AS 班级,
+    s.STU_NAME AS 姓名,
+    sc.GRADE AS 成绩,
+    CASE 
+        WHEN sc.GRADE >= 90 THEN '优秀'
+        WHEN sc.GRADE >= 80 THEN '良好'
+        WHEN sc.GRADE >= 60 THEN '及格'
+        ELSE '不及格'
+    END AS 备注
+FROM 
+    TB_STUDENT s
+JOIN 
+    TB_CLASS c ON s.CLASS_ID = c.CLASS_ID
+JOIN 
+    TB_SCORE sc ON s.STU_ID = sc.STU_ID
+ORDER BY 
+    s.STU_ID;
+    select * from tb_class
+    
+    SELECT ROWNUM AS ID, C.CLASS_NAME, S.STU_NAME, SC.GRADE, CASE WHEN SC.GRADE >= 90 THEN '优秀' 
+                WHEN SC.GRADE BETWEEN 80 AND 89 THEN '良好' WHEN SC.GRADE BETWEEN 60 AND 79 THEN '及格' ELSE '不及格' END AS REMARK
+                FROM TB_CLASS C JOIN TB_STUDENT S ON C.CLASS_ID = S.CLASS_ID JOIN TB_SCORE SC ON S.STU_ID = SC.STU_ID
+
+select b.stu_id,c.class_id,c.class_name,b.stu_name,a.grade, CASE WHEN a.GRADE >= 90 THEN '优秀' 
+                WHEN a.GRADE BETWEEN 80 AND 89 THEN '良好' WHEN a.GRADE BETWEEN 60 AND 79 THEN '及格' ELSE '不及格' END
+                from tb_score a
+                left join tb_student b on a.stu_id=b.stu_id
+                left join tb_class c on b.class_id=c.class_id
+                 where 1=1 and c.class_id =1  order by a.grade DESC

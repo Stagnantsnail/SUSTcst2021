@@ -1,0 +1,168 @@
+=~=~=~=~=~=~=~=~=~=~=~= MobaXterm log 2024.06.26 10:06:17 =~=~=~=~=~=~=~=~=~=~=~=
+root@192.168.124.128's password: 
+Access denied
+root@192.168.124.128's password: 
+    
+                      MobaXterm Personal Edition v23.2                  
+                   (SSH client, X server and network tools)               
+                                                                          
+      SSH session to root@192.168.124.128                                
+        Direct SSH      :                                               
+        SSH compression :                                               
+        SSH-browser     :                                               
+        X11-forwarding  :    (remote display is forwarded through SSH)  
+                                                                          
+      For more info, ctrl+click on help or visit our website.            
+    
+
+Welcome to Ubuntu 20.04.3 LTS (GNU/Linux 5.15.0-86-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+369 updates can be applied immediately.
+229 of these updates are standard security updates.
+To see these additional updates run: apt list --upgradable
+
+
+
+The programs included with the Ubuntu system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Ubuntu comes with ABSOLUTELY NO WARRANTY, to the extent permitted by
+applicable law.
+
+/usr/bin/xauth:  file /root/.Xauthority does not exist
+root@sun-virtual-machine:~# docker
+
+Command 'docker' not found, but can be installed with:
+
+snap install docker     # version 24.0.5, or
+apt  install docker.io  # version 24.0.5-0ubuntu1~20.04.1
+
+See 'snap info docker' for additional versions.
+
+root@sun-virtual-machine:~# sudo apt-get install \
+>    apt-transport-https \
+>    ca-certificates \
+>    curl \
+>    gnupg-agent \
+>    software-properties-common
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+ca-certificates  (20230311ubuntu0.20.04.1)
+
+  gir1.2-goa-1.0 libid3tag0 libimlib2 tint2
+'sudo apt autoremove'()
+
+  libcurl4 python3-software-properties software-properties-gtk ubuntu-advantage-desktop-daemon ubuntu-advantage-tools ubuntu-pro-client
+
+  ubuntu-pro-client-l10n
+
+  apt-transport-https curl gnupg-agent ubuntu-advantage-desktop-daemon ubuntu-pro-client
+
+  libcurl4 python3-software-properties software-properties-common software-properties-gtk ubuntu-advantage-tools
+ 5  5  0  357 
+ 747 kB 
+ 1,116 kB 
+ [Y/n] y
+0% []0% []                       0% []              :1 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 ubuntu-advantage-tools all 32.3~20.04 [11.0 kB]
+0% [1 ubuntu-advantage-tools 0 B/11.0 kB 0%] []                                                                 3% []3% []3% []                       :2 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 ubuntu-pro-client amd64 32.3~20.04 [208 kB]
+3% [2 ubuntu-pro-client 2,427 B/208 kB 1%] []                                                               27% []                        :3 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/universe amd64 apt-transport-https all 2.0.10 [1,704 B]
+28% [3 apt-transport-https 1,051 B/1,704 B 62%] []                                                                    30% []                        :4 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 libcurl4 amd64 7.68.0-1ubuntu2.22 [235 kB]
+30% [4 libcurl4 3,154 B/235 kB 1%] []                                                       57% [] []                                             :5 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 curl amd64 7.68.0-1ubuntu2.22 [161 kB]
+58% [5 curl 15.4 kB/161 kB 10%] []                                                    76% [] []                                             :6 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/universe amd64 gnupg-agent all 2.2.19-3ubuntu2.2 [5,240 B]
+76% [6 gnupg-agent 101 B/5,240 B 2%] []                                                         79% [] []                                             :7 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 software-properties-common all 0.99.9.12 [10.4 kB]
+79% [7 software-properties-common 0 B/10.4 kB 0%] []                                                                      82% [] []                                             :8 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 ubuntu-advantage-desktop-daemon amd64 1.10~20.04.1 [23.5 kB]
+82% [8 ubuntu-advantage-desktop-daemon 0 B/23.5 kB 0%] []                                                                           86% []86% []86% []86% []86% []                        86% []               :9 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 software-properties-gtk all 0.99.9.12 [69.1 kB]
+91% [9 software-properties-gtk 46.4 kB/69.1 kB 67%]                                                   96% []               :10 http://mirrors.tuna.tsinghua.edu.cn/ubuntu focal-updates/main amd64 python3-software-properties all 0.99.9.12 [21.7 kB]
+96% [10 python3-software-properties 0 B/21.7 kB 0%]                                                   100% []                 747 kB 5 (157 kB/s)
+ ...
+( ... ( ... 5%( ... 10%( ... 15%( ... 20%( ... 25%( ... 30%( ... 35%( ... 40%( ... 45%( ... 50%( ... 55%( ... 60%( ... 65%( ... 70%( ... 75%( ... 80%( ... 85%( ... 90%( ... 95%( ... 100%( ...  198756 )
+ .../0-ubuntu-advantage-tools_32.3~20.04_all.deb  ...
+ ubuntu-advantage-tools (32.3~20.04)  (27.2.2~20.04.1) ...
+dpkg: :  /var/lib/ubuntu-advantage 
+dpkg: :  /etc/ubuntu-advantage 
+ ubuntu-pro-client
+ .../1-ubuntu-pro-client_32.3~20.04_amd64.deb  ...
+ ubuntu-pro-client (32.3~20.04) ...
+ apt-transport-https
+ .../2-apt-transport-https_2.0.10_all.deb  ...
+ apt-transport-https (2.0.10) ...
+ .../3-libcurl4_7.68.0-1ubuntu2.22_amd64.deb  ...
+ libcurl4:amd64 (7.68.0-1ubuntu2.22)  (7.68.0-1ubuntu2.20) ...
+ curl
+ .../4-curl_7.68.0-1ubuntu2.22_amd64.deb  ...
+ curl (7.68.0-1ubuntu2.22) ...
+ gnupg-agent
+ .../5-gnupg-agent_2.2.19-3ubuntu2.2_all.deb  ...
+ gnupg-agent (2.2.19-3ubuntu2.2) ...
+ .../6-software-properties-common_0.99.9.12_all.deb  ...
+ software-properties-common (0.99.9.12)  (0.98.9.5) ...
+ ubuntu-advantage-desktop-daemon
+ .../7-ubuntu-advantage-desktop-daemon_1.10~20.04.1_amd64.deb  ...
+ ubuntu-advantage-desktop-daemon (1.10~20.04.1) ...
+ .../8-software-properties-gtk_0.99.9.12_all.deb  ...
+ software-properties-gtk (0.99.9.12)  (0.98.9.5) ...
+ .../9-python3-software-properties_0.99.9.12_all.deb  ...
+ python3-software-properties (0.99.9.12)  (0.98.9.5) ...
+ apt-transport-https (2.0.10) ...
+ python3-software-properties (0.99.9.12) ...
+ gnupg-agent (2.2.19-3ubuntu2.2) ...
+ libcurl4:amd64 (7.68.0-1ubuntu2.22) ...
+ curl (7.68.0-1ubuntu2.22) ...
+ ubuntu-pro-client (32.3~20.04) ...
+Created symlink /etc/systemd/system/timers.target.wants/ua-timer.timer  /lib/systemd/system/ua-timer.timer.
+Created symlink /etc/systemd/system/multi-user.target.wants/ubuntu-advantage.service  /lib/systemd/system/ubuntu-advantage.service.
+ software-properties-common (0.99.9.12) ...
+ ubuntu-advantage-tools (32.3~20.04) ...
+Removing obsolete conffile /etc/update-motd.d/88-esm-announce ...
+Removing obsolete conffile /etc/ubuntu-advantage/help_data.yaml ...
+ ubuntu-advantage-desktop-daemon (1.10~20.04.1) ...
+ubuntu-advantage-desktop-daemon.service is a disabled or a static unit, not starting it.
+ software-properties-gtk (0.99.9.12) ...
+ dbus (1.12.16-2ubuntu2.3)  ...
+ shared-mime-info (1.15-1)  ...
+ desktop-file-utils (0.24-1ubuntu3)  ...
+ mime-support (3.64ubuntu1)  ...
+ hicolor-icon-theme (0.17-2)  ...
+ gnome-menus (3.36.0-1ubuntu1)  ...
+ libglib2.0-0:amd64 (2.64.6-1~ubuntu20.04.6)  ...
+ libc-bin (2.31-0ubuntu9.7)  ...
+ man-db (2.9.1-1)  ...
+root@sun-virtual-machine:~# curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+
+curl: (7) Failed to connect to download.docker.com port 443: 
+gpg:  OpenPGP 
+root@sun-virtual-machine:~# 
+root@sun-virtual-machine:~# curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+curl: (7) Failed to connect to download.docker.com port 443: 
+gpg:  OpenPGP 
+root@sun-virtual-machine:~#  apt install apt-transport-https ca-certificates curl software-properties-common gnupg lsb-release
+... 0%... 100%... 
+... 0%... 0%... 50%... 50%       
+... 0%         ... 0%... 
+lsb-release  (11.1.0ubuntu2)
+lsb-release 
+ca-certificates  (20230311ubuntu0.20.04.1)
+curl  (7.68.0-1ubuntu2.22)
+gnupg  (2.2.19-3ubuntu2.2)
+gnupg 
+software-properties-common  (0.99.9.12)
+apt-transport-https  (2.0.10)
+
+  gir1.2-goa-1.0 libid3tag0 libimlib2 tint2
+'apt autoremove'()
+ 0  0  0  357 
+root@sun-virtual-machine:~# curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
+curl: (35) OpenSSL SSL_connect:  in connection to download.docker.com:443 
+gpg:  OpenPGP 
+root@sun-virtual-machine:~# wget https://download.docker.com/linux/ubuntu/gpg
+--2024-06-26 10:11:43--  https://download.docker.com/linux/ubuntu/gpg
+ download.docker.com (download.docker.com)... 96.44.137.28, 2a03:2880:f11c:8183:face:b00c:0:25de
+ download.docker.com (download.docker.com)|96.44.137.28|:443... 
+ download.docker.com (download.docker.com)|2a03:2880:f11c:8183:face:b00c:0:25de|:443... 
+root@sun-virtual-machine:~# root@sun-virtual-machine:~# root@sun-virtual-machine:~# root@sun-virtual-machine:~# root@sun-virtual-machine:~# 
