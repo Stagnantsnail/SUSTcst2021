@@ -3,7 +3,7 @@ import AMapLoader from "@amap/amap-jsapi-loader";
 export default {
   initAMap() {
     return AMapLoader.load({
-      key: "d59cbe24202489611d1b692a61ddd124",
+      key: "",
       version: "2.0",
       plugins: [],
     })
